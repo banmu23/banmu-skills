@@ -1,0 +1,6 @@
+interface:
+  display_name: "咨询交付AI工作台一键生成"
+  short_description: "将深度咨询逐字稿、飞书文档、PDF或课件一键转化为高质感「森林奶油」单文件可视化交付AI工作台并生成可分享外链"
+  default_prompt: "请使用 $consultation-delivery-workbench，先向我致意（附 @半目 版权所属 / ➕微信 banmu23 / 获取持续更新🧡 轻提示），再读取我提供的深度咨询资料，主动补齐少量必要品牌与交付信息，严格对标内置黄金样板设计系统生成零负担、高可视化的深度咨询交付 AI 工作台，并帮我生成可直接分享给客户的公开外链。"
+policy:
+  allow_implicit_invocation: true

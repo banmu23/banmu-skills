@@ -1,0 +1,1230 @@
+<!doctype html>
+<!--
+==========================================================================
+咨询交付AI工作台一键生成 · 官方像素级黄金对标样板 HTML（公开脱敏版 V1）
+==========================================================================
+【Agent 严格对标指令】
+1. 必须完整继承本样板的「森林奶油」配色变量、字体栈、左侧深墨绿导航、
+   右侧逻辑分区容器（ch-01~ch-07 顶边 5px 主题色条与雅致色区）、
+   Hero 左侧总纲 + 右侧全中文标题数据统计卡、全局逻辑脉络导览条（.logic-map）、
+   H2 汉字正前方大号序号块（.h2-num）、高清内联 SVG 图表与克制隐形钩子排版。
+2. 零负担阅读铁律：默认不添加勾选框、输入表单、进度保存或导入导出按钮；
+   大段清单/参考对标默认用原生 <details> 轻量折叠。
+3. 零依赖毫秒加载铁律：严禁引入外部 CDN、外部 JS/CSS 或 Google Fonts。
+4. 动态内容生长铁律：本页「林川老师 / 青松咨询工作室 / your_wechat_id」均为虚构示例；
+   生成真实客户交付页时，必须 100% 替换为客户的真实咨询事实与交付方自有品牌，
+   章节数量（5~7 节）与 SVG 图表类型按客户实际业务灵活调整，严禁残留任何示例词。
+5. 形象边界铁律：只聚焦交付方主品牌 Logo（无 Logo 时参考本页 SVG 几何徽标）、
+   一句话 Slogan 与联系方式；默认不放咨询师个人形象照（含带人脸微信二维码）。
+==========================================================================
+-->
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<meta name="description" content="林川老师深度咨询专属交付 AI 工作台｜青松咨询工作室（示例样板）">
+<title>林川老师 · 深度咨询交付工作台｜青松咨询工作室</title>
+<style>
+:root {
+  /* 「森林奶油」核心设计令牌（严禁随意改色系，保持高质感低饱和自然层次） */
+  --paper: #f4f4ed;
+  --surface: #fffffb;
+  --surface-alt: #eff2e8;
+  --hero-wash: #e8edde;
+  --wash: #edf3e4;
+  --sidebar: #173c31;
+  --sidebar-hover: #214d3f;
+  --side-text: #c2d1c7;
+  --side-muted: #8ea899;
+  --accent: #244b38;
+  --accent-deep: #183a2d;
+  --highlight: #d0e7a2;
+  --on-highlight: #1f4231;
+  --warm: #967449;
+  --gold: #b8935a;
+  --gold-soft: #f6eedc;
+  --gold-line: #e4d4b4;
+  --danger: #9e4738;
+  --danger-soft: #faece8;
+  --ink: #173c31;
+  --ink-body: #2d3e37;
+  --muted: #69776f;
+  --line: #dfe3d8;
+  --line-soft: #ecefe6;
+  --shadow-sm: 0 2px 10px rgba(23, 60, 49, 0.04);
+  --shadow-md: 0 12px 32px rgba(23, 60, 49, 0.07);
+  --serif: "Songti SC", "STSong", "Noto Serif SC", "Source Han Serif SC", Georgia, serif;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", -apple-system, BlinkMacSystemFont, sans-serif;
+  --mono: "SFMono-Regular", ui-monospace, Menlo, Consolas, monospace;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; background: var(--paper); color: var(--ink-body); }
+body {
+  font-family: var(--sans);
+  background: var(--paper);
+  color: var(--ink-body);
+  font-size: 14.5px;
+  line-height: 1.8;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+img, svg { display: block; max-width: 100%; }
+a { color: inherit; text-decoration: none; }
+h1, h2, h3, h4 { color: var(--ink); font-weight: 600; }
+
+.read-bar {
+  position: fixed; top: 0; left: 228px; right: 0; height: 2.5px; z-index: 60; pointer-events: none;
+}
+.read-bar i {
+  display: block; height: 100%; width: 0%;
+  background: linear-gradient(90deg, var(--accent), var(--gold), var(--highlight));
+  transition: width 0.12s linear;
+}
+
+/* ===== 主体布局：左深墨绿导航 + 右清爽章节分区画布 ===== */
+.shell { display: flex; min-height: 100vh; }
+
+.sidebar {
+  width: 228px;
+  position: fixed; inset: 0 auto 0 0;
+  background: var(--sidebar); color: #f2f5ee;
+  display: flex; flex-direction: column;
+  padding: 28px 16px 22px; z-index: 40; overflow-y: auto;
+}
+.side-brand {
+  display: flex; align-items: center; gap: 11px;
+  padding: 4px 6px 20px;
+  border-bottom: 1px solid rgba(208, 231, 162, 0.14);
+}
+.side-brand img, .side-brand svg { width: 36px; height: 36px; object-fit: contain; flex-shrink: 0; }
+.side-brand strong {
+  display: block; font-family: var(--serif); font-size: 18px;
+  font-weight: 500; letter-spacing: 1.2px; color: #f6f9f0; line-height: 1.2;
+}
+.side-brand small {
+  display: block; font-size: 10px; letter-spacing: 1.1px;
+  color: var(--highlight); opacity: 0.88; margin-top: 3px;
+}
+
+.side-cap {
+  font-size: 11px; letter-spacing: 1.4px;
+  color: var(--side-muted); margin: 22px 10px 10px; font-weight: 500;
+}
+.side-nav { display: grid; gap: 5px; margin-bottom: auto; }
+.side-nav a {
+  display: flex; align-items: center; gap: 10px;
+  padding: 11px 12px; border-radius: 8px;
+  font-size: 13px; color: var(--side-text);
+  transition: background 0.16s ease, color 0.16s ease;
+}
+.side-nav a b { font-family: var(--mono); font-size: 11px; font-weight: 600; color: var(--side-muted); min-width: 20px; }
+.side-nav a:hover { background: var(--sidebar-hover); color: #fff; }
+.side-nav a.active { background: var(--highlight); color: var(--on-highlight); font-weight: 600; }
+.side-nav a.active b { color: #3d5f38; }
+
+.side-foot {
+  margin-top: 24px; padding: 16px 10px 4px;
+  border-top: 1px solid rgba(208, 231, 162, 0.14);
+}
+.side-slogan { font-size: 11px; line-height: 1.75; color: #d5e2d8; }
+.side-wx {
+  margin-top: 12px; padding: 8px 10px; border-radius: 7px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(208, 231, 162, 0.18);
+  display: flex; align-items: center; justify-content: space-between; gap: 8px;
+  font-size: 11px; color: #e8f1e7;
+}
+.side-wx strong { font-family: var(--mono); color: var(--highlight); }
+
+main { margin-left: 228px; width: calc(100% - 228px); min-width: 0; }
+
+.topbar {
+  position: sticky; top: 0; z-index: 30; height: 58px; padding: 0 38px;
+  display: flex; align-items: center; justify-content: space-between; gap: 16px;
+  background: rgba(244, 244, 237, 0.94); backdrop-filter: saturate(160%) blur(10px);
+  border-bottom: 1px solid var(--line);
+}
+.crumb { display: flex; align-items: center; gap: 10px; font-size: 12.5px; color: var(--muted); min-width: 0; }
+.crumb strong { color: var(--ink); font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.top-right { display: flex; align-items: center; gap: 10px; flex-shrink: 0; }
+.top-tag {
+  font-size: 11.5px; padding: 5px 12px; border-radius: 999px;
+  background: var(--wash); color: var(--accent); border: 1px solid #d0dcc5;
+}
+.top-cta {
+  font-size: 11.5px; font-weight: 500; padding: 6px 14px; border-radius: 999px;
+  background: var(--accent); color: #f4f8ef; transition: background 0.16s ease;
+}
+.top-cta:hover { background: var(--accent-deep); }
+
+.wrap { max-width: 1180px; margin: 0 auto; padding: 30px 38px 76px; }
+
+/* ===== 核心结构：逻辑章节分区容器（色区隔离 + 顶边5px彩条 + 汉字前大序号） ===== */
+.chapter {
+  margin-top: 38px;
+  scroll-margin-top: 76px;
+  border-radius: 22px;
+  padding: 34px 36px 36px;
+  border: 1px solid var(--ch-border, var(--line));
+  background: var(--ch-bg, var(--surface));
+  box-shadow: 0 10px 30px rgba(23, 60, 49, 0.045);
+  position: relative;
+  overflow: hidden;
+  min-width: 0;
+}
+.chapter::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 5px;
+  background: var(--ch-stripe, var(--accent));
+}
+
+/* 7 套低饱和雅致色区（按 5~7 个动态章节顺序选用） */
+.ch-01 {
+  --ch-bg: #fffffb; --ch-border: #d8dfd1;
+  --ch-stripe: linear-gradient(90deg, #1d4637, #4d7b5e);
+  --ch-num-bg: #1d4637; --ch-num-color: #d9eeae;
+  --ch-step-bg: #edf3e4; --ch-step-color: #244b38;
+}
+.ch-02 {
+  --ch-bg: #fbf7ee; --ch-border: #e6dac2;
+  --ch-stripe: linear-gradient(90deg, #9f793f, #cfa96e);
+  --ch-num-bg: #9f793f; --ch-num-color: #fffaf0;
+  --ch-step-bg: #f3e7ce; --ch-step-color: #775522;
+}
+.ch-03 {
+  --ch-bg: #eef4e8; --ch-border: #cad9be;
+  --ch-stripe: linear-gradient(90deg, #173c31, #2e674d, #9f793f);
+  --ch-num-bg: #173c31; --ch-num-color: #d0e7a2;
+  --ch-step-bg: #dfebd3; --ch-step-color: #1c4434;
+}
+.ch-04 {
+  --ch-bg: #fffffb; --ch-border: #d6dfd0;
+  --ch-stripe: linear-gradient(90deg, #356649, #779f68);
+  --ch-num-bg: #356649; --ch-num-color: #eef8df;
+  --ch-step-bg: #eaf2e3; --ch-step-color: #2c573d;
+}
+.ch-05 {
+  --ch-bg: #eff3ef; --ch-border: #d0dcd2;
+  --ch-stripe: linear-gradient(90deg, #2d554a, #5c8478);
+  --ch-num-bg: #2d554a; --ch-num-color: #e2f2ea;
+  --ch-step-bg: #dfeae3; --ch-step-color: #23473d;
+}
+.ch-06 {
+  --ch-bg: #faf6ec; --ch-border: #e2d6bc;
+  --ch-stripe: linear-gradient(90deg, #173c31, #b8935a);
+  --ch-num-bg: #173c31; --ch-num-color: #ecd29f;
+  --ch-step-bg: #f2e8d2; --ch-step-color: #715224;
+}
+.ch-07 {
+  --ch-bg: #f1f4f1; --ch-border: #ced9d2;
+  --ch-stripe: linear-gradient(90deg, #2a4d5c, #5d808c);
+  --ch-num-bg: #2a4d5c; --ch-num-color: #e4f0f5;
+  --ch-step-bg: #e1ebee; --ch-step-color: #23414e;
+}
+
+.ch-head {
+  display: flex; align-items: center; justify-content: space-between;
+  gap: 20px; padding-bottom: 20px; margin-bottom: 24px;
+  border-bottom: 1px solid rgba(23, 60, 49, 0.11);
+}
+.ch-title-wrap { min-width: 0; }
+.ch-step-pill {
+  display: inline-flex; align-items: center; gap: 6px;
+  font-size: 11.5px; font-weight: 600; padding: 3px 11px; border-radius: 999px;
+  background: var(--ch-step-bg); color: var(--ch-step-color); margin-bottom: 10px;
+}
+.ch-head h2 {
+  display: flex; align-items: center; gap: 13px;
+  font-family: var(--serif); font-size: 27px; font-weight: 500;
+  letter-spacing: 0.4px; line-height: 1.3; color: var(--ink);
+}
+.h2-num {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-width: 42px; height: 36px; padding: 0 9px; border-radius: 10px;
+  background: var(--ch-num-bg); color: var(--ch-num-color);
+  font-family: Georgia, serif; font-size: 20px; font-weight: 500;
+  flex-shrink: 0; box-shadow: 0 4px 12px rgba(23, 60, 49, 0.14);
+}
+.ch-head p { font-size: 13.5px; color: var(--muted); margin-top: 8px; line-height: 1.7; }
+
+/* ===== 全局逻辑脉络导览条（支持 5/6/7 个动态节点自适应） ===== */
+.logic-map {
+  margin-top: 18px; padding: 14px 18px; border-radius: 14px;
+  background: var(--surface); border: 1px solid var(--line); box-shadow: var(--shadow-sm);
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px;
+}
+.lm-item {
+  display: flex; align-items: center; gap: 9px; padding: 9px 10px; border-radius: 10px;
+  background: var(--paper); border: 1px solid var(--line-soft);
+  transition: transform 0.15s ease, border-color 0.15s ease, background 0.15s ease;
+}
+.lm-item:hover { transform: translateY(-2px); border-color: var(--accent); background: var(--wash); }
+.lm-no {
+  width: 26px; height: 26px; border-radius: 7px;
+  background: var(--accent); color: var(--highlight);
+  font-family: Georgia, serif; font-size: 13px; font-weight: 600;
+  display: grid; place-items: center; flex-shrink: 0;
+}
+.lm-item.gold .lm-no { background: #9f793f; color: #fffaf0; }
+.lm-text strong { display: block; font-size: 12.5px; color: var(--ink); line-height: 1.25; }
+.lm-text small { display: block; font-size: 10.5px; color: var(--muted); margin-top: 2px; }
+
+/* ===== 00 Hero ===== */
+.hero-sec { scroll-margin-top: 76px; }
+.hero {
+  display: grid; grid-template-columns: minmax(0, 1.32fr) minmax(320px, 0.98fr);
+  background: var(--hero-wash); border: 1px solid #d2dcc5;
+  border-radius: 20px; overflow: hidden; box-shadow: var(--shadow-md);
+}
+.hero-l { padding: 38px 40px 32px; display: flex; flex-direction: column; min-width: 0; }
+.hero-kicker {
+  display: inline-flex; align-items: center; gap: 8px;
+  font-size: 12px; font-weight: 600; letter-spacing: 0.8px; color: #2f553d;
+}
+.hero-kicker i { width: 7px; height: 7px; border-radius: 50%; background: var(--accent); }
+.hero-l h1 {
+  font-family: var(--serif); font-size: 42px; font-weight: 500;
+  letter-spacing: 1.2px; line-height: 1.2; margin-top: 18px;
+}
+.hero-sub {
+  font-family: var(--serif); font-size: 20px; font-weight: 400;
+  color: #2b513d; margin-top: 7px;
+}
+.hero-thesis {
+  margin-top: 20px; padding: 16px 20px;
+  background: rgba(255, 255, 251, 0.88);
+  border-left: 3.5px solid var(--gold); border-radius: 0 10px 10px 0;
+  font-size: 14.2px; line-height: 1.85; color: var(--ink-body);
+}
+.hero-thesis strong { color: var(--ink); }
+.hero-meta {
+  display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px;
+  margin-top: auto; padding-top: 22px; border-top: 1px solid #ced8c2;
+}
+.hm span { display: block; font-size: 11px; color: #5d7461; margin-bottom: 3px; }
+.hm strong { display: block; font-size: 12.5px; font-weight: 600; color: var(--ink); line-height: 1.45; }
+
+/* Hero 右侧：必须有清晰全中文主标题的核心数据面板 */
+.hero-r {
+  position: relative;
+  background: linear-gradient(155deg, #163b30 0%, #1e4d3c 62%, #143329 100%);
+  color: #eff5ea; padding: 30px 30px 28px;
+  display: flex; flex-direction: column; overflow: hidden; min-width: 0;
+}
+.hero-r::before {
+  content: ""; position: absolute; width: 250px; height: 250px; right: -80px; top: -70px;
+  border-radius: 50%; border: 1px solid rgba(208, 231, 162, 0.14); pointer-events: none;
+}
+.hr-head {
+  position: relative; z-index: 1;
+  display: flex; align-items: flex-start; justify-content: space-between; gap: 12px;
+  padding-bottom: 16px; border-bottom: 1px solid rgba(208, 231, 162, 0.18);
+}
+.hr-brand { display: flex; align-items: center; gap: 11px; min-width: 0; }
+.hr-brand img, .hr-brand svg { width: 32px; height: 32px; object-fit: contain; flex-shrink: 0; }
+.hr-brand-txt strong {
+  display: block; font-family: var(--serif); font-size: 17px; font-weight: 500;
+  color: #ffffff; letter-spacing: 0.5px; line-height: 1.3;
+}
+.hr-brand-txt small { display: block; font-size: 11px; color: #c4d7ca; margin-top: 2px; }
+.hr-date {
+  font-family: var(--mono); font-size: 10.5px; color: #d8c196;
+  padding: 3px 9px; border-radius: 999px;
+  background: rgba(255, 255, 255, 0.07); border: 1px solid rgba(216, 193, 150, 0.25);
+  white-space: nowrap;
+}
+.kpi-grid {
+  position: relative; z-index: 1;
+  display: grid; grid-template-columns: 1fr 1fr; gap: 13px; margin: 18px 0;
+}
+.kpi {
+  padding: 16px 15px; border-radius: 12px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(208, 231, 162, 0.16);
+}
+.kpi strong {
+  display: block; font-family: Georgia, serif; font-size: 31px;
+  font-weight: 400; line-height: 1.05; color: var(--highlight);
+  font-variant-numeric: tabular-nums;
+}
+.kpi.gold strong { color: #eed4a2; }
+.kpi strong em { font-style: normal; font-size: 13px; margin-left: 3px; opacity: 0.88; }
+.kpi span { display: block; font-size: 12.5px; font-weight: 600; color: #f4f8f1; margin-top: 7px; }
+.kpi small { display: block; font-size: 11px; color: #a7c0b1; margin-top: 2px; line-height: 1.45; }
+.hr-foot {
+  position: relative; z-index: 1; margin-top: auto;
+  padding: 12px 14px; border-radius: 10px;
+  background: rgba(11, 30, 23, 0.56); border: 1px solid rgba(212, 174, 108, 0.30);
+  font-size: 12px; color: #e8f1e6; line-height: 1.7;
+}
+.hr-foot b { color: #ecd099; font-weight: 600; }
+
+/* ===== 内部卡片与通用网格 ===== */
+.card {
+  background: #ffffff; border: 1px solid rgba(23, 60, 49, 0.11);
+  border-radius: 15px; padding: 24px 26px; box-shadow: 0 2px 8px rgba(23, 60, 49, 0.03);
+  min-width: 0;
+}
+.card-head {
+  display: flex; align-items: baseline; justify-content: space-between;
+  gap: 12px; margin-bottom: 16px; flex-wrap: wrap;
+}
+.card-head h3 { font-size: 16px; font-weight: 600; }
+.card-head span { font-size: 11.5px; color: var(--muted); }
+.grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+
+/* ===== 01 核心诊断组件 ===== */
+.diag-hero {
+  background: linear-gradient(135deg, #1b4435, #275845);
+  color: #f4f8f1; border-radius: 15px; padding: 26px 30px; margin-bottom: 20px;
+}
+.diag-hero small {
+  display: inline-block; font-size: 11px; font-weight: 600;
+  padding: 2px 10px; border-radius: 999px;
+  background: rgba(208, 231, 162, 0.16); color: var(--highlight); margin-bottom: 10px;
+}
+.diag-hero h3 { font-family: var(--serif); font-size: 22px; font-weight: 500; color: #fff; line-height: 1.5; }
+.diag-hero h3 em { font-style: normal; border-bottom: 2px solid var(--highlight); padding-bottom: 2px; }
+.diag-hero p { margin-top: 10px; font-size: 14px; color: rgba(240, 247, 238, 0.9); line-height: 1.85; }
+
+.drift-item {
+  padding: 14px 16px; border-radius: 11px;
+  background: var(--paper); border: 1px solid var(--line-soft); margin-bottom: 13px;
+}
+.drift-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; font-size: 13px; margin-bottom: 9px; }
+.drift-top b.bad { color: var(--danger); }
+.drift-top b.good { color: var(--accent); }
+.sbar { height: 15px; border-radius: 999px; overflow: hidden; display: flex; background: #e6e9e0; }
+.sbar .b-red { background: linear-gradient(90deg, #b85c4a, #9e4738); }
+.sbar .b-gray { background: #cfd8c7; }
+.sbar .b-green { background: linear-gradient(90deg, #244b38, #5d8a5e); }
+.sbar .b-gold { background: var(--gold); }
+.drift-sub { display: flex; justify-content: space-between; gap: 8px; font-size: 11px; color: var(--muted); margin-top: 7px; }
+
+.radar-wrap { display: flex; flex-direction: column; align-items: center; }
+.radar-svg { width: 100%; max-width: 332px; height: auto; }
+.radar-lbl { font-family: var(--sans); font-size: 11.5px; fill: var(--ink); font-weight: 500; }
+.radar-legend { display: flex; justify-content: center; gap: 22px; margin-top: 4px; font-size: 11.5px; color: var(--muted); }
+.radar-legend span { display: inline-flex; align-items: center; gap: 6px; }
+.radar-legend i { width: 10px; height: 10px; border-radius: 3px; display: inline-block; }
+
+.hand-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-top: 20px; }
+.hand-card { background: #ffffff; border: 1px solid rgba(23, 60, 49, 0.11); border-radius: 15px; padding: 22px 24px; }
+.hand-card.good { border-left: 4px solid var(--accent); }
+.hand-card.warn { border-left: 4px solid var(--danger); }
+.hand-card h3 { font-size: 15.5px; margin-bottom: 13px; display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+.hand-card h3 em { font-style: normal; font-size: 11px; font-weight: 600; padding: 3px 10px; border-radius: 999px; white-space: nowrap; }
+.hand-card.good h3 em { background: var(--wash); color: var(--accent); }
+.hand-card.warn h3 em { background: var(--danger-soft); color: var(--danger); }
+.hand-list { list-style: none; display: grid; gap: 10px; }
+.hand-list li { font-size: 13.5px; line-height: 1.72; padding-left: 15px; position: relative; }
+.hand-list li::before { content: ""; position: absolute; left: 0; top: 9px; width: 6px; height: 6px; border-radius: 50%; }
+.hand-card.good li::before { background: var(--accent); }
+.hand-card.warn li::before { background: var(--danger); }
+
+/* ===== 02 商业模型与价值阶梯组件 ===== */
+.dual-bar { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-bottom: 20px; }
+.dual-box {
+  border-radius: 15px; padding: 22px 24px;
+  border: 1px solid rgba(159, 121, 63, 0.24); background: #ffffff;
+}
+.dual-box.c2 {
+  background: linear-gradient(155deg, #193f32, #255140); color: #eef5ea; border-color: #255140;
+}
+.dual-box.c2 h3 { color: #fff; }
+.dual-box.c2 p { color: rgba(235, 244, 234, 0.88); }
+.dual-badge {
+  display: inline-block; font-size: 11px; font-weight: 600;
+  padding: 3px 10px; border-radius: 999px; margin-bottom: 10px;
+}
+.c1 .dual-badge { background: var(--wash); color: var(--accent); }
+.c2 .dual-badge { background: rgba(208, 231, 162, 0.18); color: var(--highlight); }
+.dual-box h3 { font-family: var(--serif); font-size: 20px; font-weight: 500; margin-bottom: 7px; }
+.dual-box p { font-size: 13.5px; line-height: 1.8; color: var(--muted); }
+
+.ladder-box {
+  background: #ffffff; border: 1px solid rgba(159, 121, 63, 0.24);
+  border-radius: 15px; padding: 24px 26px;
+}
+.ladder-svg { width: 100%; height: auto; margin: 8px 0 16px; }
+.curve-price { font-family: Georgia, serif; font-size: 14px; font-weight: 600; fill: var(--ink); }
+.curve-price.top { font-size: 16px; fill: #966b2d; }
+.curve-lv { font-family: var(--sans); font-size: 11px; fill: var(--muted); }
+.ladder-cards { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+.lcard {
+  padding: 15px 14px; border-radius: 11px;
+  background: #faf8f2; border: 1px solid #ebe2cf;
+  display: flex; flex-direction: column;
+}
+.lcard.top { background: #1a4133; color: #f2f7ee; border-color: #244f3e; }
+.lcard.top h4, .lcard.top strong { color: #fff; }
+.lcard.top small { color: #d0e0d4; }
+.lcard span { font-size: 10.5px; font-weight: 600; color: var(--warm); }
+.lcard.top span { color: var(--highlight); }
+.lcard strong { font-family: Georgia, serif; font-size: 18px; color: var(--ink); margin: 4px 0 6px; }
+.lcard h4 { font-size: 13px; line-height: 1.45; margin-bottom: 6px; }
+.lcard small { font-size: 11.5px; color: var(--muted); line-height: 1.62; margin-top: auto; }
+
+/* ===== 03 落地执行实操路线组件 ===== */
+.launch72 {
+  background: linear-gradient(145deg, #173c31, #22503f);
+  color: #f3f7ef; border-radius: 16px; padding: 28px 30px;
+  margin-bottom: 22px; box-shadow: 0 12px 32px rgba(17, 45, 36, 0.14);
+}
+.l72-top { display: flex; justify-content: space-between; align-items: flex-end; flex-wrap: wrap; gap: 12px; margin-bottom: 18px; }
+.l72-top small {
+  display: inline-block; font-size: 11px; font-weight: 600;
+  padding: 2px 10px; border-radius: 999px;
+  background: rgba(208, 231, 162, 0.16); color: var(--highlight); margin-bottom: 8px;
+}
+.l72-top h3 { font-family: var(--serif); font-size: 22px; font-weight: 500; color: #fff; }
+.l72-pill {
+  font-size: 12px; padding: 6px 14px; border-radius: 999px;
+  background: rgba(235, 208, 158, 0.15); border: 1px solid rgba(235, 208, 158, 0.35);
+  color: #f0d7a6;
+}
+.l72-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 13px; }
+.l72-item {
+  padding: 16px 15px; border-radius: 12px;
+  background: rgba(255, 255, 255, 0.07); border: 1px solid rgba(208, 231, 162, 0.18);
+}
+.l72-item b { display: block; font-family: Georgia, serif; font-size: 22px; font-weight: 400; color: #ebd09e; margin-bottom: 6px; }
+.l72-item h4 { font-size: 14.5px; color: #fff; margin-bottom: 6px; }
+.l72-item p { font-size: 12.5px; color: #d4e3d8; line-height: 1.7; }
+.l72-stop {
+  margin-top: 15px; padding: 11px 15px; border-radius: 9px;
+  background: rgba(11, 30, 23, 0.52); font-size: 12px; color: #e5dac5;
+  display: flex; flex-wrap: wrap; gap: 8px 18px;
+}
+.l72-stop strong { color: #edd09a; }
+
+.stage-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.stage-card {
+  background: #ffffff; border: 1px solid #cddbc1;
+  border-radius: 15px; padding: 22px 22px 20px;
+  display: flex; flex-direction: column;
+}
+.st-tag {
+  font-size: 11px; font-weight: 600; padding: 4px 11px; border-radius: 999px;
+  width: fit-content; margin-bottom: 12px; background: var(--accent); color: var(--highlight);
+}
+.stage-card.s2 .st-tag { background: #3b6b50; color: #edf6e4; }
+.stage-card.s3 .st-tag { background: #9f793f; color: #fffaf0; }
+.stage-card h3 { font-family: var(--serif); font-size: 19px; font-weight: 500; margin-bottom: 6px; }
+.stage-card .st-goal { font-size: 12.5px; color: var(--muted); margin-bottom: 14px; line-height: 1.65; }
+.st-list { list-style: none; display: grid; gap: 10px; flex: 1; }
+.st-list li { font-size: 13px; line-height: 1.72; padding-left: 16px; position: relative; }
+.st-list li::before { content: "▸"; position: absolute; left: 0; top: 0; color: var(--gold); font-size: 12px; }
+.st-check {
+  margin-top: 15px; padding: 10px 12px; border-radius: 9px;
+  background: var(--wash); border: 1px solid #d5e2c9;
+  font-size: 11.5px; color: var(--accent); font-weight: 500; line-height: 1.6;
+}
+
+/* ===== 04 数据看板与轻量折叠明细组件 ===== */
+.viz-tri {
+  display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 0.9fr);
+  gap: 18px; margin-bottom: 20px;
+}
+.bar-list { display: grid; gap: 10px; }
+.bar-row {
+  display: grid; grid-template-columns: minmax(110px, 160px) 1fr 62px;
+  align-items: center; gap: 10px; padding: 5px 6px; border-radius: 7px;
+}
+.bar-lbl { font-size: 12px; color: var(--ink); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.bar-lbl b { font-family: var(--mono); font-size: 10px; color: var(--warm); margin-right: 5px; }
+.bar-track { height: 9px; border-radius: 999px; background: var(--wash); overflow: hidden; }
+.bar-track i { display: block; height: 100%; border-radius: 999px; }
+.bar-val { font-family: Georgia, serif; font-size: 13px; font-weight: 600; color: var(--ink); text-align: right; font-variant-numeric: tabular-nums; }
+.donut-box { display: flex; flex-direction: column; align-items: center; gap: 11px; }
+.donut-big { font-family: Georgia, serif; font-size: 21px; fill: var(--ink); }
+.donut-sub { font-family: var(--sans); font-size: 10.5px; fill: var(--muted); }
+.mini-leg { width: 100%; display: grid; gap: 6px; font-size: 11.5px; }
+.mini-leg div { display: flex; align-items: center; gap: 7px; color: var(--ink-body); }
+.mini-leg i { width: 8px; height: 8px; border-radius: 50%; flex-shrink: 0; }
+.mini-leg b { margin-left: auto; font-family: var(--mono); color: var(--ink); font-size: 11px; }
+
+.more-details { margin-top: 14px; }
+.more-details summary {
+  list-style: none; cursor: pointer; font-size: 12.5px; font-weight: 600; color: var(--accent);
+  padding: 9px 13px; border-radius: 9px; background: var(--wash); border: 1px solid #d4e0c8;
+  display: flex; justify-content: space-between; align-items: center;
+}
+.more-details summary::-webkit-details-marker { display: none; }
+.more-body { margin-top: 12px; display: grid; gap: 10px; }
+.sample-box {
+  background: var(--paper); border-left: 3px solid var(--gold);
+  border-radius: 0 9px 9px 0; padding: 12px 14px; font-size: 12.8px; line-height: 1.8;
+}
+.sample-box strong { display: block; font-size: 12px; color: var(--accent); margin-bottom: 4px; }
+
+/* ===== 05 提效工具与口令卡片 ===== */
+.prompt-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.pcard {
+  background: #ffffff; border: 1px solid #d0ddd3; border-radius: 14px;
+  padding: 18px 20px; display: flex; flex-direction: column; min-width: 0;
+}
+.pcard small { font-size: 11px; color: var(--warm); font-weight: 600; margin-bottom: 5px; }
+.pcard h4 { font-size: 14.5px; margin-bottom: 10px; }
+.pcard pre {
+  font-family: var(--sans); white-space: pre-wrap; word-break: break-word;
+  font-size: 12px; line-height: 1.75; color: var(--ink-body);
+  background: #f5f8f5; border: 1px solid #e1eae3;
+  border-radius: 9px; padding: 12px 14px; flex: 1;
+}
+
+/* ===== 06 心法、隐形钩子与品牌铭牌 ===== */
+.quotes-4 { display: grid; grid-template-columns: 1fr 1fr; gap: 15px; margin-bottom: 20px; }
+.qbox { background: #ffffff; border: 1px solid #e7decb; border-radius: 14px; padding: 18px 22px; }
+.qbox b { display: block; font-family: Georgia, serif; font-size: 30px; line-height: 0.7; color: var(--gold); opacity: 0.75; margin-bottom: 7px; }
+.qbox p { font-family: var(--serif); font-size: 15px; line-height: 1.85; color: var(--ink); }
+
+.hooks-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 15px; margin-bottom: 22px; }
+.hcard {
+  background: #ffffff; border: 1px solid #e5dbc6; border-radius: 14px;
+  padding: 20px 22px; display: flex; flex-direction: column;
+}
+.hcard span {
+  font-size: 11px; font-weight: 600; color: #7c5b2d;
+  background: var(--gold-soft); border: 1px solid var(--gold-line);
+  padding: 3px 10px; border-radius: 999px; width: fit-content; margin-bottom: 10px;
+}
+.hcard h4 { font-size: 15px; margin-bottom: 7px; }
+.hcard p { font-size: 12.5px; color: var(--muted); line-height: 1.75; flex: 1; }
+.hcard em {
+  font-style: normal; display: block; margin-top: 12px; padding-top: 9px;
+  border-top: 1px dashed #e6dcc8; font-size: 11.5px; color: var(--accent); font-weight: 500;
+}
+
+.colophon {
+  background: #ffffff; border: 1px solid #d8ceb7; border-radius: 16px;
+  padding: 30px 34px; display: grid;
+  grid-template-columns: minmax(0, 1.3fr) minmax(260px, 0.9fr);
+  gap: 28px; align-items: center;
+}
+.co-left { display: flex; align-items: center; gap: 22px; min-width: 0; }
+.co-logo {
+  width: 96px; height: 96px; border-radius: 18px; background: #fff;
+  border: 1px solid var(--line); box-shadow: 0 8px 22px rgba(23, 60, 49, 0.08);
+  display: grid; place-items: center; padding: 12px; flex-shrink: 0;
+}
+.co-eyebrow { font-size: 11px; font-weight: 600; letter-spacing: 1px; color: var(--warm); margin-bottom: 5px; }
+.co-title { font-family: var(--serif); font-size: 26px; font-weight: 500; color: var(--ink); letter-spacing: 1px; }
+.co-slogan { font-size: 14.5px; font-weight: 500; color: var(--accent); margin-top: 7px; line-height: 1.65; }
+.co-desc { font-size: 12px; color: var(--muted); margin-top: 6px; line-height: 1.7; }
+
+.co-right { background: var(--sidebar); color: #eef5ea; border-radius: 14px; padding: 22px 24px; min-width: 0; }
+.co-right small { display: block; font-size: 11px; letter-spacing: 1px; color: var(--highlight); margin-bottom: 6px; }
+.co-right h4 { font-family: var(--serif); font-size: 18px; font-weight: 500; color: #fff; margin-bottom: 12px; }
+.co-rows { display: grid; gap: 9px; }
+.co-row {
+  display: flex; align-items: center; justify-content: space-between; gap: 10px;
+  padding: 9px 12px; border-radius: 8px;
+  background: rgba(255, 255, 255, 0.06); border: 1px solid rgba(208, 231, 162, 0.14);
+}
+.co-row span { font-size: 12px; color: #bdd0c3; }
+.co-row strong { font-family: var(--mono); font-size: 13.5px; color: var(--highlight); }
+.co-row strong.txt { font-family: var(--sans); font-size: 12.5px; color: #f3f7ef; font-weight: 500; }
+.co-tip { margin-top: 11px; font-size: 11.5px; color: #a7beb0; line-height: 1.7; }
+
+.foot {
+  margin-top: 26px; padding: 4px 6px 0;
+  display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px;
+  font-size: 11.5px; color: var(--muted);
+}
+
+/* ===== 响应式适配（1440px 桌面 / 720px 右侧窗 / 390px 手机均零溢出） ===== */
+@media (max-width: 1120px) {
+  .hero, .colophon, .viz-tri { grid-template-columns: 1fr; }
+  .ladder-cards, .l72-grid { grid-template-columns: repeat(2, 1fr); }
+  .stage-grid, .prompt-grid, .hooks-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 900px) {
+  .read-bar { left: 0; top: 52px; }
+  .shell { display: block; }
+  .sidebar {
+    position: fixed; inset: 0 0 auto 0; width: 100%; height: 52px; padding: 0 12px;
+    flex-direction: row; align-items: center; overflow-x: auto; overflow-y: hidden;
+  }
+  .side-brand { border-bottom: none; padding: 0 12px 0 0; flex-shrink: 0; }
+  .side-brand img, .side-brand svg { width: 26px; height: 26px; }
+  .side-brand strong { font-size: 14.5px; }
+  .side-brand small, .side-cap, .side-foot { display: none; }
+  .side-nav { display: flex; gap: 4px; margin: 0; flex-shrink: 0; }
+  .side-nav a { padding: 6px 10px; font-size: 12px; white-space: nowrap; }
+  .side-nav a b { display: none; }
+
+  main { margin-left: 0; width: 100%; padding-top: 52px; }
+  .topbar { top: 52px; padding: 0 16px; height: 48px; }
+  .crumb-pre, .top-tag { display: none; }
+  .wrap { padding: 16px 14px 52px; }
+  .chapter { margin-top: 24px; padding: 22px 16px 24px; border-radius: 16px; }
+  .ch-head { padding-bottom: 16px; margin-bottom: 18px; }
+  .ch-head h2 { font-size: 20px; gap: 10px; align-items: flex-start; }
+  .h2-num { min-width: 34px; height: 28px; font-size: 16px; border-radius: 8px; margin-top: 1px; }
+  .logic-map { grid-template-columns: repeat(2, minmax(0, 1fr)); padding: 12px; gap: 8px; }
+  .hero-l { padding: 24px 18px; }
+  .hero-l h1 { font-size: 32px; }
+  .hero-sub { font-size: 17px; }
+  .hero-meta { grid-template-columns: 1fr 1fr; }
+  .hr-head { flex-wrap: wrap; gap: 8px; }
+  .hr-brand-txt strong { font-size: 15.5px; }
+  .hero-r, .launch72, .colophon, .card, .ladder-box, .diag-hero { padding: 18px 16px; }
+  .grid-2, .hand-grid, .dual-bar, .quotes-4, .l72-grid, .ladder-cards { grid-template-columns: 1fr; }
+  .co-left { flex-direction: column; align-items: flex-start; gap: 14px; }
+  .co-row { flex-direction: column; align-items: flex-start; gap: 3px; }
+  .bar-row { grid-template-columns: 110px 1fr 54px; }
+}
+@media print {
+  .sidebar, .topbar, .read-bar { display: none !important; }
+  main { margin-left: 0 !important; width: 100% !important; padding-top: 0 !important; }
+  .wrap { max-width: none; padding: 0; }
+}
+</style>
+</head>
+<body>
+
+<div class="read-bar" aria-hidden="true"><i id="readBar"></i></div>
+
+<div class="shell">
+  <!-- 左侧深墨绿品牌导航 -->
+  <aside class="sidebar" aria-label="章节导航">
+    <a class="side-brand" href="#s0">
+      <!-- 品牌 Logo 槽位（有透明图时换 <img> Base64；无图时默认用高质感几何 SVG 徽标） -->
+      <svg viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <rect x="2" y="2" width="36" height="36" rx="10" fill="#244b38" stroke="#d0e7a2" stroke-width="1.5"/>
+        <path d="M20 9 L29 24 H11 Z" fill="none" stroke="#d0e7a2" stroke-width="2" stroke-linejoin="round"/>
+        <circle cx="20" cy="27" r="3" fill="#eed4a2"/>
+      </svg>
+      <div>
+        <strong>青松咨询工作室</strong>
+        <small>深度咨询交付工作台</small>
+      </div>
+    </a>
+
+    <div class="side-cap">板块目录 · 逻辑直达</div>
+    <nav class="side-nav" id="sideNav">
+      <a href="#s0" class="active"><b>00</b>总览与数据统计</a>
+      <a href="#s1"><b>01</b>核心诊断与底牌</a>
+      <a href="#s2"><b>02</b>盈利模型与阶梯</a>
+      <a href="#s3"><b>03</b>落地执行路线</a>
+      <a href="#s4"><b>04</b>实测数据与选题</a>
+      <a href="#s5"><b>05</b>提效工具与口令</a>
+      <a href="#s6"><b>06</b>复盘与长期支持</a>
+    </nav>
+
+    <div class="side-foot">
+      <p class="side-slogan">专注服务专业顾问与独立工作室，提供可落地的增长与交付方案。</p>
+      <div class="side-wx">
+        <span>顾问微信</span>
+        <strong>your_wechat_id</strong>
+      </div>
+    </div>
+  </aside>
+
+  <main>
+    <header class="topbar">
+      <div class="crumb">
+        <span class="crumb-pre">林川老师 · 深度咨询交付</span>
+        <span class="crumb-pre">/</span>
+        <strong id="crumbNow">00 · 总览与数据统计</strong>
+      </div>
+      <div class="top-right">
+        <span class="top-tag">青松咨询 · 专属交付</span>
+        <a class="top-cta" href="#s6">联系顾问 · your_wechat_id</a>
+      </div>
+    </header>
+
+    <div class="wrap">
+      <!-- 00 · 扉页总览 + 全中文标题数据看板 + 全局逻辑脉络导览条 -->
+      <section class="hero-sec" id="s0" data-label="00 · 总览与数据统计">
+        <div class="hero">
+          <div class="hero-l">
+            <div class="hero-kicker"><i></i>青松咨询工作室 · 深度咨询专属交付</div>
+            <h1>林川老师</h1>
+            <p class="hero-sub">空间设计顾问 · 获客与高客单转化蓝图</p>
+            <div class="hero-thesis">
+              <strong>本场一句话总纲：</strong>停掉低转化的“纯效果图搬运”，切回<strong>「旧房痛点改造 + 预算拆解」</strong>实拍路线——先用 <strong>199 元平面诊断卡</strong> 筛出真正在装修改造的精准业主，再顺势承接全案设计与远程监理高客单。
+            </div>
+            <div class="hero-meta">
+              <div class="hm"><span>现状约束</span><strong>独立交付 · 精力有限</strong></div>
+              <div class="hm"><span>核心定位</span><strong>小户型预算拆解顾问</strong></div>
+              <div class="hm"><span>既有优势</span><strong>12 年一线施工经验</strong></div>
+              <div class="hm"><span>增长主线</span><strong>先筛选诊断 → 后全案升级</strong></div>
+            </div>
+          </div>
+
+          <div class="hero-r">
+            <div class="hr-head">
+              <div class="hr-brand">
+                <svg viewBox="0 0 36 36" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <rect x="2" y="2" width="32" height="32" rx="9" fill="rgba(208,231,162,0.14)" stroke="#d0e7a2" stroke-width="1.4"/>
+                  <path d="M18 8 L26 22 H10 Z" fill="none" stroke="#d0e7a2" stroke-width="1.8" stroke-linejoin="round"/>
+                  <circle cx="18" cy="25" r="2.6" fill="#eed4a2"/>
+                </svg>
+                <div class="hr-brand-txt">
+                  <strong>本场交付 · 核心数据统计</strong>
+                  <small>全部结论基于本场深度咨询核验梳理</small>
+                </div>
+              </div>
+              <span class="hr-date">示例日期</span>
+            </div>
+
+            <div class="kpi-grid">
+              <div class="kpi">
+                <strong>4<em>级</em></strong>
+                <span>产品价值阶梯</span>
+                <small>从轻诊断到全案定制</small>
+              </div>
+              <div class="kpi gold">
+                <strong>3<em>阶段</em></strong>
+                <span>90 天落地路线</span>
+                <small>72 小时破冰立刻启动</small>
+              </div>
+              <div class="kpi">
+                <strong>80<em>篇</em></strong>
+                <span>对标样本拆解</span>
+                <small>高询盘改造选题归类</small>
+              </div>
+              <div class="kpi gold">
+                <strong>3<em>套</em></strong>
+                <span>即用 AI 提效口令</span>
+                <small>拆稿·报价单·诊断书</small>
+              </div>
+            </div>
+
+            <div class="hr-foot">
+              <b>阅读指引：</b>页面按「诊断 → 模型 → 实操 → 数据 → 工具 → 复盘」6 个独立色区排布，无须勾选填表，按顺序轻松浏览即可。
+            </div>
+          </div>
+        </div>
+
+        <nav class="logic-map" aria-label="六步逻辑脉络">
+          <a class="lm-item" href="#s1"><span class="lm-no">01</span><div class="lm-text"><strong>看清卡点</strong><small>核心诊断与底牌</small></div></a>
+          <a class="lm-item gold" href="#s2"><span class="lm-no">02</span><div class="lm-text"><strong>理顺赚钱</strong><small>产品与报价阶梯</small></div></a>
+          <a class="lm-item" href="#s3"><span class="lm-no">03</span><div class="lm-text"><strong>照表执行</strong><small>72h 与三阶段</small></div></a>
+          <a class="lm-item" href="#s4"><span class="lm-no">04</span><div class="lm-text"><strong>拿来就拍</strong><small>数据看板与选题</small></div></a>
+          <a class="lm-item" href="#s5"><span class="lm-no">05</span><div class="lm-text"><strong>借力提效</strong><small>AI 实操口令</small></div></a>
+          <a class="lm-item gold" href="#s6"><span class="lm-no">06</span><div class="lm-text"><strong>持续校准</strong><small>复盘与长期支持</small></div></a>
+        </nav>
+      </section>
+
+      <!-- 01 · 核心诊断（洁白深森分区） -->
+      <section class="chapter ch-01" id="s1" data-label="01 · 核心诊断与底牌">
+        <div class="ch-head">
+          <div class="ch-title-wrap">
+            <span class="ch-step-pill">第一板块 · 先找准病根再动手</span>
+            <h2><span class="h2-num">01</span>核心诊断：看清当前卡点与真实底牌</h2>
+            <p>先用两张图看懂为什么“作品越发越精美，询盘反而越来越少”，再盘点最值钱的既有优势。</p>
+          </div>
+        </div>
+
+        <div class="diag-hero">
+          <small>本场核心判断</small>
+          <h3>不是设计实力不够，而是内容都在吸引<em>“收藏美图的路人”</em>，没有筛出<em>“正在拆改的业主”</em></h3>
+          <p>纯效果图只会带来“好看但买不起”的泛赞；把 12 年工地避坑经验做成“户型痛点 + 预算拆解”，单条播放不用破万就能带来高意向私信。</p>
+        </div>
+
+        <div class="grid-2">
+          <article class="card">
+            <div class="card-head">
+              <h3>内容结构纠偏对比</h3>
+              <span>当前失衡 vs 目标配比</span>
+            </div>
+            <div class="drift-item">
+              <div class="drift-top"><span>现状：纯成品效果图占比过高</span><b class="bad">泛流量 75%</b></div>
+              <div class="sbar"><i class="b-red" style="width:75%"></i><i class="b-gray" style="width:25%"></i></div>
+              <div class="drift-sub"><span>收藏多但无咨询 75%</span><span>真实痛点干货 25%</span></div>
+            </div>
+            <div class="drift-item" style="margin-bottom:0">
+              <div class="drift-top"><span>目标：痛点拆解 + 预算透明主导</span><b class="good">高意向 80%</b></div>
+              <div class="sbar"><i class="b-green" style="width:55%"></i><i class="b-gold" style="width:25%"></i><i class="b-gray" style="width:20%"></i></div>
+              <div class="drift-sub"><span>户型痛点拆解 55%</span><span>预算与避坑 25%</span><span>交付实拍 20%</span></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-head">
+              <h3>五维能力现状 vs 目标雷达</h3>
+              <span>高清内联 SVG 诊断图</span>
+            </div>
+            <div class="radar-wrap">
+              <svg class="radar-svg" viewBox="0 0 340 245" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="五维能力对比雷达图">
+                <g transform="translate(170,126)" fill="none" stroke="#dce3d6" stroke-width="1">
+                  <polygon points="0,-84 80,-26 49,68 -49,68 -80,-26"/>
+                  <polygon points="0,-56 53,-17 33,45 -33,45 -53,-17"/>
+                  <polygon points="0,-28 27,-9 16,23 -16,23 -27,-9"/>
+                  <line x1="0" y1="0" x2="0" y2="-84"/>
+                  <line x1="0" y1="0" x2="80" y2="-26"/>
+                  <line x1="0" y1="0" x2="49" y2="68"/>
+                  <line x1="0" y1="0" x2="-49" y2="68"/>
+                  <line x1="0" y1="0" x2="-80" y2="-26"/>
+                  <!-- 目标态 -->
+                  <polygon points="0,-78 72,-23 44,61 -42,58 -70,-22" fill="rgba(36,75,56,0.16)" stroke="#244b38" stroke-width="2"/>
+                  <!-- 当前态 -->
+                  <polygon points="0,-74 36,-12 20,28 -24,33 -68,-21" fill="rgba(184,147,90,0.24)" stroke="#b8935a" stroke-width="2" stroke-dasharray="4 3"/>
+                </g>
+                <text class="radar-lbl" x="170" y="28" text-anchor="middle">专业功底</text>
+                <text class="radar-lbl" x="262" y="102" text-anchor="start">精准获客</text>
+                <text class="radar-lbl" x="228" y="214" text-anchor="start">产品阶梯</text>
+                <text class="radar-lbl" x="112" y="214" text-anchor="end">私域承接</text>
+                <text class="radar-lbl" x="78" y="102" text-anchor="end">交付口碑</text>
+              </svg>
+              <div class="radar-legend">
+                <span><i style="background:#b8935a"></i>当前现状</span>
+                <span><i style="background:#244b38"></i>90 天优化目标</span>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="hand-grid">
+          <article class="hand-card good">
+            <h3>真实优势底牌 <em>直接放大</em></h3>
+            <ul class="hand-list">
+              <li><strong>12 年一线施工经验：</strong>懂水电与预算坑，比纯画图设计师更有信任背书。</li>
+              <li><strong>真实完工旧改案例库：</strong>手头已有 30+ 套前后对比实拍，无需从零编故事。</li>
+              <li><strong>高转介绍口碑：</strong>过往客户复购与介绍率高，缺的是标准化前置筛选入口。</li>
+            </ul>
+          </article>
+          <article class="hand-card warn">
+            <h3>必须立刻止损的消耗 <em>马上砍掉</em></h3>
+            <ul class="hand-list">
+              <li><strong>停止免费看户型半小时：</strong>免费咨询消耗精力且客户不珍惜，必须改用付费轻诊断卡筛选。</li>
+              <li><strong>停止发无解说纯效果图：</strong>没有痛点与造价说明的图集无法沉淀高净值业主。</li>
+              <li><strong>停止手工逐字写报价拆解：</strong>用 AI 模板固化结构，把时间留给高客单沟通。</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <!-- 02 · 盈利模型与阶梯（暖金沙色分区） -->
+      <section class="chapter ch-02" id="s2" data-label="02 · 盈利模型与阶梯">
+        <div class="ch-head">
+          <div class="ch-title-wrap">
+            <span class="ch-step-pill">第二板块 · 先理顺变现漏斗</span>
+            <h2><span class="h2-num">02</span>双轨收入模型与四级产品价值阶梯</h2>
+            <p>用轻门槛诊断筛选诚意业主，稳住现金流的同时逐步拉升全案与远程陪跑客单。</p>
+          </div>
+        </div>
+
+        <div class="dual-bar">
+          <div class="dual-box c1">
+            <span class="dual-badge">第一曲线 · 稳健现金流</span>
+            <h3>标准化平面诊断 + 远程改造方案</h3>
+            <p>通过 199 元轻诊断建立信任，高频转化 2,980 元远程平面与预算拆解包，打破地域限制。</p>
+          </div>
+          <div class="dual-box c2">
+            <span class="dual-badge">第二曲线 · 高客单利润池</span>
+            <h3>全案设计托管 + 节点施工陪跑</h3>
+            <p>从轻诊断筛选出的同城高预算业主，顺理成章升级 1.8 万–5 万元级全案设计，告别低价内卷。</p>
+          </div>
+        </div>
+
+        <div class="ladder-box">
+          <div class="card-head">
+            <h3>四级产品价值递进曲线</h3>
+            <span>按客户信任深度自然向上承接</span>
+          </div>
+          <svg class="ladder-svg" viewBox="0 0 920 170" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="四级产品价值阶梯曲线">
+            <defs>
+              <linearGradient id="areaGrad" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#244b38" stop-opacity="0.22"/>
+                <stop offset="100%" stop-color="#244b38" stop-opacity="0.02"/>
+              </linearGradient>
+            </defs>
+            <path d="M70,136 C210,132 280,110 350,104 C490,92 560,64 630,54 C740,40 800,32 850,24 L850,148 L70,148 Z" fill="url(#areaGrad)"/>
+            <path d="M70,136 C210,132 280,110 350,104 C490,92 560,64 630,54 C740,40 800,32 850,24" fill="none" stroke="#244b38" stroke-width="3"/>
+            <circle cx="70" cy="136" r="6" fill="#244b38"/>
+            <circle cx="350" cy="104" r="6" fill="#244b38"/>
+            <circle cx="630" cy="54" r="6" fill="#9f793f"/>
+            <circle cx="850" cy="24" r="8" fill="#173c31" stroke="#d0e7a2" stroke-width="2.5"/>
+            <text class="curve-price" x="70" y="122" text-anchor="middle">¥199</text>
+            <text class="curve-lv" x="70" y="164" text-anchor="middle">L1 轻筛诊断</text>
+            <text class="curve-price" x="350" y="90" text-anchor="middle">¥2,980</text>
+            <text class="curve-lv" x="350" y="164" text-anchor="middle">L2 远程方案</text>
+            <text class="curve-price" x="630" y="40" text-anchor="middle">¥9,800</text>
+            <text class="curve-lv" x="630" y="164" text-anchor="middle">L3 施工陪跑</text>
+            <text class="curve-price top" x="850" y="14" text-anchor="middle">¥28,000+</text>
+            <text class="curve-lv" x="850" y="164" text-anchor="middle">L4 全案定制</text>
+          </svg>
+          <div class="ladder-cards">
+            <div class="lcard"><span>L1 · 筛出真需求</span><strong>¥199</strong><h4>户型痛点 1v1 轻诊断</h4><small>20 分钟语音 + 3 条核心改动清单，抵扣后续全案费。</small></div>
+            <div class="lcard"><span>L2 · 远程现金流</span><strong>¥2,980</strong><h4>平面布局 + 预算拆解包</h4><small>标准化图纸与避坑清单，不限城市可复购。</small></div>
+            <div class="lcard"><span>L3 · 安心省心</span><strong>¥9,800</strong><h4>关键节点线上陪跑</h4><small>水电/泥木/主材关键验收把关，高满意度低耗时。</small></div>
+            <div class="lcard top"><span>L4 · 利润核心</span><strong>¥28,000+</strong><h4>旧房全案设计交付</h4><small>每月仅接 2–3 套，确保作品质感与高转介绍。</small></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 03 · 落地执行路线（柔芽浅绿分区） -->
+      <section class="chapter ch-03" id="s3" data-label="03 · 落地执行路线">
+        <div class="ch-head">
+          <div class="ch-title-wrap">
+            <span class="ch-step-pill">第三板块 · 拿回去照着干</span>
+            <h2><span class="h2-num">03</span>落地执行实操路线：72 小时破冰到 90 天放量</h2>
+            <p>不追求一次把所有事做到满分，先用 72 小时跑通第一条真实成交闭环，再按三阶段稳步推进。</p>
+          </div>
+        </div>
+
+        <div class="launch72">
+          <div class="l72-top">
+            <div>
+              <small>黄金 72 小时启动卡</small>
+              <h3>先做这 4 件小事，本周就拿到第一批精准询盘</h3>
+            </div>
+            <span class="l72-pill">目标：3 天上线引流卡 + 首条痛点拆解视频</span>
+          </div>
+          <div class="l72-grid">
+            <div class="l72-item"><b>01</b><h4>翻出 3 套旧改素材</h4><p>挑出改动反差最大的 3 套完工手机原图与平面草图，不必补拍精修大片。</p></div>
+            <div class="l72-item"><b>02</b><h4>上线 199 元诊断卡</h4><p>写明 3 条交付物与预约流程，放到简介与朋友圈置顶，立刻停掉免费长聊。</p></div>
+            <div class="l72-item"><b>03</b><h4>发第 1 条痛点拆解</h4><p>用手机口播 + 户型图标注，60 秒讲透“80㎡暗厨怎么花 2 万改出餐厨一体”。</p></div>
+            <div class="l72-item"><b>04</b><h4>留存 5 条高频提问</h4><p>把评论与私信里业主问得最多的 5 个预算卡点记下来，直接成为下周选题。</p></div>
+          </div>
+          <div class="l72-stop">
+            <span><strong>本周暂停项：</strong>暂不花钱投流</span>
+            <span><strong>暂不建复杂官网：</strong>先用单页交付与私信闭环</span>
+            <span><strong>唯一验收线：</strong>发出 1 条痛点视频并跑通 1 单轻诊断</span>
+          </div>
+        </div>
+
+        <div class="stage-grid">
+          <article class="stage-card s1">
+            <span class="st-tag">第一阶段 · 第 1–3 周</span>
+            <h3>跑通内容钩子与轻诊断</h3>
+            <p class="st-goal">验证哪类户型痛点最能带来精准私信，完成首批 5–8 单 199 元轻诊断。</p>
+            <ul class="st-list">
+              <li><strong>周更 3 条痛点拆解：</strong>固定“户型原图 → 3 大硬伤 → 预算级解法”结构。</li>
+              <li><strong>沉淀标准诊断模板：</strong>每次咨询结束 10 分钟输出一页诊断摘要，拉满专业度。</li>
+            </ul>
+            <div class="st-check">验收标志：稳定产生精准私信，轻诊断转化为 L2 方案达到 20%+。</div>
+          </article>
+          <article class="stage-card s2">
+            <span class="st-tag">第二阶段 · 第 4–8 周</span>
+            <h3>固化案例证据与远程包</h3>
+            <p class="st-goal">把高频成交的远程方案流程做成标准化交付件，拉升客单与人效。</p>
+            <ul class="st-list">
+              <li><strong>每周 1 篇客户对比复盘：</strong>讲清真实改造预算与避坑细节，强化信任。</li>
+              <li><strong>引入 AI 辅助起草清单：</strong>把预算拆解与材料核对耗时缩短一半。</li>
+            </ul>
+            <div class="st-check">验收标志：月稳定承接 6–10 单远程包，交付节奏从容不透支。</div>
+          </article>
+          <article class="stage-card s3">
+            <span class="st-tag">第三阶段 · 第 9–12 周</span>
+            <h3>放大全案利润与老客转介绍</h3>
+            <p class="st-goal">从精准私域中每月稳接 2–3 套高客单全案，建立专属客户复盘节奏。</p>
+            <ul class="st-list">
+              <li><strong>开放限额全案排期：</strong>每月公示可接名额，以稀缺感取代被动比价。</li>
+              <li><strong>交付后回访打卡机制：</strong>完工邀请业主晒实景，自然撬动熟人转介绍。</li>
+            </ul>
+            <div class="st-check">验收标志：形成“内容筛客 → 轻诊断 → 高客单全案”自运转飞轮。</div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 04 · 实测数据与选题（纯净白底翠绿分区） -->
+      <section class="chapter ch-04" id="s4" data-label="04 · 实测数据与选题">
+        <div class="ch-head">
+          <div class="ch-title-wrap">
+            <span class="ch-step-pill">第四板块 · 数据驱动少走弯路</span>
+            <h2><span class="h2-num">04</span>高询盘内容数据看板与核心选题方向</h2>
+            <p>基于 80 篇同赛道样本表现拆解，优先押注高咨询率、低制作门槛的实拍选题。</p>
+          </div>
+        </div>
+
+        <div class="viz-tri">
+          <article class="card">
+            <div class="card-head">
+              <h3>四类选题平均询盘效率排行</h3>
+              <span>同赛道 80 篇样本均值</span>
+            </div>
+            <div class="bar-list">
+              <div class="bar-row"><span class="bar-lbl"><b>01</b>老破小预算拆解</span><div class="bar-track"><i style="width:94%;background:linear-gradient(90deg,#173c31,#3e7457)"></i></div><span class="bar-val">9.4 分</span></div>
+              <div class="bar-row"><span class="bar-lbl"><b>02</b>畸形户型爆改实录</span><div class="bar-track"><i style="width:82%;background:linear-gradient(90deg,#244b38,#649468)"></i></div><span class="bar-val">8.2 分</span></div>
+              <div class="bar-row"><span class="bar-lbl"><b>03</b>工地水电避坑清单</span><div class="bar-track"><i style="width:68%;background:linear-gradient(90deg,#967449,#c7a268)"></i></div><span class="bar-val">6.8 分</span></div>
+              <div class="bar-row"><span class="bar-lbl"><b>04</b>纯美观效果图合集</span><div class="bar-track"><i style="width:24%;background:#c2ccb9"></i></div><span class="bar-val">2.4 分</span></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-head">
+              <h3>周更黄金内容配比</h3>
+              <span>每周 3 条轻松坚持</span>
+            </div>
+            <div class="donut-box">
+              <svg width="136" height="136" viewBox="0 0 136 136" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="内容配比环形图">
+                <circle cx="68" cy="68" r="50" fill="none" stroke="#edf3e4" stroke-width="18"/>
+                <circle cx="68" cy="68" r="50" fill="none" stroke="#1d4637" stroke-width="18" stroke-dasharray="173 314" transform="rotate(-90 68 68)"/>
+                <circle cx="68" cy="68" r="50" fill="none" stroke="#b8935a" stroke-width="18" stroke-dasharray="78 314" stroke-dashoffset="-173" transform="rotate(-90 68 68)"/>
+                <circle cx="68" cy="68" r="50" fill="none" stroke="#6d9870" stroke-width="18" stroke-dasharray="63 314" stroke-dashoffset="-251" transform="rotate(-90 68 68)"/>
+                <text class="donut-big" x="68" y="66" text-anchor="middle">3 条/周</text>
+                <text class="donut-sub" x="68" y="83" text-anchor="middle">低负担节奏</text>
+              </svg>
+              <div class="mini-leg">
+                <div><i style="background:#1d4637"></i>户型痛点与预算拆解<b>55%</b></div>
+                <div><i style="background:#b8935a"></i>工地避坑与选材实拍<b>25%</b></div>
+                <div><i style="background:#6d9870"></i>业主成交与改造故事<b>20%</b></div>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <details class="more-details">
+          <summary><span>展开查看首批 4 条直接可拍爆款选题示范（保持页面清爽，按需展开）</span><span>展开 ▾</span></summary>
+          <div class="more-body">
+            <div class="sample-box"><strong>选题 01 · 预算拆解</strong>《15 万硬装改造 78㎡ 两居室：哪 3 笔钱绝不能省，哪 3 笔钱最容易白花？》</div>
+            <div class="sample-box"><strong>选题 02 · 痛点爆改</strong>《进门见厅 + 暗厨无采光？只拆一面非承重墙，小户型瞬间多出独立家政间》</div>
+            <div class="sample-box"><strong>选题 03 · 避坑清单</strong>《水电验收最容易被增项的 5 个地方，开工前把这张表甩给工长》</div>
+            <div class="sample-box"><strong>选题 04 · 真实交付</strong>《远程改造实录：业主自己找本地施工队，靠这份平面与节点清单省下 4 万》</div>
+          </div>
+        </details>
+      </section>
+
+      <!-- 05 · 提效工具与口令（柔雾灰绿分区） -->
+      <section class="chapter ch-05" id="s5" data-label="05 · 提效工具与口令">
+        <div class="ch-head">
+          <div class="ch-title-wrap">
+            <span class="ch-step-pill">第五板块 · 借力 AI 省出交付时间</span>
+            <h2><span class="h2-num">05</span>高频提效 AI 口令包（复制即用）</h2>
+            <p>不学复杂编程，直接用下面 3 套口令把写稿、出诊断摘要、整理报价拆解的耗时压缩 70%。</p>
+          </div>
+        </div>
+
+        <div class="prompt-grid">
+          <article class="pcard">
+            <small>口令 01 · 口播提炼</small>
+            <h4>改造实录 → 60 秒痛点口播稿</h4>
+            <pre>这是我刚完成的一套旧房改造笔记：【粘贴户型面积、痛点、改动方案与大致预算】。
+请改写一篇 60 秒竖屏口播稿：开头 3 秒直击小户型业主痛点，用大白话讲透改动逻辑与省钱点，不堆专业术语，结尾自然引导预约 199 元户型轻诊断。</pre>
+          </article>
+          <article class="pcard">
+            <small>口令 02 · 交付提效</small>
+            <h4>语音沟通 → 1v1 户型诊断摘要</h4>
+            <pre>请根据以下 20 分钟客户沟通记录：【粘贴文字记录】，输出一页结构清晰的《户型轻诊断报告》：
+1. 当前最影响居住体验的 3 个硬伤；
+2. 优先改动建议与预算分配区间；
+3. 开工前必查 3 项避坑提醒。</pre>
+          </article>
+          <article class="pcard">
+            <small>口令 03 · 朋友圈信任</small>
+            <h4>工地随手拍 → 去推销感朋友圈</h4>
+            <pre>我今天在工地拍了一张【水电验收/瓷砖排版】照片，现场解决了一个【具体问题】。
+请写成一条 120 字以内的朋友圈：像老朋友分享日常，突出 12 年实战经验与帮业主省心避坑，不硬推销，结尾留一句轻松的咨询预约提示。</pre>
+          </article>
+        </div>
+      </section>
+
+      <!-- 06 · 复盘心法与品牌铭牌（暖金象牙收官分区） -->
+      <section class="chapter ch-06" id="s6" data-label="06 · 复盘与长期支持">
+        <div class="ch-head">
+          <div class="ch-title-wrap">
+            <span class="ch-step-pill">第六板块 · 持续校准与长期支持</span>
+            <h2><span class="h2-num">06</span>核心破局心法与下一阶段支持</h2>
+            <p>跑出首批数据后，带着真实反馈回来校准；方向稳了，结果只是时间问题。</p>
+          </div>
+        </div>
+
+        <div class="quotes-4">
+          <div class="qbox"><b>“</b><p>客户买单的从来不是最炫的效果图，而是你用一线经验帮他少踩 5 万块装修坑的确定感。</p></div>
+          <div class="qbox"><b>“</b><p>把免费咨询换成 199 元轻诊断，不是为了赚小钱，而是把宝贵时间留给真正要开工的客户。</p></div>
+        </div>
+
+        <!-- 克制高级的 3 处自然承接钩子 -->
+        <div class="hooks-grid">
+          <article class="hcard">
+            <span>带数据回来复盘</span>
+            <h4>发完首批 3 条视频随时回看</h4>
+            <p>发出首批痛点拆解视频并收到首批私信后，带上互动与提问清单回来复盘，微调钩子与转化承接话术。</p>
+            <em>最佳触发点：完成 72 小时启动卡后</em>
+          </article>
+          <article class="hcard">
+            <span>标准化交付升级</span>
+            <h4>把高频咨询沉淀成专属工具</h4>
+            <p>跑顺首批 10 单远程方案后，可把你的户型初筛问卷与报价拆解表进一步升级成自动化交付资产。</p>
+            <em>最佳触发点：远程包月稳定出单后</em>
+          </article>
+          <article class="hcard">
+            <span>青松咨询长期陪跑</span>
+            <h4>从单次诊断，走向季度业务共创</h4>
+            <p>青松咨询工作室提供季度陪跑校准、私域转化打磨与高客单产品体系升级支持，陪你稳步跑通全年业绩。</p>
+            <em>随时对接：微信 your_wechat_id</em>
+          </article>
+        </div>
+
+        <!-- 交付方品牌铭牌（仅放品牌 Logo / 几何徽标 + Slogan + 联系方式，禁用个人形象照） -->
+        <div class="colophon">
+          <div class="co-left">
+            <div class="co-logo">
+              <svg viewBox="0 0 64 64" width="64" height="64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <rect x="4" y="4" width="56" height="56" rx="14" fill="#173c31"/>
+                <path d="M32 14 L48 40 H16 Z" fill="none" stroke="#d0e7a2" stroke-width="3" stroke-linejoin="round"/>
+                <circle cx="32" cy="44" r="4.5" fill="#eed4a2"/>
+              </svg>
+            </div>
+            <div>
+              <div class="co-eyebrow">青松咨询工作室 · 专属品牌交付</div>
+              <div class="co-title">青松咨询工作室</div>
+              <div class="co-slogan">专注服务专业顾问与独立工作室，提供可落地的增长与交付方案。</div>
+              <p class="co-desc">围绕精准获客、产品阶梯、高质感交付与长期复购，陪你跑通可持续的个人业务闭环。</p>
+            </div>
+          </div>
+
+          <div class="co-right">
+            <small>复盘与联络入口</small>
+            <h4>青松咨询 · 持续陪跑支持</h4>
+            <div class="co-rows">
+              <div class="co-row">
+                <span>顾问微信</span>
+                <strong>your_wechat_id</strong>
+              </div>
+              <div class="co-row">
+                <span>复盘节点</span>
+                <strong class="txt">发完首批 3 条视频或跑通首单诊断</strong>
+              </div>
+              <div class="co-row">
+                <span>核心服务</span>
+                <strong class="txt">深度咨询 · 季度陪跑 · 交付体系升级</strong>
+              </div>
+            </div>
+            <p class="co-tip">执行中遇到选题卡壳、询盘承接或报价升级问题，随时微信联系（your_wechat_id）。</p>
+          </div>
+        </div>
+      </section>
+
+      <footer class="foot">
+        <div><strong>青松咨询工作室</strong> · 专属交付 · 微信 your_wechat_id</div>
+        <div>林川老师深度咨询专属交付版（示例样板 · 离线永久可读）</div>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<script>
+(function() {
+  const secs = Array.from(document.querySelectorAll('section[data-label]'));
+  const navs = Array.from(document.querySelectorAll('#sideNav a'));
+  const crumb = document.getElementById('crumbNow');
+  const bar = document.getElementById('readBar');
+  function sync() {
+    const y = window.scrollY || document.documentElement.scrollTop;
+    const max = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
+    if (bar) bar.style.width = Math.min(100, Math.max(0, y / max * 100)).toFixed(1) + '%';
+    let cur = secs[0];
+    for (const s of secs) if (s.getBoundingClientRect().top <= 130) cur = s;
+    if (cur) {
+      const id = '#' + cur.id;
+      navs.forEach(a => a.classList.toggle('active', a.getAttribute('href') === id));
+      if (crumb) crumb.textContent = cur.dataset.label || '';
+    }
+  }
+  window.addEventListener('scroll', sync, { passive: true });
+  window.addEventListener('resize', sync, { passive: true });
+  sync();
+})();
+</script>
+</body>
+</html>

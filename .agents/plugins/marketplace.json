@@ -159,6 +159,18 @@
         "authentication": "ON_INSTALL"
       },
       "category": "Content & Communication"
+    },
+    {
+      "name": "consultation-delivery-workbench",
+      "source": {
+        "source": "local",
+        "path": "./plugins/consultation-delivery-workbench"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
     }
   ]
 }

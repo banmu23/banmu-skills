@@ -1,6 +1,6 @@
 {
   "marketplace": "banmu-skills",
-  "releasedAt": "2026-11-06",
+  "releasedAt": "2026-12-11",
   "skills": [
     {
       "name": "feishu-doc-beautifier",
@@ -398,6 +398,40 @@
           "sourceUrl": "https://github.com/banmu23/banmu-skills/tree/d207bb5565bc1cfc30403d0d1ddb22cb20f8a648/plugins/course-poster-maker/skills/course-poster-maker"
         }
       ]
+    },
+    {
+      "name": "consultation-delivery-workbench",
+      "displayName": "咨询交付AI工作台一键生成",
+      "version": "1.0.0",
+      "displayVersion": "V1",
+      "versionSequence": 1,
+      "releasedAt": "2026-12-11",
+      "marketplace": "banmu-skills",
+      "marketplaceRepository": "https://github.com/banmu23/banmu-skills",
+      "skillPage": "https://github.com/banmu23/banmu-skills/tree/main/plugins/consultation-delivery-workbench",
+      "downloadUrl": "https://raw.githubusercontent.com/banmu23/banmu-skills/main/packages/consultation-delivery-workbench/V1/consultation-delivery-workbench.zip",
+      "sha256": "f059cfe8dbe83e196a103bf11aea9aebccfa7a9c5b58a18b016ee5731e8cc06b",
+      "upgradePolicy": "check-on-first-use-and-confirm-before-replace",
+      "releaseNotes": [
+        "基于深度咨询交付 AI工作台 0→1 真实打磨过程提炼，先定 W01–W12 流程图与逐节点契约，再严格逐节点封装。",
+        "内置 100% 像素级同款「森林奶油」脱敏黄金样板 HTML：左侧深墨绿导航、5–7 个独立顶边彩条色区、Hero 全中文核心数据统计卡、逻辑导读条、H2 汉字前置大序号、高清内联 SVG 图表与 3 处克制隐形钩子。",
+        "内容结构与图表类型随客户咨询资料动态生长，默认零表单阅读负担、零外部 CDN/字体阻塞、默认不放个人形象照。",
+        "内置多源资料交叉核验与 W02b 智能最小追问（1–4 项含默认兜底），并配套 verify_workbench.py 硬质检脚本。",
+        "实事求是覆盖 WorkBuddy、Antigravity（右侧窗预览）、豆包工作/飞书妙搭、Codex、Claude Code 与通用平台的外链生成及兜底方案。"
+      ],
+      "validation": {
+        "status": "validated-with-declared-boundaries",
+        "workflowCoreNodes": 12,
+        "sourceFileCount": 11,
+        "skillStructureValidation": "passed",
+        "goldenReferenceVerified": true,
+        "independentCrossIndustryRuns": 2,
+        "independentCrossIndustryPassed": 2,
+        "negativeRegressionCasesCaught": 6,
+        "chromeThreeViewportVisualVerified": true,
+        "privateCustomerAssetsIncluded": false,
+        "allPlatformsLiveDeployTested": false
+      }
     }
   ]
 }

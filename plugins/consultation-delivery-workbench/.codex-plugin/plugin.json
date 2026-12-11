@@ -1,0 +1,36 @@
+{
+  "name": "consultation-delivery-workbench",
+  "version": "1.0.0",
+  "description": "将深度咨询逐字稿、飞书文档、PDF或课件一键转化为高质感「森林奶油」单文件可视化交付AI工作台，并按主流Agent平台能力生成客户免登录可打开的公开外链。",
+  "author": {
+    "name": "半目",
+    "url": "https://github.com/banmu23"
+  },
+  "homepage": "https://github.com/banmu23/banmu-skills/tree/main/plugins/consultation-delivery-workbench",
+  "repository": "https://github.com/banmu23/banmu-skills",
+  "keywords": [
+    "agent-skill",
+    "consultation-delivery",
+    "ai-workbench",
+    "html-visualization",
+    "single-file"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "咨询交付AI工作台一键生成",
+    "shortDescription": "深度咨询材料一键转高质感可视化交付AI工作台与外链",
+    "longDescription": "按W01-W12流程图读取逐字稿、飞书文档、PDF或课件，交叉核验事实并智能最小追问；100%对标内置「森林奶油」黄金样板（独立色区、汉字前置大序号、中文数据看板、高清内联SVG、零表单阅读负担与克制隐形钩子），内容结构随客户资料动态生长，通过脚本硬质检与三端渲染验收后输出公开外链。",
+    "developerName": "半目",
+    "category": "Productivity",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://github.com/banmu23/banmu-skills/tree/main/plugins/consultation-delivery-workbench",
+    "defaultPrompt": [
+      "读取我上传的深度咨询逐字稿、PDF或飞书文档，生成一份零负担、高可视化的交付AI工作台并出公开外链",
+      "按我的品牌和客户行业动态重排板块，100%复刻森林奶油配色、清晰色区与内联SVG图表质感"
+    ],
+    "brandColor": "#244b38"
+  }
+}

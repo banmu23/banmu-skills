@@ -23,6 +23,7 @@
 | 飞书一键转 ima 知识库 | `feishu-to-ima-kb` | V1 | [介绍页](https://github.com/banmu23/banmu-skills/tree/main/plugins/feishu-to-ima-kb) | [下载 ZIP](https://raw.githubusercontent.com/banmu23/banmu-skills/main/packages/feishu-to-ima-kb/V1/feishu-to-ima-kb.zip) |
 | AI同行者欢迎海报 | `ai-companion-welcome-poster` | V2 | [介绍页](https://github.com/banmu23/banmu-skills/tree/main/plugins/ai-companion-welcome-poster) | [下载 ZIP](https://raw.githubusercontent.com/banmu23/banmu-skills/main/packages/ai-companion-welcome-poster/V2/ai-companion-welcome-poster.zip) |
 | 课程海报一键生成 | `course-poster-maker` | V2 | [介绍页](https://github.com/banmu23/banmu-skills/tree/main/plugins/course-poster-maker) | [下载 ZIP](https://raw.githubusercontent.com/banmu23/banmu-skills/main/packages/course-poster-maker/V2/course-poster-maker.zip) |
+| 咨询交付AI工作台一键生成 | `consultation-delivery-workbench` | V1 | [介绍页](https://github.com/banmu23/banmu-skills/tree/main/plugins/consultation-delivery-workbench) | [下载 ZIP](https://raw.githubusercontent.com/banmu23/banmu-skills/main/packages/consultation-delivery-workbench/V1/consultation-delivery-workbench.zip) |
 
 ## Codex 市场安装
 
