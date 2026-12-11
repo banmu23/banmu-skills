@@ -432,6 +432,42 @@
         "privateCustomerAssetsIncluded": false,
         "allPlatformsLiveDeployTested": false
       }
+    },
+    {
+      "name": "business-assessment-workbench",
+      "displayName": "商业测评AI工作台一键生成",
+      "version": "1.0.0",
+      "displayVersion": "V1",
+      "versionSequence": 1,
+      "releasedAt": "2026-12-11",
+      "marketplace": "banmu-skills",
+      "marketplaceRepository": "https://github.com/banmu23/banmu-skills",
+      "skillPage": "https://github.com/banmu23/banmu-skills/tree/main/plugins/business-assessment-workbench",
+      "downloadUrl": "https://raw.githubusercontent.com/banmu23/banmu-skills/main/packages/business-assessment-workbench/V1/business-assessment-workbench.zip",
+      "sha256": "5b9f96b1347be06429d824831412640331f0467656e3866bf56574bde4d89cc4",
+      "upgradePolicy": "check-on-first-use-and-confirm-before-replace",
+      "releaseNotes": [
+        "基于 AI 同行者商业体检工作台（苔绿紫藤版）0→1 真实打磨过程提炼，固化 T01–T12 两大步流程图与逐节点契约。",
+        "第一大步支持双路出题：已有现成精准测评题时保留主干并给中肯实操优化建议；无现成题时参照内置 20 题终版黄金样例动态生长（5 题建档 + 5 维×3 题场景 4 选 1，能单选绝不问答，关键项配选填公式引导），必须经 T04 确认后再建站。",
+        "内置智能主动补缺与低阻力兜底话术：资料未齐时支持客户选择「先用半目老师公开示范样板出预览」，备齐后随时一键替换为客户自有信息。",
+        "第二大步内置 100% 像素级脱敏「苔绿紫藤」黄金母版 HTML：国内双高速霞鹜文楷异步镜像、首页三张平行知识卡片、双行圆点去尾标点 Slogan、?start=1 自动真二维码、428×316 安全视口 80 分虚线 SVG 雷达图、重点攻克双胶囊、动态行高 2x Canvas 报告长图、一键复制完整画像软开场白与 5 重润物细无声钩子。",
+        "配套 verify_assessment_workbench.py 13 项自动化硬质检脚本，并透明适配 WorkBuddy、Antigravity、豆包工作/飞书妙搭、Codex、Claude Code 跨平台外链发布与免改接力方案。"
+      ],
+      "validation": {
+        "status": "validated-with-declared-boundaries",
+        "workflowCoreNodes": 12,
+        "sourceFileCount": 13,
+        "skillStructureValidation": "passed",
+        "goldenReferenceVerified": true,
+        "independentCrossIndustryRuns": 2,
+        "independentCrossIndustryPassed": 2,
+        "negativeRegressionCasesCaught": 6,
+        "multiViewportBrowserVisualVerified": true,
+        "privatePersonalAssetsIncluded": false,
+        "allPlatformsLiveDeployTested": false
+      },
+      "history": []
     }
-  ]
+  ],
+  "updatedAt": "2026-12-11"
 }

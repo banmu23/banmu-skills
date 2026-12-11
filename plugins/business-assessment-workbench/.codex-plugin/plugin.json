@@ -1,0 +1,36 @@
+{
+  "name": "business-assessment-workbench",
+  "version": "1.0.0",
+  "description": "将产品/项目说明书、课件、飞书文档、PDF或旧调研表，分「精准测评题共创确认」与「苔绿紫藤三平行卡片测评工作台1:1复刻」两大步，一键生成客户免登录可自测的公开外链式高转化测评AI工作台。",
+  "author": {
+    "name": "半目",
+    "url": "https://github.com/banmu23"
+  },
+  "homepage": "https://github.com/banmu23/banmu-skills/tree/main/plugins/business-assessment-workbench",
+  "repository": "https://github.com/banmu23/banmu-skills",
+  "keywords": [
+    "agent-skill",
+    "business-assessment",
+    "lead-magnet",
+    "ai-workbench",
+    "single-file"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "商业测评AI工作台一键生成",
+    "shortDescription": "产品资料两步转高转化「苔绿紫藤」测评AI工作台与外链",
+    "longDescription": "按T01-T12两大步流程图运行：第一步支持现成题实操优化或参照20题黄金样例动态生成低门槛测评题，主动提醒补缺并提供“先用半目示范样板预览、随时一键替换”低阻力通道；第二步1:1复刻「苔绿紫藤」三平行知识卡片、双行圆点Slogan、安全视口五维SVG雷达图、重点攻克双胶囊、动态行高2x报告长图与5重润物细无声钩子，过13项硬质检与多视口验收后跨平台输出公开外链。",
+    "developerName": "半目",
+    "category": "Business",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://github.com/banmu23/banmu-skills/tree/main/plugins/business-assessment-workbench",
+    "defaultPrompt": [
+      "读取我提供的产品说明书、课件或飞书文档，第一步先帮我设计一套极低门槛的20题测评题稿并确认，第二步1:1复刻苔绿紫藤测评AI工作台并生成公开外链",
+      "我已有现成测评题目，请先给我中肯可落地的低门槛与转化优化建议，确认后复刻苔绿紫藤三平行卡片测评AI工作台并出外链"
+    ],
+    "brandColor": "#445742"
+  }
+}

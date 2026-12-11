@@ -1,0 +1,3476 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#f2f1ed">
+<meta name="description" content="清禾商业实验室 · 一人公司商业体检工作台：2 分钟测清商业定位、引流获客、AI 提效系统与工作台、产品厚交付与成交放大五维底盘，生成专属体检报告并直达四节基石实操课。">
+<title>清禾商业实验室 · 一人公司商业体检</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='13' fill='%23fcfaf7' stroke='%23566747' stroke-width='2'/%3E%3Cpath d='M16 3 A13 13 0 0 0 16 29 Z' fill='%23566747'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fontsapi.zeoseven.com" crossorigin>
+<link rel="stylesheet" href="https://fontsapi.zeoseven.com/292/main/result.css" media="print" onload="this.media='all'">
+<link rel="stylesheet" href="https://s4.zstatic.net/npm/lxgw-wenkai-lite-webfont@1.1.0/style.css" media="print" onload="this.media='all'">
+<style>
+
+:root {
+  /* 「苔绿紫藤」高质感测评工作台主题令牌 */
+  --paper: #f2f1ed;
+  --surface: #fcfaf7;
+  --surface-alt: #e9ebe1;
+  --ink: #3f5143;
+  --ink-deep: #253629;
+  --muted: #737c70;
+  --muted-soft: #919a8d;
+  --line: #d6dacb;
+  --line-soft: #e5e8dc;
+  --accent: #445742;
+  --accent-deep: #324234;
+  --accent-text: #fffdf2;
+  --wash: #e9ede0;
+  --wash-soft: #f2f5eb;
+  --warm: #8b7394;
+  --warm-deep: #6b5276;
+  --highlight: #d6c6de;
+  --highlight-soft: #f1eaf5;
+  --on-highlight: #443c4b;
+  --amber: #8a6b35;
+  --amber-soft: #f4ecdc;
+  --bar-bg: #e3e8d8;
+  --radius-lg: 14px;
+  --radius-md: 10px;
+  --radius-sm: 7px;
+  --shadow-card: 0 10px 32px rgba(45, 58, 46, 0.05), 0 1px 3px rgba(45, 58, 46, 0.04);
+  --shadow-btn: 0 4px 14px rgba(61, 77, 64, 0.16);
+  --wenkai: "CustomWenkai", "LXGW WenKai", "LXGW WenKai Lite", "Kaiti SC", "STKaiti", "Songti SC", "STSong", "Noto Serif SC", Georgia, serif;
+  --sans: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  --mono: "SFMono-Regular", ui-monospace, Menlo, Consolas, Georgia, monospace;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  min-height: 100vh;
+  background: var(--paper);
+  background-image:
+    radial-gradient(circle at 12% 8%, rgba(214, 198, 222, 0.22) 0, transparent 38%),
+    radial-gradient(circle at 88% 14%, rgba(233, 237, 224, 0.55) 0, transparent 42%);
+  color: var(--ink);
+  font-family: var(--sans);
+  font-size: 15px;
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  padding: 24px 14px 60px;
+}
+
+button, input, textarea {
+  font-family: inherit;
+  color: inherit;
+}
+button {
+  cursor: pointer;
+  border: 0;
+  background: none;
+  -webkit-tap-highlight-color: transparent;
+}
+button:disabled {
+  opacity: 0.42;
+  cursor: not-allowed;
+}
+a {
+  color: inherit;
+  text-decoration: none;
+  -webkit-tap-highlight-color: transparent;
+}
+button:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visible {
+  outline: 2px solid var(--warm);
+  outline-offset: 2px;
+}
+
+.shell {
+  width: 100%;
+  max-width: 504px;
+  margin: 0 auto;
+}
+
+.view { display: none; animation: fadeUp 0.28s ease-out both; }
+.view.active { display: block; }
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* 主卡片：完美复刻对标单栏纸感结构，升级苔绿紫藤高质感 */
+.panel {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-top: 3px solid var(--accent);
+  border-radius: var(--radius-lg);
+  padding: 28px 24px 26px;
+  box-shadow: var(--shadow-card);
+  position: relative;
+}
+
+/* 几何半圆品牌印记 */
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  letter-spacing: 0.06em;
+  color: var(--accent);
+  font-weight: 500;
+}
+.tiny-mark {
+  width: 13px;
+  height: 13px;
+  border-radius: 50%;
+  border: 1.25px solid var(--accent);
+  background: linear-gradient(90deg, var(--accent) 50%, transparent 50%);
+  flex-shrink: 0;
+}
+.tiny-mark.wisteria {
+  border-color: var(--warm);
+  background: linear-gradient(90deg, var(--warm) 50%, transparent 50%);
+}
+
+.wenkai {
+  font-family: var(--wenkai);
+  font-weight: 400;
+}
+
+h1.hero-title {
+  font-family: var(--wenkai);
+  font-weight: 400;
+  font-size: 31px;
+  line-height: 1.3;
+  letter-spacing: 0.03em;
+  color: var(--ink-deep);
+  margin-top: 12px;
+}
+
+.lead {
+  font-size: 14px;
+  line-height: 1.8;
+  color: var(--muted);
+  margin-top: 10px;
+}
+
+.slogan-tag {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  margin-top: 14px;
+  padding: 10px 14px;
+  border-radius: var(--radius-md);
+  background: var(--highlight-soft);
+  color: var(--on-highlight);
+  font-size: 12.5px;
+  line-height: 1.5;
+  border: 1px solid rgba(139, 115, 148, 0.24);
+}
+.slogan-line {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.slogan-line i {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--warm);
+  flex-shrink: 0;
+}
+
+.rule {
+  height: 1px;
+  background: var(--line-soft);
+  margin: 22px 0 20px;
+}
+
+.sec-label {
+  font-family: var(--mono);
+  font-size: 11.5px;
+  letter-spacing: 0.08em;
+  color: var(--muted);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.sec-label::before {
+  content: "";
+  width: 14px;
+  height: 1.5px;
+  background: var(--warm);
+  opacity: 0.7;
+}
+
+.metric-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 10px;
+}
+.big-num-wrap {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+}
+.big-num {
+  font-family: var(--wenkai);
+  font-size: 62px;
+  line-height: 1;
+  color: var(--ink-deep);
+  letter-spacing: -0.02em;
+}
+.big-unit {
+  font-size: 16px;
+  color: var(--muted);
+}
+.metric-pill {
+  font-size: 11.5px;
+  color: var(--accent);
+  background: var(--wash);
+  border: 1px solid var(--line);
+  padding: 4px 10px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+.mini {
+  font-size: 13px;
+  color: var(--muted);
+  margin-top: 8px;
+  line-height: 1.65;
+}
+
+/* 按钮体系 */
+.btn {
+  width: 100%;
+  min-height: 48px;
+  padding: 12px 18px;
+  border-radius: var(--radius-md);
+  font-size: 15px;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  transition: transform 0.14s ease, background 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease;
+}
+.btn:active:not(:disabled) {
+  transform: scale(0.99);
+}
+.btn-primary {
+  background: var(--accent);
+  color: var(--accent-text);
+  border: 1px solid var(--accent);
+  box-shadow: var(--shadow-btn);
+  margin-top: 18px;
+}
+.btn-primary:hover:not(:disabled) {
+  background: var(--accent-deep);
+  border-color: var(--accent-deep);
+}
+.btn-ghost {
+  background: var(--surface);
+  color: var(--ink);
+  border: 1px solid var(--line);
+  font-weight: 500;
+  font-size: 14px;
+  min-height: 44px;
+}
+.btn-ghost:hover:not(:disabled) {
+  background: var(--wash-soft);
+  border-color: var(--accent);
+}
+.btn-wisteria {
+  background: var(--highlight-soft);
+  color: var(--on-highlight);
+  border: 1px solid rgba(139, 115, 148, 0.35);
+  font-weight: 600;
+  font-size: 14px;
+  min-height: 44px;
+}
+.btn-wisteria:hover:not(:disabled) {
+  background: var(--highlight);
+  border-color: var(--warm);
+}
+.btn-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+/* 扫码直达入口卡 */
+.entry-card {
+  margin-top: 18px;
+  padding: 15px 16px;
+  border-radius: var(--radius-md);
+  background: var(--wash);
+  border: 1px solid var(--line);
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+.qr-box {
+  width: 104px;
+  height: 104px;
+  flex-shrink: 0;
+  background: #ffffff;
+  border-radius: 8px;
+  padding: 7px;
+  border: 1px solid rgba(86, 103, 71, 0.16);
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+}
+.qr-box canvas, .qr-box img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: contain;
+}
+.entry-copy strong {
+  display: block;
+  font-size: 14.5px;
+  color: var(--ink-deep);
+  font-weight: 600;
+}
+.entry-copy p {
+  font-size: 12.5px;
+  color: var(--muted);
+  line-height: 1.65;
+  margin-top: 5px;
+}
+
+/* 本地已保存单次成绩卡（替代两次对比） */
+.saved-card {
+  margin-top: 16px;
+  padding: 14px 16px;
+  border-radius: var(--radius-md);
+  background: var(--highlight-soft);
+  border: 1px solid rgba(139, 115, 148, 0.28);
+  display: none;
+}
+.saved-card.show { display: block; }
+.saved-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+.saved-head span {
+  font-size: 12px;
+  color: var(--warm-deep);
+  font-weight: 600;
+}
+.saved-head small {
+  font-family: var(--mono);
+  font-size: 11px;
+  color: var(--muted);
+}
+.saved-body {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 8px;
+  padding-top: 8px;
+  border-top: 1px dashed rgba(139, 115, 148, 0.3);
+}
+.saved-score {
+  font-family: var(--wenkai);
+  font-size: 26px;
+  color: var(--ink-deep);
+}
+.saved-score small {
+  font-family: var(--sans);
+  font-size: 13px;
+  color: var(--muted);
+  margin-left: 4px;
+}
+.saved-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 10px;
+}
+.saved-actions button {
+  flex: 1;
+  font-size: 12.5px;
+  padding: 7px 10px;
+  border-radius: var(--radius-sm);
+  border: 1px solid rgba(139, 115, 148, 0.32);
+  background: var(--surface);
+  color: var(--on-highlight);
+  font-weight: 500;
+}
+.saved-actions button:first-child {
+  background: var(--accent);
+  color: var(--accent-text);
+  border-color: var(--accent);
+}
+
+.hint {
+  margin-top: 16px;
+  font-size: 12px;
+  line-height: 1.7;
+  color: var(--muted-soft);
+}
+
+/* 02 / 附赠基石课平行知识大卡 */
+.panel-intro {
+  border-top: 1px solid var(--line);
+  padding: 24px 24px 22px;
+}
+.panel-checkup {
+  margin-top: 16px;
+  border-top: 3px solid var(--accent);
+  padding: 24px 24px 22px;
+}
+.panel-gift {
+  margin-top: 16px;
+  border-top: 3px solid var(--warm);
+  padding: 24px 24px 22px;
+}
+.gift-card-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 10px;
+}
+.gift-card-title {
+  font-family: var(--wenkai);
+  font-size: 22px;
+  font-weight: 400;
+  line-height: 1.4;
+  color: var(--ink-deep);
+}
+.gift-free-pill {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--on-highlight);
+  background: var(--highlight-soft);
+  border: 1px solid rgba(139, 115, 148, 0.28);
+  padding: 3px 9px;
+  border-radius: 999px;
+  white-space: nowrap;
+  flex-shrink: 0;
+  margin-top: 3px;
+}
+.gift-card-desc {
+  font-size: 13px;
+  color: var(--muted);
+  margin-top: 6px;
+  line-height: 1.65;
+}
+.gift-list {
+  display: grid;
+  margin-top: 14px;
+  border-top: 1px solid var(--line-soft);
+}
+.gift-item {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 14px 8px;
+  margin: 0 -8px;
+  border-bottom: 1px solid var(--line-soft);
+  border-radius: 8px;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+.gift-item:last-child {
+  border-bottom: 0;
+  padding-bottom: 4px;
+}
+.gift-item:hover {
+  background: var(--wash-soft);
+}
+.gift-no {
+  font-family: var(--wenkai);
+  font-size: 21px;
+  line-height: 1;
+  color: var(--warm-deep);
+  min-width: 26px;
+  flex-shrink: 0;
+}
+.gift-main {
+  flex: 1;
+  min-width: 0;
+}
+.gift-main strong {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--ink-deep);
+  line-height: 1.5;
+}
+.gift-main small {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 3px;
+  font-size: 11.5px;
+  color: var(--muted);
+}
+.gift-arrow {
+  font-size: 15px;
+  color: var(--accent);
+  flex-shrink: 0;
+  transition: transform 0.15s ease;
+}
+.gift-item:hover .gift-arrow {
+  transform: translate(2px, -2px);
+}
+
+/* 答题页 */
+.progress-track {
+  height: 4px;
+  border-radius: 99px;
+  background: var(--bar-bg);
+  overflow: hidden;
+}
+.progress-fill {
+  height: 100%;
+  width: 5%;
+  background: linear-gradient(90deg, var(--accent), var(--warm));
+  border-radius: 99px;
+  transition: width 0.25s ease;
+}
+.q-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 16px;
+}
+.q-counter {
+  font-family: var(--mono);
+  font-size: 12.5px;
+  color: var(--muted);
+}
+.q-counter b {
+  color: var(--ink-deep);
+  font-weight: 600;
+}
+.q-chip {
+  font-size: 11.5px;
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: var(--wash);
+  color: var(--accent-deep);
+  border: 1px solid var(--line);
+  font-weight: 500;
+}
+.q-chip.profile {
+  background: var(--highlight-soft);
+  color: var(--on-highlight);
+  border-color: rgba(139, 115, 148, 0.3);
+}
+
+.q-title {
+  font-family: var(--wenkai);
+  font-size: 22px;
+  font-weight: 400;
+  line-height: 1.5;
+  color: var(--ink-deep);
+  margin-top: 16px;
+}
+.q-sub {
+  font-size: 12.5px;
+  color: var(--muted);
+  margin-top: 7px;
+  line-height: 1.65;
+}
+
+.opts {
+  display: grid;
+  gap: 9px;
+  margin-top: 18px;
+}
+.opt {
+  width: 100%;
+  text-align: left;
+  padding: 13px 14px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--line);
+  background: var(--surface);
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  transition: border-color 0.14s ease, background 0.14s ease, transform 0.12s ease;
+}
+@media (hover: hover) {
+  .opt:hover {
+    border-color: var(--accent);
+    background: var(--wash-soft);
+  }
+}
+.opt.selected {
+  border-color: var(--accent);
+  background: var(--wash);
+  box-shadow: 0 0 0 1px var(--accent) inset;
+}
+.opt-radio {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  border: 1.5px solid #b4bda9;
+  margin-top: 3px;
+  flex-shrink: 0;
+  position: relative;
+  transition: border-color 0.14s ease, background 0.14s ease;
+}
+.opt.selected .opt-radio {
+  border-color: var(--accent);
+  background: var(--accent);
+}
+.opt.selected .opt-radio::after {
+  content: "";
+  position: absolute;
+  inset: 4px;
+  border-radius: 50%;
+  background: #fffdf2;
+}
+.opt-body {
+  flex: 1;
+  min-width: 0;
+}
+.opt-title {
+  display: block;
+  font-size: 14.5px;
+  font-weight: 600;
+  color: var(--ink-deep);
+  line-height: 1.5;
+}
+.opt-desc {
+  display: block;
+  font-size: 12.5px;
+  color: var(--muted);
+  margin-top: 3px;
+  line-height: 1.55;
+}
+
+/* 平台多选标签 */
+.chip-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 9px;
+  margin-top: 18px;
+}
+.chip-opt {
+  padding: 12px 13px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--line);
+  background: var(--surface);
+  font-size: 13.5px;
+  font-weight: 500;
+  color: var(--ink);
+  text-align: left;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  transition: all 0.14s ease;
+}
+.chip-opt:hover {
+  border-color: var(--accent);
+  background: var(--wash-soft);
+}
+.chip-opt.selected {
+  border-color: var(--accent);
+  background: var(--wash);
+  color: var(--ink-deep);
+  font-weight: 600;
+  box-shadow: 0 0 0 1px var(--accent) inset;
+}
+.chip-opt.full-span {
+  grid-column: 1 / -1;
+}
+.chip-box {
+  width: 16px;
+  height: 16px;
+  border-radius: 4px;
+  border: 1.5px solid #b4bda9;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  font-size: 11px;
+  color: transparent;
+}
+.chip-opt.selected .chip-box {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #fffdf2;
+}
+
+/* 选填引导输入框区域 */
+.optional-box {
+  margin-top: 16px;
+  padding: 14px;
+  border-radius: var(--radius-md);
+  background: var(--wash-soft);
+  border: 1px dashed var(--line);
+  transition: border-color 0.2s ease, background 0.2s ease;
+}
+.optional-box.ready {
+  border-color: rgba(139, 115, 148, 0.45);
+  background: #f8f5fa;
+}
+.field-label {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--ink-deep);
+  margin-bottom: 8px;
+}
+.field-label span.badge-opt {
+  font-size: 11px;
+  font-weight: 500;
+  color: var(--warm-deep);
+  background: var(--highlight-soft);
+  padding: 2px 8px;
+  border-radius: 99px;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+.text-input, .text-area {
+  width: 100%;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  border-radius: var(--radius-sm);
+  padding: 11px 12px;
+  font-size: 14.5px;
+  line-height: 1.6;
+  color: var(--ink-deep);
+  transition: border-color 0.15s ease;
+}
+.text-input:focus, .text-area:focus {
+  border-color: var(--warm);
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(139, 115, 148, 0.14);
+}
+.text-area {
+  min-height: 76px;
+  resize: vertical;
+}
+.text-input::placeholder, .text-area::placeholder {
+  color: var(--muted-soft);
+  font-size: 13px;
+}
+.field-stack {
+  display: grid;
+  gap: 14px;
+  margin-top: 18px;
+}
+.field-card {
+  background: var(--wash-soft);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  padding: 14px;
+}
+
+.q-error {
+  margin-top: 10px;
+  font-size: 12.5px;
+  color: var(--warm-deep);
+  min-height: 18px;
+}
+
+.q-next-wrap {
+  margin-top: 14px;
+}
+.q-nav {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-top: 16px;
+  padding-top: 16px;
+  border-top: 1px solid var(--line-soft);
+}
+
+/* 结果页 */
+.result-top-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.result-date {
+  font-family: var(--mono);
+  font-size: 11.5px;
+  color: var(--muted);
+}
+.result-title {
+  font-family: var(--wenkai);
+  font-size: 28px;
+  font-weight: 400;
+  line-height: 1.35;
+  color: var(--ink-deep);
+  margin-top: 10px;
+}
+
+.profile-strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 14px;
+}
+.profile-pill {
+  font-size: 11.5px;
+  color: var(--ink);
+  background: var(--wash);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 3px 9px;
+  line-height: 1.5;
+}
+.profile-pill.accent {
+  background: var(--highlight-soft);
+  color: var(--on-highlight);
+  border-color: rgba(139, 115, 148, 0.28);
+}
+
+.score-hero {
+  margin-top: 18px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.score-main {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+}
+.score-num {
+  font-family: var(--wenkai);
+  font-size: 58px;
+  line-height: 0.98;
+  color: var(--ink-deep);
+  letter-spacing: -0.02em;
+}
+.score-max {
+  font-family: var(--mono);
+  font-size: 16px;
+  color: var(--muted);
+}
+.stage-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: var(--highlight-soft);
+  color: var(--on-highlight);
+  border: 1px solid rgba(139, 115, 148, 0.3);
+  font-size: 13px;
+  font-weight: 600;
+}
+.stage-badge::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--warm);
+}
+.radar-caption {
+  font-size: 12px;
+  color: var(--muted);
+  margin-top: 10px;
+}
+
+.radar-wrap {
+  margin: 12px auto 6px;
+  display: flex;
+  justify-content: center;
+}
+.radar-wrap svg {
+  width: 100%;
+  max-width: 416px;
+  height: auto;
+  display: block;
+}
+
+/* 五维柱状条 */
+.bars {
+  display: grid;
+  gap: 13px;
+  margin-top: 14px;
+}
+.bar-item {
+  display: grid;
+  grid-template-columns: 98px 1fr 34px 56px;
+  align-items: center;
+  gap: 10px;
+}
+.bar-name {
+  font-size: 13px;
+  color: var(--ink-deep);
+  font-weight: 500;
+  line-height: 1.35;
+}
+.bar-track {
+  height: 8px;
+  border-radius: 99px;
+  background: var(--bar-bg);
+  overflow: hidden;
+  position: relative;
+}
+.bar-track::after {
+  /* 80 分目标参考刻度 */
+  content: "";
+  position: absolute;
+  left: 80%;
+  top: 0;
+  bottom: 0;
+  width: 1.5px;
+  background: rgba(139, 115, 148, 0.45);
+}
+.bar-val {
+  height: 100%;
+  border-radius: 99px;
+  background: var(--accent);
+  transition: width 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.bar-val.weak {
+  background: var(--warm);
+}
+.bar-score {
+  font-family: var(--mono);
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--ink-deep);
+  text-align: right;
+}
+.bar-tag {
+  font-size: 11px;
+  text-align: center;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+.bar-tag.gap {
+  background: var(--highlight-soft);
+  color: var(--warm-deep);
+}
+.bar-tag.mid {
+  background: var(--amber-soft);
+  color: var(--amber);
+}
+.bar-tag.strong {
+  background: var(--wash);
+  color: var(--accent-deep);
+}
+
+/* 主理人视角专属批注（润物细无声钩子） */
+.insight-card {
+  margin-top: 22px;
+  padding: 16px 18px;
+  border-radius: var(--radius-md);
+  background: #f7f4f9;
+  border: 1px solid rgba(139, 115, 148, 0.26);
+  border-left: 3.5px solid var(--warm);
+}
+.insight-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+.insight-head strong {
+  font-size: 13px;
+  color: var(--on-highlight);
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+.insight-head small {
+  font-size: 11px;
+  color: var(--warm);
+}
+.insight-body {
+  font-size: 13.5px;
+  line-height: 1.85;
+  color: var(--ink);
+}
+.insight-body p + p {
+  margin-top: 8px;
+}
+.insight-quote {
+  display: inline;
+  color: var(--on-highlight);
+  font-weight: 600;
+  background: rgba(214, 198, 222, 0.35);
+  padding: 1px 4px;
+  border-radius: 3px;
+}
+
+/* 重点攻克双角卡 */
+.focus-box {
+  margin-top: 16px;
+  padding: 16px 18px;
+  border-radius: var(--radius-md);
+  background: var(--wash);
+  border: 1px solid var(--line);
+}
+.focus-head {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.focus-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  color: var(--accent-deep);
+  font-weight: 600;
+  letter-spacing: 0.05em;
+}
+.focus-kicker::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--warm);
+  flex-shrink: 0;
+}
+.focus-summary {
+  font-family: var(--sans);
+  font-size: 14px;
+  line-height: 1.65;
+  color: var(--ink);
+  font-weight: 400;
+}
+.focus-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 4px;
+}
+.focus-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 5px 11px;
+  border-radius: 8px;
+  background: var(--surface);
+  border: 1px solid rgba(139, 115, 148, 0.34);
+  font-size: 13px;
+  line-height: 1.4;
+  color: var(--ink-deep);
+  font-weight: 600;
+  white-space: nowrap;
+}
+.focus-pill em {
+  font-style: normal;
+  font-family: var(--mono);
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--warm-deep);
+  background: var(--highlight-soft);
+  padding: 1px 6px;
+  border-radius: 99px;
+}
+.focus-list {
+  display: grid;
+  gap: 10px;
+  margin-top: 14px;
+}
+.focus-item {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  padding: 13px 14px;
+}
+.focus-item-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 6px 8px;
+}
+.focus-item-head strong {
+  font-size: 14px;
+  color: var(--ink-deep);
+  white-space: nowrap;
+}
+.focus-item-head span {
+  font-family: var(--mono);
+  font-size: 12px;
+  color: var(--warm-deep);
+  background: var(--highlight-soft);
+  padding: 2px 8px;
+  border-radius: 99px;
+  font-weight: 600;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+.focus-item p {
+  font-size: 13px;
+  line-height: 1.7;
+  color: var(--muted);
+  margin-top: 6px;
+}
+.focus-step {
+  margin-top: 8px;
+  padding: 8px 10px;
+  border-radius: 6px;
+  background: var(--wash-soft);
+  font-size: 12.5px;
+  line-height: 1.65;
+  color: var(--ink);
+}
+.focus-step b {
+  color: var(--accent-deep);
+}
+
+/* 结果页对症基石课推荐 */
+.rec-courses {
+  margin-top: 18px;
+  padding: 16px;
+  border-radius: var(--radius-md);
+  background: var(--surface);
+  border: 1px solid var(--line);
+}
+.rec-courses-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+.rec-courses-head strong {
+  font-size: 13.5px;
+  color: var(--ink-deep);
+}
+.rec-courses-head small {
+  font-size: 11.5px;
+  color: var(--muted);
+}
+.rec-course-list {
+  display: grid;
+  gap: 8px;
+}
+.rec-course-link {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--line-soft);
+  background: var(--wash-soft);
+  transition: border-color 0.15s ease, background 0.15s ease;
+}
+.rec-course-link:hover {
+  border-color: var(--accent);
+  background: var(--wash);
+}
+.rec-course-link.priority {
+  border-color: rgba(139, 115, 148, 0.35);
+  background: #f8f5fa;
+}
+.rec-no {
+  font-family: var(--wenkai);
+  font-size: 17px;
+  color: var(--accent);
+  min-width: 22px;
+}
+.rec-course-link.priority .rec-no {
+  color: var(--warm-deep);
+}
+.rec-title {
+  flex: 1;
+  font-size: 13px;
+  color: var(--ink-deep);
+  line-height: 1.5;
+  font-weight: 500;
+}
+.rec-tag {
+  font-size: 10.5px;
+  padding: 2px 6px;
+  border-radius: 4px;
+  background: var(--highlight);
+  color: var(--on-highlight);
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+/* 一键复制体检结果卡（复刻对标虚线卡） */
+.copy-card {
+  margin-top: 18px;
+  padding: 14px 15px;
+  border-radius: var(--radius-md);
+  border: 1.25px dashed #b9c1ae;
+  background: var(--surface);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.copy-badge {
+  width: 46px;
+  height: 46px;
+  border-radius: 8px;
+  background: var(--wash);
+  color: var(--accent-deep);
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.25;
+  display: grid;
+  place-items: center;
+  text-align: center;
+  flex-shrink: 0;
+  border: 1px solid var(--line);
+}
+.copy-info {
+  flex: 1;
+  min-width: 0;
+}
+.copy-info strong {
+  display: block;
+  font-size: 14.5px;
+  color: var(--ink-deep);
+}
+.copy-info small {
+  display: block;
+  font-size: 12px;
+  color: var(--muted);
+  margin-top: 2px;
+  line-height: 1.5;
+}
+.copy-btn {
+  padding: 9px 16px;
+  border-radius: var(--radius-sm);
+  background: var(--accent);
+  color: var(--accent-text);
+  font-size: 13.5px;
+  font-weight: 600;
+  white-space: nowrap;
+  flex-shrink: 0;
+  transition: background 0.15s ease;
+}
+.copy-btn:hover {
+  background: var(--accent-deep);
+}
+
+.save-note {
+  margin-top: 14px;
+  font-size: 12px;
+  color: var(--muted);
+  line-height: 1.65;
+}
+
+/* 尾页主理人微信名片（带润物细无声钩子） */
+.contact-card {
+  margin-top: 20px;
+  padding: 18px;
+  border-radius: var(--radius-md);
+  background: var(--wash);
+  border: 1px solid var(--line);
+}
+.contact-top {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+.contact-qr {
+  width: 106px;
+  height: 106px;
+  border-radius: 10px;
+  background: #ffffff;
+  padding: 6px;
+  border: 1px solid rgba(86, 103, 71, 0.16);
+  flex-shrink: 0;
+}
+.contact-qr img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+  border-radius: 4px;
+}
+.contact-meta {
+  flex: 1;
+  min-width: 0;
+}
+.contact-role {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 11px;
+  color: var(--on-highlight);
+  background: var(--highlight-soft);
+  border: 1px solid rgba(139, 115, 148, 0.28);
+  padding: 2px 8px;
+  border-radius: 99px;
+  font-weight: 500;
+}
+.contact-name {
+  font-family: var(--wenkai);
+  font-size: 22px;
+  color: var(--ink-deep);
+  margin-top: 6px;
+  line-height: 1.25;
+}
+.contact-wx {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 7px;
+  flex-wrap: wrap;
+}
+.contact-wx code {
+  font-family: var(--mono);
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--accent-deep);
+  letter-spacing: 0.02em;
+}
+.wx-copy-btn {
+  padding: 4px 10px;
+  border-radius: 5px;
+  background: var(--accent);
+  color: var(--accent-text);
+  font-size: 12px;
+  font-weight: 600;
+}
+.wx-copy-btn:hover {
+  background: var(--accent-deep);
+}
+.contact-sub {
+  font-size: 12px;
+  color: var(--muted);
+  margin-top: 6px;
+  line-height: 1.5;
+}
+
+.contact-hooks {
+  margin-top: 14px;
+  padding-top: 13px;
+  border-top: 1px dashed #c7cfbc;
+  display: grid;
+  gap: 8px;
+}
+.contact-hook-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  font-size: 12.5px;
+  line-height: 1.65;
+  color: var(--ink);
+}
+.contact-hook-item span {
+  font-family: var(--mono);
+  font-size: 11px;
+  color: var(--warm-deep);
+  background: var(--highlight-soft);
+  padding: 1px 6px;
+  border-radius: 4px;
+  font-weight: 600;
+  margin-top: 2px;
+  flex-shrink: 0;
+}
+.contact-slogan {
+  margin-top: 12px;
+  padding-top: 10px;
+  border-top: 1px solid rgba(86, 103, 71, 0.12);
+  font-size: 11.5px;
+  color: var(--muted);
+  text-align: center;
+}
+
+/* 页脚 */
+.foot {
+  margin-top: 28px;
+  text-align: center;
+  font-size: 12px;
+  color: var(--muted-soft);
+  line-height: 1.9;
+}
+
+/* 报告长图弹窗 */
+.modal-mask {
+  position: fixed;
+  inset: 0;
+  z-index: 90;
+  background: rgba(34, 44, 36, 0.78);
+  backdrop-filter: blur(4px);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 20px 14px;
+}
+.modal-mask.show { display: flex; }
+.modal-inner {
+  width: 100%;
+  max-width: 440px;
+  max-height: 92vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.modal-img-wrap {
+  width: 100%;
+  overflow-y: auto;
+  border-radius: 12px;
+  background: var(--surface);
+  box-shadow: 0 22px 60px rgba(0, 0, 0, 0.35);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  -webkit-overflow-scrolling: touch;
+}
+.modal-img-wrap img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.modal-tip {
+  color: #f0f3ea;
+  font-size: 12.5px;
+  text-align: center;
+  margin-top: 12px;
+  line-height: 1.65;
+}
+.modal-actions {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-top: 12px;
+}
+.modal-actions .btn-dl {
+  background: var(--accent);
+  color: var(--accent-text);
+  border: 1px solid var(--accent);
+  min-height: 44px;
+  border-radius: var(--radius-md);
+  font-size: 14px;
+  font-weight: 600;
+}
+.modal-actions .btn-close {
+  background: rgba(255, 255, 255, 0.12);
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  min-height: 44px;
+  border-radius: var(--radius-md);
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* Toast */
+.toast {
+  position: fixed;
+  left: 50%;
+  bottom: max(24px, env(safe-area-inset-bottom));
+  transform: translate(-50%, 14px);
+  z-index: 120;
+  background: var(--accent-deep);
+  color: #fffdf2;
+  padding: 10px 18px;
+  border-radius: 999px;
+  font-size: 13px;
+  box-shadow: 0 10px 28px rgba(24, 34, 26, 0.28);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.18s ease, transform 0.18s ease;
+  white-space: nowrap;
+  max-width: 90vw;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.toast.show {
+  opacity: 1;
+  transform: translate(-50%, 0);
+}
+
+@media (max-width: 440px) {
+  body { padding: 14px 10px 48px; }
+  .panel { padding: 22px 16px 20px; }
+  .panel-intro, .panel-checkup, .panel-gift { padding: 20px 16px 18px; }
+  .panel-checkup, .panel-gift { margin-top: 14px; }
+  h1.hero-title { font-size: 27px; }
+  .big-num { font-size: 54px; }
+  .q-title { font-size: 20px; }
+  .result-title { font-size: 24px; }
+  .score-num { font-size: 50px; }
+  .bar-item { grid-template-columns: 82px 1fr 28px 54px; gap: 7px; }
+  .bar-name { font-size: 12px; }
+  .entry-card { gap: 12px; padding: 13px; }
+  .qr-box { width: 88px; height: 88px; }
+  .insight-head { flex-direction: column; align-items: flex-start; gap: 3px; }
+  .contact-top { gap: 12px; }
+  .contact-qr { width: 92px; height: 92px; }
+  .contact-slogan { font-size: 11px; }
+  .chip-grid { grid-template-columns: 1fr; }
+  .gift-card-title { font-size: 20px; }
+  .gift-item { gap: 11px; padding: 13px 6px; margin: 0 -6px; }
+  .gift-main strong { font-size: 13.5px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+}
+</style>
+</head>
+<body>
+
+<div class="shell">
+
+  <!-- ==================== 视图 1：首页 / 工作台（三卡片平行结构） ==================== -->
+  <section id="view-home" class="view active" aria-label="商业体检工作台首页">
+    <!-- 卡片 0：品牌介绍小知识卡片 -->
+    <div class="panel panel-intro" aria-label="品牌与工具简介">
+      <div class="eyebrow"><span class="tiny-mark" aria-hidden="true"></span>清禾商业实验室 · 配套商业体检工具</div>
+      <h1 class="hero-title">一人公司 AI 商业体检</h1>
+      <p class="lead">先花 2 分钟用 AI 检测您的商业定位、引流获客、AI 提效系统、产品交付与成交情况，再免费直达四节 Agent 基石实操课。</p>
+      <div class="slogan-tag">
+        <span class="slogan-line"><i></i>专注服务一人公司与超级个体</span>
+        <span class="slogan-line"><i></i>提供陪伴式 AI 营销解决方案</span>
+      </div>
+    </div>
+
+    <!-- 卡片 1：01 商业底盘体检知识卡片 -->
+    <div class="panel panel-checkup" aria-label="一人公司 AI 商业底盘体检">
+      <div class="sec-label">01 / 一人公司 AI 商业底盘体检</div>
+      <div class="metric-row">
+        <div class="big-num-wrap">
+          <span class="big-num">20</span>
+          <span class="big-unit">题</span>
+        </div>
+        <span class="metric-pill">约 2 分钟 · 一次生成报告</span>
+      </div>
+      <p class="mini">5 项底盘建档 · 5 大商业维度 · 总分 500 · 选项点击直过，自动定位最值得先补的两个卡点</p>
+
+      <button type="button" class="btn btn-primary" id="btn-start">开始体检</button>
+
+      <div id="saved-card" class="saved-card" aria-live="polite">
+        <div class="saved-head">
+          <span>已保存的最近一次体检结果</span>
+          <small id="saved-date"></small>
+        </div>
+        <div class="saved-body">
+          <div class="saved-score"><span id="saved-score-val">0</span><small>/ 500</small></div>
+          <span class="q-chip profile" id="saved-stage"></span>
+        </div>
+        <div class="saved-actions">
+          <button type="button" id="btn-open-saved">查看我的体检报告</button>
+          <button type="button" id="btn-clear-record">清空记录</button>
+        </div>
+      </div>
+
+      <div class="entry-card">
+        <div class="qr-box" id="entry-qr-box" aria-label="扫码直接进体检二维码">
+          <canvas id="entry-qr-canvas" width="180" height="180"></canvas>
+        </div>
+        <div class="entry-copy">
+          <strong>扫码直接进体检</strong>
+          <p>手机扫一下，直接进入第 1 题，不用点按钮。这张图也可以直接截图发给学员或客户。</p>
+        </div>
+      </div>
+
+      <p class="hint">体检记录只存在你当前设备的浏览器里，不自动上传。如需留档或发给主理人顺手诊断，请在结果页复制结果或保存报告长图。</p>
+    </div>
+
+    <!-- 卡片 2：02 附赠基石实操课知识卡片 -->
+    <div class="panel panel-gift" aria-label="附赠基石实操课">
+      <div class="sec-label">02 / 随测附赠 · 免费直达飞书</div>
+      <div class="gift-card-head">
+        <h2 class="gift-card-title">一人公司商业增长课丨基石版</h2>
+        <span class="gift-free-pill">4 节赠课</span>
+      </div>
+      <p class="gift-card-desc">从“会用 AI”到搭建个人知识库、商业定位 Skill 与 AI 工作台，点击任意课节即可直达飞书阅读。</p>
+      <div class="gift-list" id="home-gift-list"></div>
+    </div>
+
+    <footer class="foot">
+      <div>清禾商业实验室 · 林清禾</div>
+      <div>专注服务一人公司与超级个体，提供陪伴式 AI 营销解决方案</div>
+    </footer>
+  </section>
+
+  <!-- ==================== 视图 2：答题页 ==================== -->
+  <section id="view-quiz" class="view" aria-label="20 题商业体检答题页">
+    <div class="panel">
+      <div class="progress-track" role="progressbar" aria-valuemin="1" aria-valuemax="20" aria-valuenow="1" id="quiz-progress-bar">
+        <div class="progress-fill" id="quiz-progress-fill"></div>
+      </div>
+      <div class="q-meta">
+        <div class="q-counter">第 <b id="q-num">1</b> / 20 题</div>
+        <span class="q-chip" id="q-chip">底盘建档</span>
+      </div>
+
+      <h2 class="q-title" id="q-title"></h2>
+      <p class="q-sub" id="q-sub"></p>
+
+      <div id="q-body"></div>
+
+      <div class="q-error" id="q-error" role="alert"></div>
+
+      <div class="q-next-wrap" id="q-next-wrap" style="display:none;">
+        <button type="button" class="btn btn-primary" id="btn-next" style="margin-top:0;">继续下一题</button>
+      </div>
+
+      <div class="q-nav">
+        <button type="button" class="btn btn-ghost" id="btn-prev">上一题</button>
+        <button type="button" class="btn btn-ghost" id="btn-home-from-quiz">返回首页</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 视图 3：体检报告结果页（单次结果） ==================== -->
+  <section id="view-result" class="view" aria-label="专属商业体检报告">
+    <div class="panel">
+      <div class="result-top-meta">
+        <div class="eyebrow"><span class="tiny-mark" aria-hidden="true"></span>清禾商业实验室 · 专属诊断报告</div>
+        <span class="result-date" id="res-date"></span>
+      </div>
+
+      <h1 class="result-title" id="res-title">你的 AI 商业底盘体检表</h1>
+
+      <div class="profile-strip" id="res-profile-strip"></div>
+
+      <div class="score-hero">
+        <div class="score-main">
+          <span class="score-num" id="res-total">0</span>
+          <span class="score-max">/ 500</span>
+        </div>
+        <span class="stage-badge" id="res-stage"></span>
+      </div>
+      <p class="radar-caption">五维商业底盘画像 · 虚线为 80 分稳定放大线</p>
+
+      <div class="rule" style="margin:16px 0 10px;"></div>
+
+      <div class="radar-wrap" id="radar-box" aria-label="五维商业底盘雷达图"></div>
+
+      <div class="bars" id="bars-box"></div>
+
+      <!-- 润物细无声：主理人视角专属交叉批注 -->
+      <div class="insight-card" id="insight-card">
+        <div class="insight-head">
+          <strong><span class="tiny-mark wisteria" aria-hidden="true"></span>主理人视角 · 给你的专属批注</strong>
+          <small>结合你的工具阶段与真实底盘生成</small>
+        </div>
+        <div class="insight-body" id="insight-body"></div>
+      </div>
+
+      <!-- 重点攻克双角卡 -->
+      <div class="focus-box">
+        <div class="focus-head">
+          <div class="focus-kicker">重点攻克</div>
+          <div class="focus-summary" id="focus-summary"></div>
+          <div class="focus-pills" id="focus-pills"></div>
+        </div>
+        <div class="focus-list" id="focus-list"></div>
+      </div>
+
+      <!-- 对症优先看：附赠基石课 -->
+      <div class="rec-courses">
+        <div class="rec-courses-head">
+          <strong>附赠《一人公司商业增长课丨基石版》</strong>
+          <small>标「优先看」最贴合你当下卡点</small>
+        </div>
+        <div class="rec-course-list" id="res-course-list"></div>
+      </div>
+
+      <!-- 一键复制体检结果卡片 -->
+      <div class="copy-card">
+        <div class="copy-badge">体检<br>结果</div>
+        <div class="copy-info">
+          <strong>复制我的完整体检结果</strong>
+          <small>含底盘档案、AI 工具与五维得分 · 可直接发给主理人</small>
+        </div>
+        <button type="button" class="copy-btn" id="btn-copy-result">复制</button>
+      </div>
+
+      <p class="save-note">点下方「保存我的体检报告图」，会即时生成一张高清长图，长按或下载即可留存、发朋友圈或发给主理人帮你顺手看一眼。</p>
+
+      <button type="button" class="btn btn-wisteria" id="btn-save-image" style="margin-top:12px;">保存我的体检报告图</button>
+      <div class="btn-row">
+        <button type="button" class="btn btn-ghost" id="btn-retake">重新测一次</button>
+        <button type="button" class="btn btn-ghost" id="btn-home-from-result">返回首页工作台</button>
+      </div>
+
+      <!-- 尾页主理人微信名片（带润物细无声钩子） -->
+      <div class="contact-card">
+        <div class="contact-top">
+          <div class="contact-qr">
+            <img id="owner-qr-img" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxODAgMTgwIj4KICA8cmVjdCB3aWR0aD0iMTgwIiBoZWlnaHQ9IjE4MCIgcng9IjEyIiBmaWxsPSIjZmZmZmZmIi8+CiAgPHJlY3QgeD0iMTQiIHk9IjE0IiB3aWR0aD0iNDQiIGhlaWdodD0iNDQiIHJ4PSI0IiBmaWxsPSJub25lIiBzdHJva2U9IiMzMjQyMzQiIHN0cm9rZS13aWR0aD0iNiIvPgogIDxyZWN0IHg9IjI2IiB5PSIyNiIgd2lkdGg9IjIwIiBoZWlnaHQ9IjIwIiByeD0iMiIgZmlsbD0iIzMyNDIzNCIvPgogIDxyZWN0IHg9IjEyMiIgeT0iMTQiIHdpZHRoPSI0NCIgaGVpZ2h0PSI0NCIgcng9IjQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzMyNDIzNCIgc3Ryb2tlLXdpZHRoPSI2Ii8+CiAgPHJlY3QgeD0iMTM0IiB5PSIyNiIgd2lkdGg9IjIwIiBoZWlnaHQ9IjIwIiByeD0iMiIgZmlsbD0iIzMyNDIzNCIvPgogIDxyZWN0IHg9IjE0IiB5PSIxMjIiIHdpZHRoPSI0NCIgaGVpZ2h0PSI0NCIgcng9IjQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzMyNDIzNCIgc3Ryb2tlLXdpZHRoPSI2Ii8+CiAgPHJlY3QgeD0iMjYiIHk9IjEzNCIgd2lkdGg9IjIwIiBoZWlnaHQ9IjIwIiByeD0iMiIgZmlsbD0iIzMyNDIzNCIvPgogIDxnIGZpbGw9IiM0NDU3NDIiPgogICAgPHJlY3QgeD0iNzIiIHk9IjE2IiB3aWR0aD0iMTIiIGhlaWdodD0iMTIiLz48cmVjdCB4PSI5NiIgeT0iMTYiIHdpZHRoPSIxMiIgaGVpZ2h0PSIxMiIvPgogICAgPHJlY3QgeD0iNzIiIHk9IjQwIiB3aWR0aD0iMTIiIGhlaWdodD0iMTIiLz48cmVjdCB4PSI4NCIgeT0iMjgiIHdpZHRoPSIxMiIgaGVpZ2h0PSIxMiIvPgogICAgPHJlY3QgeD0iMTYiIHk9IjcyIiB3aWR0aD0iMTIiIGhlaWdodD0iMTIiLz48cmVjdCB4PSI0MCIgeT0iNzIiIHdpZHRoPSIxMiIgaGVpZ2h0PSIxMiIvPgogICAgPHJlY3QgeD0iMjgiIHk9Ijk2IiB3aWR0aD0iMTIiIGhlaWdodD0iMTIiLz48cmVjdCB4PSIxNTIiIHk9IjcyIiB3aWR0aD0iMTIiIGhlaWdodD0iMTIiLz4KICAgIDxyZWN0IHg9IjEyOCIgeT0iODQiIHdpZHRoPSIxMiIgaGVpZ2h0PSIxMiIvPjxyZWN0IHg9IjE0MCIgeT0iMTA4IiB3aWR0aD0iMTIiIGhlaWdodD0iMTIiLz4KICAgIDxyZWN0IHg9IjcyIiB5PSIxMjQiIHdpZHRoPSIxMiIgaGVpZ2h0PSIxMiIvPjxyZWN0IHg9Ijk2IiB5PSIxMzYiIHdpZHRoPSIxMiIgaGVpZ2h0PSIxMiIvPgogICAgPHJlY3QgeD0iMTIwIiB5PSIxMjQiIHdpZHRoPSIxMiIgaGVpZ2h0PSIxMiIvPjxyZWN0IHg9IjE0NCIgeT0iMTQ4IiB3aWR0aD0iMjAiIGhlaWdodD0iMTYiLz4KICAgIDxyZWN0IHg9Ijc2IiB5PSIxNTIiIHdpZHRoPSIxNiIgaGVpZ2h0PSIxMiIvPjxyZWN0IHg9IjEwOCIgeT0iMTUyIiB3aWR0aD0iMTQiIGhlaWdodD0iMTIiLz4KICA8L2c+CiAgPHJlY3QgeD0iNTIiIHk9IjY0IiB3aWR0aD0iNzYiIGhlaWdodD0iNTIiIHJ4PSI4IiBmaWxsPSIjZjFlYWY1IiBzdHJva2U9IiM4YjczOTQiIHN0cm9rZS13aWR0aD0iMS41Ii8+CiAgPHRleHQgeD0iOTAiIHk9Ijg2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjNDQzYzRiIiBmb250LWZhbWlseT0iLWFwcGxlLXN5c3RlbSxQaW5nRmFuZyBTQyxzYW5zLXNlcmlmIj7npLrkvovljaDkvY3noIE8L3RleHQ+CiAgPHRleHQgeD0iOTAiIHk9IjEwNCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSI5LjUiIGZpbGw9IiM2YjUyNzYiIGZvbnQtZmFtaWx5PSItYXBwbGUtc3lzdGVtLFBpbmdGYW5nIFNDLHNhbnMtc2VyaWYiPuabv+aNouS4uuaCqOS6jOe7tOeggTwvdGV4dD4KPC9zdmc+" alt="主理人微信二维码（请替换为您的真实二维码）">
+          </div>
+          <div class="contact-meta">
+            <span class="contact-role">清禾商业实验室 · 主理人</span>
+            <div class="contact-name">林清禾</div>
+            <div class="contact-wx">
+              <code>YOUR_WECHAT_ID</code>
+              <button type="button" class="wx-copy-btn" id="btn-copy-wx">复制微信号</button>
+            </div>
+            <p class="contact-sub">扫码添加，或复制微信号搜索</p>
+          </div>
+        </div>
+
+        <div class="contact-hooks">
+          <div class="contact-hook-item"><span>01</span>发来你的体检结果或报告长图，顺手帮你看一眼最值得先补的那 1 个卡点</div>
+          <div class="contact-hook-item"><span>02</span>同步《一人公司商业增长课丨基石版》配套实操思路与 AI 工作台拆解线索</div>
+          <div class="contact-hook-item"><span>03</span>想结合业务拆定位、打磨 AI 高客单产品或搭 AI 提效、获客、成交系统与工作台，欢迎深聊林清禾老师</div>
+        </div>
+        <div class="contact-slogan">专注服务一人公司与超级个体 · 陪伴式 AI 营销解决方案</div>
+      </div>
+    </div>
+
+    <footer class="foot">
+      <div>清禾商业实验室 · 林清禾</div>
+      <div>让专业能力长成一套可持续调用的 AI 业务系统</div>
+    </footer>
+  </section>
+
+</div>
+
+<!-- ==================== 报告长图预览弹窗 ==================== -->
+<div class="modal-mask" id="img-modal" role="dialog" aria-modal="true" aria-label="体检报告长图预览">
+  <div class="modal-inner">
+    <div class="modal-img-wrap">
+      <img id="poster-preview-img" alt="专属商业体检报告长图">
+    </div>
+    <p class="modal-tip">报告长图已生成 · 手机长按图片可保存相册<br>可直接发给主理人顺手诊断，或发朋友圈留档</p>
+    <div class="modal-actions">
+      <button type="button" class="btn-dl" id="btn-download-img">保存图片</button>
+      <button type="button" class="btn-close" id="btn-close-modal">关闭</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function () {
+  'use strict';
+
+  const STORAGE_RESULT = 'assessment_workbench_result_v1';
+  const STORAGE_DRAFT = 'assessment_workbench_draft_v1';
+  const WECHAT_ID = 'YOUR_WECHAT_ID';
+
+  /* ==================== 附赠《一人公司商业增长课丨基石版》 ==================== */
+  const COURSES = [
+    {
+      id: 'c1',
+      no: '01',
+      title: '【第01课】从 “会用 AI” 到 “拥有一支数字员工团队”',
+      url: 'https://example.com/gift-lesson-01'
+    },
+    {
+      id: 'c2',
+      no: '02',
+      title: '【第02课】一节课学透：Agent＋知识库＋Skill',
+      url: 'https://example.com/gift-lesson-02'
+    },
+    {
+      id: 'c3',
+      no: '03',
+      title: '【第03课】一个访谈 Skill，搞定你的商业定位',
+      url: 'https://example.com/gift-lesson-03'
+    },
+    {
+      id: 'c4',
+      no: '04',
+      title: '【第04课】搭建你的 AI 工作台：把经历变成资产',
+      url: 'https://example.com/gift-lesson-04'
+    }
+  ];
+
+  /* ==================== 五大商业维度定义 ==================== */
+  const DIMENSIONS = [
+    {
+      key: 'positioning',
+      name: '商业定位与客群',
+      shortName: '商业定位',
+      courseIds: ['c3'],
+      diagnose: {
+        gap: '定位与差异化还停留在脑海里，客户扫一眼主页很难瞬间明白「你到底帮谁、解决什么痛点」，导致引流和成交都在额外费力。',
+        mid: '你已经摸到了目标人群和赛道方向，但一句话辨识度还不够锋利，同行竞争里容易被客户放在一起比价。',
+        strong: '你的定位清晰度已经跑在大多数个体前面，接下来最值钱的是把这份判断力封装成产品与可视化抓手。'
+      },
+      step7: '本周用 15 分钟把你的「人群 + 痛点 + 结果」压缩成一句不超 28 字的话，同步放进微信签名和公域主页首行，并挑 2 个对标账号拆解他们的变现结构。',
+      hookHint: '定位最怕自己关起门来琢磨三个月越改越散，往往跳出来和懂业务的人一起过一遍真实经历，半小时就能抓出最值钱的切口。'
+    },
+    {
+      key: 'traffic',
+      name: '引流获客与信任内容',
+      shortName: '引流内容',
+      courseIds: ['c4', 'c1'],
+      diagnose: {
+        gap: '目前公域曝光、引流钩子和私域信任之间存在断层，新客户很难稳定看到你，看完也缺少立刻加微信的理由。',
+        mid: '你有一定内容输出或私域基础，但动作偏零散、缺少「像测评/资料这样能自然承接」的稳定钩子，流量容易白白流走。',
+        strong: '你的内容与信任感已有很好底盘，下一阶段适合用 AI 内容工作流放大稳定输出，把好内容变成持续获客资产。'
+      },
+      step7: '挑出你最近最常被客户问到的 1 个问题，整理成 1 份轻量清单或小自测作为钩子，挂进接下来 3 条公域内容与朋友圈结尾。',
+      hookHint: '很多人不是不会写内容，而是发完就断了——给好内容装上一个顺滑的前端钩子，获客体感会立刻不一样。'
+    },
+    {
+      key: 'aisystem',
+      name: 'AI 提效系统与工作台',
+      shortName: 'AI提效工作台',
+      courseIds: ['c2', 'c4'],
+      diagnose: {
+        gap: '你目前主要还在零散对话或纯手动摸索阶段，过往的真实经历、好案例和工作流还没沉淀进知识库、Skill 和专属 AI 工作台，AI 替你省下的时间不到真正潜力的 10%。',
+        mid: '你已经在部分环节尝到 AI 提效的甜头，但工具、资料和流程还散落在各处，还没连成「Agent＋知识库＋Skill＋AI 工作台」的可复用系统。',
+        strong: '你的 AI 系统化意识很强，已经具备一人顶一支小团队的底座，接下来重点是把这套能力直接转化成对外可交付、可溢价的产品优势。'
+      },
+      step7: '把你最常重复做的 1 件事（如写朋友圈、整理客户案例、做课程大纲），先集中建好 1 个真实素材文件夹，并把固定步骤写成一份可反复调用的 Skill 指令。',
+      hookHint: '从「零散提示词」跨到「个人知识库 + Skill + 可视化 AI 工作台」，自己摸索很容易卡在结构设计和落地衔接上，对着跑通的样板抄一遍最快。'
+    },
+    {
+      key: 'product',
+      name: '产品化与厚交付',
+      shortName: '产品厚交付',
+      courseIds: ['c1', 'c2'],
+      diagnose: {
+        gap: '专业能力还没封装成清晰定价、明确交付清单和合理阶梯的产品，客户付钱前看不清「买完具体得到什么」，成交全靠拼信任和口才。',
+        mid: '你已经有主打产品或服务，但阶梯承接不够顺滑，且交付仍偏重人工耗时，还没用 AI 知识库或小工具把交付做厚、把时间省出来。',
+        strong: '你的产品骨架和交付厚度已相当扎实，可以顺势叠加轻量 AI 工具、知识库或定制测评，进一步拉高客单价和转介绍率。'
+      },
+      step7: '为你最想推的 1 款产品写出一页清晰的「交付清单」（适合谁、解决什么、具体拿到哪 5 样东西），并盘点哪 1 步最适合用模板或 AI 工具替客户省力。',
+      hookHint: '好产品不是靠堆课时堆出来的，而是把你的经验变成客户「一眼看懂、上手就能用」的厚交付——这也是最容易通过一次深拆拉开客单差距的地方。'
+    },
+    {
+      key: 'conversion',
+      name: '成交转化与业务放大',
+      shortName: '成交与放大',
+      courseIds: ['c3', 'c1'],
+      diagnose: {
+        gap: '面对意向客户主要靠临场聊天硬推，既没有可视化诊断抓手降低理解成本，也没有建立起老客升单与圈层放大机制，一个人单打独斗最容易累且放不大。',
+        mid: '你已经能靠自己跑出成交，但转化高度依赖个人精力与当天状态，尚未形成「前置诊断 → 自然成交 → 复购转介绍 → 协作放大」的复利闭环。',
+        strong: '你的成交底盘和商业敏感度很强，下一阶段的核心是借力高同频共创圈层与 AI 产品化工具，把个人战力放大成长期复利。'
+      },
+      step7: '复盘你最近 3 位聊过却没下单的意向客户，写下他们真正卡住的 1 个顾虑，并在下次沟通前先用一个结构化问题清单或诊断表替他理清现状。',
+      hookHint: '客户往往不是被你说服的，而是先被自己的问题说服了——把抽象能力做成一份可视化诊断报告，高客单成交会自然丝滑很多。'
+    }
+  ];
+
+  /* ==================== 整整 20 道定稿题目（5 题底盘建档 + 15 题五维体检） ==================== */
+  const QUESTIONS = [
+    /* ---------- 第一部分：极速底盘建档（Q1–Q5） ---------- */
+    {
+      id: 'q1',
+      section: 'profile',
+      chip: '底盘建档 · 1/5',
+      type: 'dual-text',
+      title: '先打个招呼：怎么称呼你？目前在哪个城市？',
+      sub: '填个称呼将印在你的专属体检报告封面；城市用于后续优先同步同城线下 AI 工作坊与交流（均可留空直接继续）。',
+      fields: [
+        { key: 'nickname', label: '你的称呼', badge: '选填', placeholder: '例：林夕 / 张老师' },
+        { key: 'city', label: '所在城市', badge: '选填', placeholder: '例：上海 / 杭州 / 深圳' }
+      ]
+    },
+    {
+      id: 'q2',
+      section: 'profile',
+      chip: '底盘建档 · 2/5',
+      type: 'single-with-note',
+      title: '你目前的主要身份 / 所在领域是？',
+      sub: '点选最贴近的一项，底部可顺手补一句细分赛道（选填，不填可直接点继续）。',
+      options: [
+        { value: '知识 IP / 独立老师 / 培训讲师', label: '知识 IP / 独立老师 / 培训讲师' },
+        { value: '咨询师 / 教练 / 心理或职业顾问', label: '咨询师 / 教练 / 心理或职业顾问' },
+        { value: '自媒体创作者 / 内容博主', label: '自媒体创作者 / 内容博主' },
+        { value: '老板 / 创业者 / 企业服务或实体主理人', label: '老板 / 创业者 / 企业服务或实体主理人' },
+        { value: '自由职业 / 准备开启一人公司（OPC）', label: '自由职业 / 准备开启一人公司（OPC）' },
+        { value: '电商 / 大健康 / 美业等垂直行业从业者', label: '电商 / 大健康 / 美业等垂直行业从业者' }
+      ],
+      noteKey: 'roleDetail',
+      noteLabel: '补充一句你的细分赛道或正在做的事',
+      notePlaceholder: '例：做了 6 年家庭教育咨询，准备做线上课 / 经营美业门店，想用 AI 做同城获客'
+    },
+    {
+      id: 'q3',
+      section: 'profile',
+      chip: '底盘建档 · 3/5',
+      type: 'single-auto',
+      title: '你目前一年的营收 / 收入体量大概在？',
+      sub: '仅用于匹配更贴合你当下阶段的业务批注与发力重点，点选自动跳下一题。',
+      options: [
+        { value: '10 万以下', label: '10 万以下' },
+        { value: '10–30 万', label: '10–30 万' },
+        { value: '30–50 万', label: '30–50 万' },
+        { value: '50–100 万', label: '50–100 万' },
+        { value: '100–300 万', label: '100–300 万' },
+        { value: '300 万以上', label: '300 万以上' }
+      ]
+    },
+    {
+      id: 'q4',
+      section: 'profile',
+      chip: '底盘建档 · 4/5',
+      type: 'multi-with-note',
+      title: '你目前在经营哪些公域账号？',
+      sub: '可多选；如果还没开公域账号，直接点最后一项即可。',
+      options: [
+        { value: '微信公众号', label: '微信公众号' },
+        { value: '小红书', label: '小红书' },
+        { value: '视频号', label: '视频号' },
+        { value: '抖音', label: '抖音' },
+        { value: 'B站 / 知乎', label: 'B站 / 知乎' },
+        { value: '暂无公域账号（主做私域/线下）', label: '暂无公域账号（主做私域 / 线下）', exclusive: true }
+      ],
+      noteKey: 'publicAccountName',
+      noteLabel: '写下你的主阵地账号名',
+      notePlaceholder: '例：公众号「XXX」或小红书「XXX」，发报告给我时可顺手帮你看一眼主页'
+    },
+    {
+      id: 'q5',
+      section: 'profile',
+      chip: '底盘建档 · 5/5',
+      type: 'single-with-note',
+      title: '接下来 3 个月，你最想用 AI 跑通哪一件事？',
+      sub: '选出你当下最迫切的一项突破口，底部可补充具体期待结果（选填）。',
+      options: [
+        { value: '梳理清楚商业定位与变现最短路径', label: '梳理清楚商业定位与变现最短路径', desc: '告别边做边迷茫，先定准方向和卖点' },
+        { value: '跑通公域内容与引流获客', label: '跑通公域内容与引流获客', desc: '稳定输出好内容，持续吸引精准客户加微信' },
+        { value: '把经验做成课程 / 咨询 / 知识库并跑通变现闭环', label: '做出课程 / 咨询 / 知识库并跑通变现闭环', desc: '把脑子里的专业变成清晰可售卖的产品' },
+        { value: '搭建 AI 提效系统与工作台（Agent＋知识库＋Skill＋AI 工作台）', label: '搭一套自己的 AI 提效系统与工作台', desc: '把 Agent＋知识库＋Skill＋AI 工作台装进日常，从重复劳动中解放出来' },
+        { value: '升级高客单产品与厚交付，用 AI 产品化放大业务', label: '升级高客单与厚交付，用 AI 产品化放大业务', desc: '用测评 / 工作台 / 专属工具拉高客单与溢价' }
+      ],
+      noteKey: 'goalDetail',
+      noteLabel: '如果 3 个月后拿到一个让你特别开心的具体结果，它是什么？',
+      notePlaceholder: '例：做出第一门标品课卖出 20 份 / 把写内容和做交付的时间压缩掉一半'
+    },
+
+    /* ---------- 第二部分：五维商业体检（Q6–Q20） ---------- */
+    /* 维度一：商业定位与客群 */
+    {
+      id: 'q6',
+      section: 'score',
+      dim: 'positioning',
+      chip: '商业定位与客群',
+      type: 'single-with-note',
+      title: '你能不能用一句话说清「帮哪类人、解决什么痛点、拿到什么结果」？',
+      sub: '按过去 30 天的真实状态选，别按「打算做到」选。',
+      options: [
+        { score: 0, label: '还没想清楚', desc: '介绍自己经常越说越长、越说越散' },
+        { score: 1, label: '心里有大概方向', desc: '还没写成固定一句话，主页简介经常反复改' },
+        { score: 2, label: '已经定好了定位和客群', desc: '写在了主页上，但潜在客户一眼还不够有感觉' },
+        { score: 3, label: '一句话清晰且锋利', desc: '经常有客户直接照着这句话介绍我、给我转介绍' }
+      ],
+      noteKey: 'oneLinePitch',
+      noteLabel: '试着写下你现在的一句话定位（不完美也没关系）',
+      notePlaceholder: '公式参考：帮【哪类人】解决【什么痛点】，拿到【什么结果】'
+    },
+    {
+      id: 'q7',
+      section: 'score',
+      dim: 'positioning',
+      chip: '商业定位与客群',
+      type: 'single-with-note',
+      title: '关于你的目标客户和赛道对标，目前处于什么状态？',
+      sub: '按真实情况选择，顺手写下你欣赏的对标账号更便于后续分析（选填）。',
+      options: [
+        { score: 0, label: '还没明确目标客群是谁', desc: '也没有系统研究过同赛道的对标博主' },
+        { score: 1, label: '关注了几个同行账号', desc: '但还不清楚他们背后的引流和变现链路' },
+        { score: 2, label: '知道客户在哪、也有对标', desc: '但还没拆出自己的差异化切口和打法' },
+        { score: 3, label: '客群与对标都非常清晰', desc: '清楚客户付费意愿，且有明确的对标参考与差异化打法' }
+      ],
+      noteKey: 'benchmarkAccounts',
+      noteLabel: '写下 1–3 个你欣赏的对标博主 / 账号',
+      notePlaceholder: '格式：平台 + 账号名，如小红书「XXX」、公众号「XXX」；暂无可直接跳过'
+    },
+    {
+      id: 'q8',
+      section: 'score',
+      dim: 'positioning',
+      chip: '商业定位与客群',
+      type: 'single-auto',
+      title: '同样赛道里，潜在客户为什么选你而不是别人？',
+      sub: '点击最符合真实情况的一项，自动进入下一题。',
+      options: [
+        { score: 0, label: '说不太出来', desc: '感觉大家讲的东西和卖的服务都差不多' },
+        { score: 1, label: '有实战积累但缺标签', desc: '自己有真本事，但还没提炼成外行一眼能懂的记忆点' },
+        { score: 2, label: '私聊才讲得明白', desc: '有自己的代表方法或案例，但陌生客户刷主页看不出来' },
+        { score: 3, label: '个人辨识度非常鲜明', desc: '方法论、气质标签和真实案例都很清楚，客户冲着我来' }
+      ]
+    },
+
+    /* 维度二：引流获客与信任内容 */
+    {
+      id: 'q9',
+      section: 'score',
+      dim: 'traffic',
+      chip: '引流获客与信任内容',
+      type: 'single-auto',
+      title: '过去 30 天，你的公域内容更新和获客情况如何？',
+      sub: '按过去 30 天真实动作勾选，自动进入下一题。',
+      options: [
+        { score: 0, label: '基本没更新或无公域入口', desc: '目前主要靠熟人介绍，公域几乎没有新流量进来' },
+        { score: 1, label: '靠灵感偶尔发几条', desc: '想起来憋一篇，很难保持稳定更新节奏' },
+        { score: 2, label: '有在保持稳定更新', desc: '内容发了不少，但互动一般、加到微信的精准客户很少' },
+        { score: 3, label: '稳定输出且持续进人', desc: '公域主阵地节奏稳，过去 30 天持续有精准客户主动找上门' }
+      ]
+    },
+    {
+      id: 'q10',
+      section: 'score',
+      dim: 'traffic',
+      chip: '引流获客与信任内容',
+      type: 'single-auto',
+      title: '客户看完你的内容后，有没有顺滑的“下一步钩子”？',
+      sub: '好内容如果没有顺滑承接，曝光很容易白白流失。',
+      options: [
+        { score: 0, label: '发完内容就结束了', desc: '没有设计领资料、小自测或加微信的明确动作' },
+        { score: 1, label: '偶尔文末留个微信号', desc: '但客户没有“现在就必须加你”的具体理由' },
+        { score: 2, label: '准备过引流资料或福利', desc: '偶尔能换来好友，但链路不稳定、转化率起起伏伏' },
+        { score: 3, label: '有好用的钩子与稳定链路', desc: '资料 / 测评 / 体验入口很顺滑，清楚新好友是从哪条内容来的' }
+      ]
+    },
+    {
+      id: 'q11',
+      section: 'score',
+      dim: 'traffic',
+      chip: '引流获客与信任内容',
+      type: 'single-auto',
+      title: '你的朋友圈和私域，目前在潜在客户眼里是什么状态？',
+      sub: '朋友圈既是信任展示场，也是记录真实业务的一手资产。',
+      options: [
+        { score: 0, label: '几乎不发或纯转发生活', desc: '客户加完微信后，很快就会忘记你是做什么的' },
+        { score: 1, label: '经常发海报硬广', desc: '像微商货架一样刷屏，很少有人点赞或私聊' },
+        { score: 2, label: '会写思考和干货分享', desc: '但缺少真实交付现场、客户反馈和自然轻引导' },
+        { score: 3, label: '有观点、有现场、有案例', desc: '真实记录日常与交付，经常有人看完主动私聊咨询' }
+      ]
+    },
+
+    /* 维度三：AI 提效系统与工作台（Agent＋知识库＋Skill＋AI 工作台） */
+    {
+      id: 'q12',
+      section: 'score',
+      dim: 'aisystem',
+      chip: 'AI 提效系统与工作台',
+      type: 'single-auto',
+      title: '你目前主要使用的 AI 工具处于哪个阶段？',
+      sub: '选出你日常用得最多、最接近真实工作状态的一档。',
+      options: [
+        { score: 0, toolTag: '几乎未用 AI', label: '几乎还没用过，或偶尔随便问问', desc: '日常选题、写内容、做交付基本还是纯手动干活' },
+        { score: 1, toolTag: '豆包 / DeepSeek', label: '豆包或者 DeepSeek', desc: '以对话聊天、查资料、写初稿为主，经常要花精力改掉“AI 味”' },
+        { score: 2, toolTag: 'WorkBuddy / 扣子·豆包工作', label: 'WorkBuddy / 扣子·豆包工作', desc: '开始用桌面 Agent 处理文档与轻工作流，已在 1–2 个环节稳定提效' },
+        { score: 3, toolTag: 'Codex / 反重力（Antigravity）', label: 'Codex / 反重力（Antigravity）', desc: '用编程级 Agent 搭系统、写 Skill、做 AI 产品，像带一支数字员工团队跑业务' }
+      ]
+    },
+    {
+      id: 'q13',
+      section: 'score',
+      dim: 'aisystem',
+      chip: 'AI 提效系统与工作台',
+      type: 'single-auto',
+      title: '你过往的经历、方法论、客户案例和好内容，现在怎么管理？',
+      sub: '没有个人知识库底座，再聪明的 AI 也只能写出千篇一律的通用套话。',
+      options: [
+        { score: 0, label: '散落在脑子和聊天记录里', desc: '微信收藏、备忘录到处都是，要用的时候根本翻不到' },
+        { score: 1, label: '存了些文件夹或云文档', desc: '基本只存不看，也从来没结构化喂给 AI 读取过' },
+        { score: 2, label: '初步搭了个人知识库', desc: '资料开始归集了，但和日常业务脱节，每次调用挺麻烦' },
+        { score: 3, label: '结构化个人知识库已跑起来', desc: '真实经历、案例与表达风格持续沉淀，AI 能直接读取替我干活' }
+      ]
+    },
+    {
+      id: 'q14',
+      section: 'score',
+      dim: 'aisystem',
+      chip: 'AI 提效系统与工作台',
+      type: 'single-auto',
+      title: '面对高频业务动作（写内容、拆案例、跟客户、做交付），你目前沉淀到哪一层了？',
+      sub: '看看你的日常动作是停留在临时手搓，还是已经长成了可复用的 Skill 与专属 AI 工作台。',
+      options: [
+        { score: 0, label: '每次从零手搓', desc: '想到什么就临时问 AI 几句，没有沉淀任何固定提示词或流程' },
+        { score: 1, label: '零散提示词 / 模板阶段', desc: '存了一些提示词文档，每次干活来回复制粘贴、人工拼装' },
+        { score: 2, label: '可复用 Skill / Agent 工作流', desc: '已把部分高频动作封装成 Skill 或固定工作流，但还在黑框或零散工具间切换' },
+        { score: 3, label: '拥有专属 AI 工作台', desc: '已将个人知识库、Skill 与核心业务流跑进可视化的专属 AI 工作台界面，点一下就能稳定出成品、跟业务、做交付' }
+      ]
+    },
+
+    /* 维度四：产品化与厚交付 */
+    {
+      id: 'q15',
+      section: 'score',
+      dim: 'product',
+      chip: '产品化与厚交付',
+      type: 'single-auto',
+      title: '你目前的核心产品或服务体系走到哪一步了？',
+      sub: '点击最符合现状的一档，自动进入下一题。',
+      options: [
+        { score: 0, label: '还没有成形的付费产品', desc: '目前停留在想法阶段，或一直在做纯免费分享' },
+        { score: 1, label: '全靠口头报价接零散单', desc: '接过咨询或单子，但没有标准包装和固定价格体系' },
+        { score: 2, label: '有 1 款主打课程或服务', desc: '已经开始卖了，但核心卖点、包装和交付清单还不够清晰' },
+        { score: 3, label: '标准核心产品已稳定出单', desc: '价格、适合人群与交付清单写得明明白白，客户一眼能懂' }
+      ]
+    },
+    {
+      id: 'q16',
+      section: 'score',
+      dim: 'product',
+      chip: '产品化与厚交付',
+      type: 'single-auto',
+      title: '面对不同预算和阶段的潜在客户，你的产品阶梯完整吗？',
+      sub: '有阶梯才能既接住新朋友，又承接得起高意向客户。',
+      options: [
+        { score: 0, label: '只有零散想法', desc: '还没有规划过前端入口产品和后端主变现产品' },
+        { score: 1, label: '只有单一档位产品', desc: '要么太低价赚不到钱，要么直接卖高价客户不敢下手' },
+        { score: 2, label: '有低价和高价两层', desc: '但中间衔接不顺滑，低价买完很难自然升到高客单' },
+        { score: 3, label: '产品阶梯清晰顺畅', desc: '引流 / 轻课 / 咨询 / 陪跑层层递进，不同预算都能接住' }
+      ]
+    },
+    {
+      id: 'q17',
+      section: 'score',
+      dim: 'product',
+      chip: '产品化与厚交付',
+      type: 'single-auto',
+      title: '在“交付厚度”与“AI 产品化”上，你目前做到什么程度？',
+      sub: 'AI 时代最值钱的护城河之一，是把抽象服务做成客户超有获得感的厚交付。',
+      options: [
+        { score: 0, label: '纯靠人工 1 对 1 硬扛', desc: '时间卖完了收入就见顶，稍微多来几个客户就忙不过来' },
+        { score: 1, label: '传统录播课或文档交付', desc: '资料给了一大堆，但客户容易看不懂、落地难、缺获得感' },
+        { score: 2, label: '开始叠加模板或轻量 AI 工具', desc: '配合清单、提示词或小工具辅助落地，客户反馈不错' },
+        { score: 3, label: '嵌入知识库 / Skill / AI 工作台', desc: '交付自带专属知识库、Skill 或测评 / 工作台小产品，客户觉得超值且易出成果' }
+      ]
+    },
+
+    /* 维度五：成交转化与业务放大 */
+    {
+      id: 'q18',
+      section: 'score',
+      dim: 'conversion',
+      chip: '成交转化与业务放大',
+      type: 'single-auto',
+      title: '当高意向客户来私聊咨询时，你的成交抓手是什么？',
+      sub: '高客单成交最怕理解成本高，看看你现在怎么聊成交。',
+      options: [
+        { score: 0, label: '临场发挥、聊完就没下文', desc: '热情讲了一堆干货，客户说声“谢谢老师”后就沉默了' },
+        { score: 1, label: '卡在“太贵了 / 再想想”', desc: '能讲清业务，但遇到犹豫或议价时不知如何优雅推进' },
+        { score: 2, label: '有自己的沟通报价节奏', desc: '成交率还不错，但高度依赖当天精力和个人临场状态' },
+        { score: 3, label: '有固定诊断流程与可视化抓手', desc: '用测评 / 案例 / 清晰方案帮客户先看清问题，高客单成交自然顺畅' }
+      ]
+    },
+    {
+      id: 'q19',
+      section: 'score',
+      dim: 'conversion',
+      chip: '成交转化与业务放大',
+      type: 'single-auto',
+      title: '过去 30 天，老客户的复购、升单或转介绍情况如何？',
+      sub: '一人公司想要越做越轻松，复利比拉新更关键。',
+      options: [
+        { score: 0, label: '还没出过单或全是一锤子买卖', desc: '客户买完一次后，基本不再产生二次连接' },
+        { score: 1, label: '偶尔有好评但没后续口子', desc: '客户觉得不错，但我没设计下一步升级或转介绍机制' },
+        { score: 2, label: '零星有复购或朋友推荐', desc: '偶尔出现续费或介绍，但还比较随机、没形成节奏' },
+        { score: 3, label: '老客复购与转介绍持续发生', desc: '过去 30 天有老客户升单、复购，或主动把同频朋友推给我' }
+      ]
+    },
+    {
+      id: 'q20',
+      section: 'score',
+      dim: 'conversion',
+      chip: '成交转化与业务放大',
+      type: 'single-auto',
+      title: '如果想把一人公司业务再放大一个量级，你现在的状态是？',
+      sub: '最后一题，选完立即为你生成专属五维商业体检报告。',
+      options: [
+        { score: 0, label: '单打独斗、容易内耗卡顿', desc: '既缺清晰业务路线，也缺顺手的 AI 系统，经常一个人卡死' },
+        { score: 1, label: '靠熬时间堆精力，根本放不大', desc: '自己能跑通小闭环，但每天都被琐事填满，找不到杠杆' },
+        { score: 2, label: '想做系统与共创，但缺同频陪跑', desc: '知道该往系统化、产品化和借势走，但缺靠谱圈层和实战带路人' },
+        { score: 3, label: '已具备系统与协同杠杆', desc: '有清晰的业务系统、优质协作伙伴和放大抓手，正在稳步提速' }
+      ]
+    }
+  ];
+
+  /* ==================== 状态管理 ==================== */
+  let currentIndex = 0;
+  let answers = loadDraft();
+  let autoTimer = null;
+  let lastReportData = null;
+
+  function loadDraft() {
+    try {
+      const raw = localStorage.getItem(STORAGE_DRAFT);
+      return raw ? JSON.parse(raw) : {};
+    } catch (_) {
+      return {};
+    }
+  }
+  function saveDraft() {
+    try {
+      localStorage.setItem(STORAGE_DRAFT, JSON.stringify(answers));
+    } catch (_) {}
+  }
+  function loadSavedResult() {
+    try {
+      const raw = localStorage.getItem(STORAGE_RESULT);
+      return raw ? JSON.parse(raw) : null;
+    } catch (_) {
+      return null;
+    }
+  }
+  function saveResult(data) {
+    try {
+      localStorage.setItem(STORAGE_RESULT, JSON.stringify(data));
+    } catch (_) {}
+  }
+
+  /* ==================== 视图切换与 Toast ==================== */
+  const views = {
+    home: document.getElementById('view-home'),
+    quiz: document.getElementById('view-quiz'),
+    result: document.getElementById('view-result')
+  };
+
+  function showView(name) {
+    Object.keys(views).forEach(k => views[k].classList.toggle('active', k === name));
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+
+  let toastTimer = null;
+  function showToast(msg) {
+    const el = document.getElementById('toast');
+    el.textContent = msg;
+    el.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => el.classList.remove('show'), 2200);
+  }
+
+  function escapeHtml(str) {
+    return String(str || '')
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;');
+  }
+
+  function formatDateCN(d) {
+    const dt = d ? new Date(d) : new Date();
+    return `${dt.getFullYear()}年${dt.getMonth() + 1}月${dt.getDate()}日`;
+  }
+  function formatShortDate(d) {
+    const dt = d ? new Date(d) : new Date();
+    return `${dt.getMonth() + 1}月${dt.getDate()}日`;
+  }
+
+  /* ==================== 渲染首页附赠课程 & 已保存成绩 ==================== */
+  function renderHomeGifts() {
+    const box = document.getElementById('home-gift-list');
+    box.innerHTML = COURSES.map(c => `
+      <a class="gift-item" href="${c.url}" target="_blank" rel="noopener noreferrer">
+        <span class="gift-no">${c.no}</span>
+        <span class="gift-main">
+          <strong>${escapeHtml(c.title)}</strong>
+          <small>飞书文档 · 点击直达</small>
+        </span>
+        <span class="gift-arrow" aria-hidden="true">↗</span>
+      </a>
+    `).join('');
+  }
+
+  function refreshSavedCard() {
+    const saved = loadSavedResult();
+    const card = document.getElementById('saved-card');
+    if (!saved) {
+      card.classList.remove('show');
+      return;
+    }
+    document.getElementById('saved-date').textContent = formatShortDate(saved.timestamp);
+    document.getElementById('saved-score-val').textContent = saved.totalScore;
+    document.getElementById('saved-stage').textContent = saved.stage.title;
+    card.classList.add('show');
+  }
+
+  /* ==================== 答题渲染引擎 ==================== */
+  function renderQuestion(idx) {
+    clearTimeout(autoTimer);
+    if (document.activeElement && typeof document.activeElement.blur === 'function') {
+      document.activeElement.blur();
+    }
+    currentIndex = Math.max(0, Math.min(QUESTIONS.length - 1, idx));
+    const q = QUESTIONS[currentIndex];
+    const pct = Math.round(((currentIndex + 1) / QUESTIONS.length) * 100);
+
+    document.getElementById('quiz-progress-fill').style.width = `${pct}%`;
+    document.getElementById('quiz-progress-bar').setAttribute('aria-valuenow', String(currentIndex + 1));
+    document.getElementById('q-num').textContent = String(currentIndex + 1);
+
+    const chip = document.getElementById('q-chip');
+    chip.textContent = q.chip;
+    chip.className = q.section === 'profile' ? 'q-chip profile' : 'q-chip';
+
+    document.getElementById('q-title').textContent = q.title;
+    document.getElementById('q-sub').textContent = q.sub;
+    document.getElementById('q-error').textContent = '';
+
+    const prevBtn = document.getElementById('btn-prev');
+    prevBtn.disabled = currentIndex === 0;
+
+    const body = document.getElementById('q-body');
+    const nextWrap = document.getElementById('q-next-wrap');
+    const nextBtn = document.getElementById('btn-next');
+    nextBtn.textContent = currentIndex === QUESTIONS.length - 1 ? '生成我的体检报告' : '继续下一题';
+
+    if (q.type === 'dual-text') {
+      nextWrap.style.display = 'block';
+      body.innerHTML = `<div class="field-stack">${q.fields.map(f => `
+        <div class="field-card">
+          <label class="field-label" for="inp-${f.key}">
+            <span>${escapeHtml(f.label)}</span>
+            <span class="badge-opt">${escapeHtml(f.badge)}</span>
+          </label>
+          <input id="inp-${f.key}" class="text-input" type="text" maxlength="40"
+            placeholder="${escapeHtml(f.placeholder)}"
+            value="${escapeHtml(answers[f.key] || '')}">
+        </div>
+      `).join('')}</div>`;
+      q.fields.forEach((f, i) => {
+        const el = document.getElementById(`inp-${f.key}`);
+        el.addEventListener('input', () => {
+          answers[f.key] = el.value.trim();
+          saveDraft();
+        });
+        el.addEventListener('keydown', (e) => {
+          if (e.key === 'Enter') {
+            e.preventDefault();
+            if (i === 0) document.getElementById(`inp-${q.fields[1].key}`).focus();
+            else handleNextClick();
+          }
+        });
+      });
+      return;
+    }
+
+    if (q.type === 'multi-with-note') {
+      nextWrap.style.display = 'block';
+      const selected = Array.isArray(answers[q.id]) ? answers[q.id] : [];
+      body.innerHTML = `
+        <div class="chip-grid">
+          ${q.options.map((o, i) => {
+            const isSel = selected.includes(o.value);
+            return `
+              <button type="button" class="chip-opt ${isSel ? 'selected' : ''} ${o.exclusive ? 'full-span' : ''}" data-idx="${i}">
+                <span class="chip-box" aria-hidden="true">${isSel ? '✓' : ''}</span>
+                <span>${escapeHtml(o.label)}</span>
+              </button>
+            `;
+          }).join('')}
+        </div>
+        <div class="optional-box ${selected.length ? 'ready' : ''}" id="opt-note-box">
+          <label class="field-label" for="inp-${q.noteKey}">
+            <span>${escapeHtml(q.noteLabel)}</span>
+            <span class="badge-opt">选填 · 可留空</span>
+          </label>
+          <input id="inp-${q.noteKey}" class="text-input" type="text" maxlength="100"
+            placeholder="${escapeHtml(q.notePlaceholder)}"
+            value="${escapeHtml(answers[q.noteKey] || '')}">
+        </div>
+      `;
+      body.querySelectorAll('.chip-opt').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const opt = q.options[Number(btn.dataset.idx)];
+          let cur = Array.isArray(answers[q.id]) ? [...answers[q.id]] : [];
+          if (opt.exclusive) {
+            cur = cur.includes(opt.value) ? [] : [opt.value];
+          } else {
+            cur = cur.filter(v => {
+              const found = q.options.find(x => x.value === v);
+              return found && !found.exclusive;
+            });
+            if (cur.includes(opt.value)) cur = cur.filter(v => v !== opt.value);
+            else cur.push(opt.value);
+          }
+          answers[q.id] = cur;
+          saveDraft();
+          document.getElementById('q-error').textContent = '';
+          renderQuestion(currentIndex);
+        });
+      });
+      const noteEl = document.getElementById(`inp-${q.noteKey}`);
+      noteEl.addEventListener('input', () => {
+        answers[q.noteKey] = noteEl.value.trim();
+        saveDraft();
+      });
+      return;
+    }
+
+    if (q.type === 'single-with-note') {
+      nextWrap.style.display = 'block';
+      const curVal = answers[q.id];
+      const hasSel = curVal !== undefined && curVal !== null;
+      body.innerHTML = `
+        <div class="opts">
+          ${q.options.map((o, i) => {
+            const val = q.section === 'score' ? o.score : o.value;
+            const isSel = hasSel && curVal === val;
+            return `
+              <button type="button" class="opt ${isSel ? 'selected' : ''}" data-idx="${i}">
+                <span class="opt-radio" aria-hidden="true"></span>
+                <span class="opt-body">
+                  <span class="opt-title">${escapeHtml(o.label)}</span>
+                  ${o.desc ? `<span class="opt-desc">${escapeHtml(o.desc)}</span>` : ''}
+                </span>
+              </button>
+            `;
+          }).join('')}
+        </div>
+        <div class="optional-box ${hasSel ? 'ready' : ''}" id="opt-note-box">
+          <label class="field-label" for="inp-${q.noteKey}">
+            <span>${escapeHtml(q.noteLabel)}</span>
+            <span class="badge-opt">选填 · 可直接跳过</span>
+          </label>
+          <textarea id="inp-${q.noteKey}" class="text-area" rows="2" maxlength="160"
+            placeholder="${escapeHtml(q.notePlaceholder)}">${escapeHtml(answers[q.noteKey] || '')}</textarea>
+        </div>
+      `;
+      body.querySelectorAll('.opt').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const opt = q.options[Number(btn.dataset.idx)];
+          answers[q.id] = q.section === 'score' ? opt.score : opt.value;
+          saveDraft();
+          document.getElementById('q-error').textContent = '';
+          body.querySelectorAll('.opt').forEach(b => b.classList.remove('selected'));
+          btn.classList.add('selected');
+          document.getElementById('opt-note-box').classList.add('ready');
+        });
+      });
+      const noteEl = document.getElementById(`inp-${q.noteKey}`);
+      noteEl.addEventListener('input', () => {
+        answers[q.noteKey] = noteEl.value.trim();
+        saveDraft();
+      });
+      return;
+    }
+
+    /* single-auto：纯单选，点击自动高亮并丝滑跳下一题 */
+    nextWrap.style.display = 'none';
+    const curVal = answers[q.id];
+    const hasSel = curVal !== undefined && curVal !== null;
+    body.innerHTML = `
+      <div class="opts">
+        ${q.options.map((o, i) => {
+          const val = q.section === 'score' ? o.score : o.value;
+          const isSel = hasSel && curVal === val;
+          return `
+            <button type="button" class="opt ${isSel ? 'selected' : ''}" data-idx="${i}">
+              <span class="opt-radio" aria-hidden="true"></span>
+              <span class="opt-body">
+                <span class="opt-title">${escapeHtml(o.label)}</span>
+                ${o.desc ? `<span class="opt-desc">${escapeHtml(o.desc)}</span>` : ''}
+              </span>
+            </button>
+          `;
+        }).join('')}
+      </div>
+    `;
+    body.querySelectorAll('.opt').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const opt = q.options[Number(btn.dataset.idx)];
+        answers[q.id] = q.section === 'score' ? opt.score : opt.value;
+        if (opt.toolTag) answers.toolTag = opt.toolTag;
+        saveDraft();
+        body.querySelectorAll('.opt').forEach(b => b.classList.remove('selected'));
+        btn.classList.add('selected');
+        clearTimeout(autoTimer);
+        autoTimer = setTimeout(() => {
+          if (currentIndex < QUESTIONS.length - 1) {
+            renderQuestion(currentIndex + 1);
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+          } else {
+            finishQuiz();
+          }
+        }, 160);
+      });
+    });
+  }
+
+  function handleNextClick() {
+    const q = QUESTIONS[currentIndex];
+    const errEl = document.getElementById('q-error');
+    if (q.type === 'single-with-note') {
+      if (answers[q.id] === undefined || answers[q.id] === null) {
+        errEl.textContent = '请先点选上方最符合你当下情况的一项';
+        return;
+      }
+    } else if (q.type === 'multi-with-note') {
+      if (!Array.isArray(answers[q.id]) || answers[q.id].length === 0) {
+        errEl.textContent = '请至少勾选一项（若暂未做公域，点最后一项即可）';
+        return;
+      }
+    }
+    errEl.textContent = '';
+    if (currentIndex < QUESTIONS.length - 1) {
+      renderQuestion(currentIndex + 1);
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    } else {
+      finishQuiz();
+    }
+  }
+
+  /* ==================== 评分与报告生成引擎 ==================== */
+  function getStage(total) {
+    if (total <= 175) return { title: '起步蓄力期 · 先定路径', level: 1 };
+    if (total <= 295) return { title: '单点摸索期 · 急需成体系', level: 2 };
+    if (total <= 395) return { title: '闭环成型期 · 补短板即放大', level: 3 };
+    return { title: '系统放大期 · 借势做产品化', level: 4 };
+  }
+
+  function getDimStatus(score) {
+    if (score < 60) return { label: '核心卡点', cls: 'gap', key: 'gap' };
+    if (score < 80) return { label: '待补强', cls: 'mid', key: 'mid' };
+    return { label: '已有优势', cls: 'strong', key: 'strong' };
+  }
+
+  function computeReport(ans) {
+    const dimScores = DIMENSIONS.map(d => {
+      const qs = QUESTIONS.filter(q => q.dim === d.key);
+      const rawSum = qs.reduce((acc, q) => acc + (Number(ans[q.id]) || 0), 0);
+      const score = Math.round((rawSum / (qs.length * 3)) * 100);
+      const status = getDimStatus(score);
+      return {
+        key: d.key,
+        name: d.name,
+        shortName: d.shortName,
+        score,
+        status,
+        courseIds: d.courseIds,
+        diagnoseText: d.diagnose[status.key],
+        step7: d.step7,
+        hookHint: d.hookHint
+      };
+    });
+
+    const totalScore = dimScores.reduce((acc, d) => acc + d.score, 0);
+    const stage = getStage(totalScore);
+    const sortedAsc = [...dimScores].sort((a, b) => a.score - b.score);
+    const weakestTwo = sortedAsc.slice(0, 2);
+
+    const q12Obj = QUESTIONS.find(q => q.id === 'q12');
+    const q12Score = Number(ans.q12) || 0;
+    const toolOpt = q12Obj.options.find(o => o.score === q12Score) || q12Obj.options[0];
+
+    const profile = {
+      nickname: (ans.nickname || '').trim(),
+      city: (ans.city || '').trim(),
+      role: ans.q2 || '',
+      roleDetail: (ans.roleDetail || '').trim(),
+      revenue: ans.q3 || '',
+      channels: Array.isArray(ans.q4) ? ans.q4 : [],
+      publicAccountName: (ans.publicAccountName || '').trim(),
+      goal: ans.q5 || '',
+      goalDetail: (ans.goalDetail || '').trim(),
+      oneLinePitch: (ans.oneLinePitch || '').trim(),
+      benchmarkAccounts: (ans.benchmarkAccounts || '').trim(),
+      toolScore: q12Score,
+      toolTag: toolOpt.toolTag,
+      toolLabel: toolOpt.label
+    };
+
+    const priorityCourseIds = [];
+    weakestTwo.forEach(w => {
+      w.courseIds.forEach(cid => {
+        if (!priorityCourseIds.includes(cid) && priorityCourseIds.length < 2) {
+          priorityCourseIds.push(cid);
+        }
+      });
+    });
+
+    return {
+      timestamp: Date.now(),
+      profile,
+      dimScores,
+      totalScore,
+      stage,
+      weakestTwo,
+      priorityCourseIds
+    };
+  }
+
+  /* 润物细无声的交叉业务批注 */
+  function buildInsightHtml(report) {
+    const { profile, weakestTwo, totalScore } = report;
+    const w1 = weakestTwo[0];
+    const w2 = weakestTwo[1];
+    const nameCall = profile.nickname ? `${escapeHtml(profile.nickname)}，` : '';
+
+    let p1 = '';
+    if (profile.toolScore === 0) {
+      p1 = `${nameCall}你现在最划算的动作，不是去追一堆眼花缭乱的新工具，而是挑出业务里最耗时间的 1 个动作，先把 AI 真正装进去跑出第一个正反馈。你目前的真实分水岭集中在 <span class="insight-quote">${w1.name}（${w1.score} 分）</span> 和 <span class="insight-quote">${w2.name}（${w2.score} 分）</span>。`;
+    } else if (profile.toolScore === 1) {
+      p1 = `${nameCall}你目前主要用 <span class="insight-quote">${escapeHtml(profile.toolTag)}</span>，最容易消耗精力的往往是“每次重喂背景、反复改掉 AI 味”。其实你缺的不是更多提示词，而是把经历和方法先装进个人知识库与 Skill；与此同时，眼下拉住整体提速的两个角是 <span class="insight-quote">${w1.name}（${w1.score} 分）</span> 与 <span class="insight-quote">${w2.name}（${w2.score} 分）</span>。`;
+    } else if (profile.toolScore === 2) {
+      p1 = `${nameCall}能用上 <span class="insight-quote">${escapeHtml(profile.toolTag)}</span>，说明你的工具敏锐度已经跑在大多数人前面。下一阶段真正决定变现天花板的，是把工具提效稳稳翻译成业务结果——特别是补齐 <span class="insight-quote">${w1.name}（${w1.score} 分）</span> 和 <span class="insight-quote">${w2.name}（${w2.score} 分）</span> 这两块。`;
+    } else {
+      p1 = `${nameCall}你已经在用 <span class="insight-quote">${escapeHtml(profile.toolTag)}</span>，工具深度绝对属于少数派。走到这一步最容易卡住的往往不是技术，而是怎么把已有能力包装成客户一眼买单的产品与成交抓手；你当前最值得先发力的是 <span class="insight-quote">${w1.name}（${w1.score} 分）</span> 与 <span class="insight-quote">${w2.name}（${w2.score} 分）</span>。`;
+    }
+
+    const clues = [];
+    if (profile.publicAccountName) clues.push(`公域账号「${escapeHtml(profile.publicAccountName)}」`);
+    if (profile.oneLinePitch) clues.push(`一句话定位「${escapeHtml(profile.oneLinePitch)}」`);
+    if (profile.benchmarkAccounts) clues.push(`对标参考「${escapeHtml(profile.benchmarkAccounts)}」`);
+
+    let p2 = '';
+    if (clues.length > 0) {
+      const targetStr = profile.goalDetail
+        ? `奔着你期待的「${escapeHtml(profile.goalDetail)}」往前走`
+        : (profile.goal ? `去跑通「${escapeHtml(profile.goal)}」` : '把一人公司业务做深做厚');
+      p2 = `你留下的 ${clues.slice(0, 2).join('和')} 已经很有起盘的底子。想更快${targetStr}，其实不需要推倒重来——把下方体检结果复制发给主理人，顺着你的真实主页和这两个短板一起拆 15 分钟，通常就能一眼看清第一步先动哪最划算。`;
+    } else if (profile.goalDetail) {
+      p2 = `离你接下来 3 个月想拿到的「${escapeHtml(profile.goalDetail)}」，核心就是先把上面两个最凹的角补到 80 分线以上。先按下方 7 天最小一步动起来；如果想少走弯路、直接对照跑通的真实样板定路径，把结果发给主理人顺手帮你看一眼即可。`;
+    } else if (totalScore >= 396) {
+      p2 = `你的五维底盘整体已经很稳，接下来比的不再是单点勤奋，而是把方法论做成专属 AI 工作台、标品或高客单厚交付，借同频圈层把影响力再放大一个量级。随时欢迎把报告发给主理人交流碰撞。`;
+    } else {
+      p2 = `一人公司最耗神的从来不是“不努力”，而是把力气花在了暂时不该先补的环节上。建议先领下方标「优先看」的基石课打底；如果你想省掉自己摸索的试错周期，直接把这份体检结果发给主理人，我可以结合你的现状帮你圈出最该先动的那 1 步。`;
+    }
+
+    return `<p>${p1}</p><p>${p2}</p>`;
+  }
+
+  /* ==================== 高清 SVG 五维雷达图（全视口安全框，绝不超边） ==================== */
+  function buildRadarSvg(dimScores) {
+    const W = 428;
+    const H = 316;
+    const cx = W / 2;
+    const cy = 166;
+    const maxR = 90;
+    const levels = [20, 40, 60, 80, 100];
+    const n = dimScores.length;
+
+    function pt(i, ratio) {
+      const angle = -Math.PI / 2 + (i * 2 * Math.PI) / n;
+      return [cx + maxR * ratio * Math.cos(angle), cy + maxR * ratio * Math.sin(angle)];
+    }
+
+    let gridSvg = '';
+    levels.forEach(lv => {
+      const points = dimScores.map((_, i) => pt(i, lv / 100).map(v => v.toFixed(1)).join(',')).join(' ');
+      if (lv === 80) {
+        gridSvg += `<polygon points="${points}" fill="none" stroke="#8b7394" stroke-width="1.35" stroke-dasharray="4 4" opacity="0.85"/>`;
+      } else {
+        gridSvg += `<polygon points="${points}" fill="none" stroke="#d6dacb" stroke-width="1"/>`;
+      }
+    });
+
+    let axisSvg = '';
+    dimScores.forEach((_, i) => {
+      const [x, y] = pt(i, 1);
+      axisSvg += `<line x1="${cx}" y1="${cy}" x2="${x.toFixed(1)}" y2="${y.toFixed(1)}" stroke="#dce0d1" stroke-width="1"/>`;
+    });
+
+    const dataPoints = dimScores.map((d, i) => pt(i, Math.max(0.06, d.score / 100)));
+    const polyStr = dataPoints.map(p => p.map(v => v.toFixed(1)).join(',')).join(' ');
+
+    let dotsSvg = '';
+    dataPoints.forEach(([x, y], i) => {
+      const isWeak = dimScores[i].score < 60;
+      dotsSvg += `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="4.2" fill="${isWeak ? '#8b7394' : '#445742'}" stroke="#fcfaf7" stroke-width="1.6"/>`;
+    });
+
+    /* 精确安全坐标（确保 320px~1920px 永不裁切、永不超白卡边框） */
+    const labelPos = [
+      { x: cx, y: cy - maxR - 22, anchor: 'middle' },
+      { x: cx + maxR + 16, y: cy - 30, anchor: 'start' },
+      { x: cx + 70, y: cy + maxR + 28, anchor: 'middle' },
+      { x: cx - 70, y: cy + maxR + 28, anchor: 'middle' },
+      { x: cx - maxR - 16, y: cy - 30, anchor: 'end' }
+    ];
+
+    let labelsSvg = '';
+    dimScores.forEach((d, i) => {
+      const pos = labelPos[i];
+      const scoreColor = d.score < 60 ? '#6b5276' : '#324234';
+      labelsSvg += `
+        <text x="${pos.x.toFixed(1)}" y="${pos.y.toFixed(1)}" text-anchor="${pos.anchor}" fill="#3f5143" font-size="13" font-weight="500" font-family="-apple-system,PingFang SC,sans-serif">
+          ${escapeHtml(d.shortName)} <tspan fill="${scoreColor}" font-weight="700">${d.score}</tspan>
+        </text>
+      `;
+    });
+
+    return `
+      <svg viewBox="0 0 ${W} ${H}" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="五维商业底盘雷达图">
+        ${gridSvg}
+        ${axisSvg}
+        <polygon points="${polyStr}" fill="rgba(68, 87, 66, 0.16)" stroke="#445742" stroke-width="2" stroke-linejoin="round"/>
+        ${dotsSvg}
+        ${labelsSvg}
+      </svg>
+    `;
+  }
+
+  /* ==================== 渲染完整结果页 ==================== */
+  function renderResult(report) {
+    lastReportData = report;
+    const { profile, dimScores, totalScore, stage, weakestTwo, priorityCourseIds } = report;
+
+    document.getElementById('res-date').textContent = formatDateCN(report.timestamp);
+    document.getElementById('res-title').textContent = profile.nickname
+      ? `${profile.nickname}的 AI 商业底盘体检表`
+      : '你的 AI 商业底盘体检表';
+
+    const pills = [];
+    if (profile.city) pills.push({ text: profile.city, accent: false });
+    if (profile.role) pills.push({ text: profile.role.split(' / ')[0], accent: false });
+    if (profile.revenue) pills.push({ text: `年营收 ${profile.revenue}`, accent: false });
+    if (profile.toolTag) pills.push({ text: `AI 工具：${profile.toolTag}`, accent: true });
+    if (profile.channels.length) {
+      const chText = profile.channels[0].includes('暂无') ? '暂未开公域' : profile.channels.slice(0, 2).join(' · ');
+      pills.push({ text: chText, accent: false });
+    }
+    document.getElementById('res-profile-strip').innerHTML = pills
+      .map(p => `<span class="profile-pill ${p.accent ? 'accent' : ''}">${escapeHtml(p.text)}</span>`)
+      .join('');
+
+    document.getElementById('res-total').textContent = String(totalScore);
+    document.getElementById('res-stage').textContent = stage.title;
+
+    document.getElementById('radar-box').innerHTML = buildRadarSvg(dimScores);
+
+    document.getElementById('bars-box').innerHTML = dimScores.map(d => `
+      <div class="bar-item">
+        <span class="bar-name">${escapeHtml(d.shortName)}</span>
+        <div class="bar-track">
+          <div class="bar-val ${d.score < 60 ? 'weak' : ''}" style="width:${d.score}%"></div>
+        </div>
+        <span class="bar-score">${d.score}</span>
+        <span class="bar-tag ${d.status.cls}">${d.status.label}</span>
+      </div>
+    `).join('');
+
+    document.getElementById('insight-body').innerHTML = buildInsightHtml(report);
+
+    const allHigh = weakestTwo[0].score >= 80;
+    document.getElementById('focus-summary').textContent = allHigh
+      ? '五维均已站上 80 分线，下一阶段建议优先撬动这两个放大杠杆：'
+      : '业务十倍放大前，建议优先补齐凹陷最深的这两个角：';
+    document.getElementById('focus-pills').innerHTML = weakestTwo.map(w => `
+      <span class="focus-pill">${escapeHtml(w.name)}<em>${w.score} 分</em></span>
+    `).join('');
+
+    document.getElementById('focus-list').innerHTML = weakestTwo.map(w => `
+      <div class="focus-item">
+        <div class="focus-item-head">
+          <strong>${escapeHtml(w.name)}</strong>
+          <span>${w.score} / 100 · ${w.status.label}</span>
+        </div>
+        <p>${escapeHtml(w.diagnoseText)}</p>
+        <div class="focus-step"><b>7 天最小一步：</b>${escapeHtml(w.step7)}</div>
+        <p style="font-size:12px;color:#6b5276;margin-top:7px;">↳ ${escapeHtml(w.hookHint)}</p>
+      </div>
+    `).join('');
+
+    document.getElementById('res-course-list').innerHTML = COURSES.map(c => {
+      const isPrio = priorityCourseIds.includes(c.id);
+      return `
+        <a class="rec-course-link ${isPrio ? 'priority' : ''}" href="${c.url}" target="_blank" rel="noopener noreferrer">
+          <span class="rec-no">${c.no}</span>
+          <span class="rec-title">${escapeHtml(c.title)}</span>
+          ${isPrio ? '<span class="rec-tag">优先看</span>' : '<span style="color:#737c70;font-size:14px;">↗</span>'}
+        </a>
+      `;
+    }).join('');
+  }
+
+  function finishQuiz() {
+    const report = computeReport(answers);
+    saveResult(report);
+    refreshSavedCard();
+    renderResult(report);
+    showView('result');
+  }
+
+  /* ==================== 一键复制体检结果纯文本 ==================== */
+  function buildCopyText(report) {
+    const { profile, dimScores, totalScore, stage, weakestTwo } = report;
+    const lines = [
+      '【清禾商业实验室 · 一人公司商业体检报告】',
+      `日期：${formatDateCN(report.timestamp)}`
+    ];
+    if (profile.nickname || profile.city) {
+      lines.push(`称呼：${profile.nickname || '未填'} ｜ 城市：${profile.city || '未填'}`);
+    }
+    if (profile.role) {
+      lines.push(`身份领域：${profile.role}${profile.roleDetail ? `（${profile.roleDetail}）` : ''}`);
+    }
+    if (profile.revenue) lines.push(`年营收体量：${profile.revenue}`);
+    if (profile.channels.length) {
+      lines.push(`公域阵地：${profile.channels.join('、')}${profile.publicAccountName ? `（账号：${profile.publicAccountName}）` : ''}`);
+    }
+    lines.push(`当前 AI 工具：${profile.toolTag}`);
+    if (profile.goal) {
+      lines.push(`3 个月核心目标：${profile.goal}${profile.goalDetail ? `（期望结果：${profile.goalDetail}）` : ''}`);
+    }
+    if (profile.oneLinePitch) lines.push(`一句话定位：${profile.oneLinePitch}`);
+    if (profile.benchmarkAccounts) lines.push(`对标参考：${profile.benchmarkAccounts}`);
+
+    lines.push('');
+    lines.push(`—— 五维底盘总分：${totalScore} / 500（${stage.title}）——`);
+    dimScores.forEach(d => {
+      lines.push(`· ${d.name}：${d.score} / 100（${d.status.label}）`);
+    });
+    lines.push('');
+    lines.push(`重点待补双角：${weakestTwo[0].name}（${weakestTwo[0].score}分）、${weakestTwo[1].name}（${weakestTwo[1].score}分）`);
+    lines.push('林清禾老师，这是我的体检结果，想请您顺手帮我看一眼最该先补的 1 个卡点。');
+    return lines.join('\n');
+  }
+
+  async function copyToClipboard(text, okMsg) {
+    try {
+      if (navigator.clipboard && window.isSecureContext) {
+        await navigator.clipboard.writeText(text);
+        showToast(okMsg);
+        return;
+      }
+    } catch (_) {}
+    const ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    ta.style.left = '-9999px';
+    document.body.appendChild(ta);
+    ta.select();
+    try {
+      document.execCommand('copy');
+      showToast(okMsg);
+    } catch (_) {
+      showToast('请长按或手动复制');
+    }
+    document.body.removeChild(ta);
+  }
+
+  /* ==================== Canvas 高清体检报告长图生成 ==================== */
+  let generatedPosterDataUrl = '';
+
+  function roundRect(ctx, x, y, w, h, r) {
+    ctx.beginPath();
+    ctx.moveTo(x + r, y);
+    ctx.arcTo(x + w, y, x + w, y + h, r);
+    ctx.arcTo(x + w, y + h, x, y + h, r);
+    ctx.arcTo(x, y + h, x, y, r);
+    ctx.arcTo(x, y, x + w, y, r);
+    ctx.closePath();
+  }
+
+  function wrapLines(ctx, text, maxWidth, maxLines) {
+    const chars = Array.from(text || '');
+    const lines = [];
+    let cur = '';
+    for (let i = 0; i < chars.length; i++) {
+      const test = cur + chars[i];
+      if (ctx.measureText(test).width > maxWidth && cur) {
+        lines.push(cur);
+        cur = chars[i];
+        if (maxLines && lines.length >= maxLines) break;
+      } else {
+        cur = test;
+      }
+    }
+    if (cur && (!maxLines || lines.length < maxLines)) lines.push(cur);
+    return lines;
+  }
+
+  function generateReportPoster(report) {
+    const W = 820;
+    const pad = 34;
+    const cardW = W - pad * 2;
+    const ix = pad + 44;
+    const iw = cardW - 88;
+
+    const wenkaiFont = '"CustomWenkai", "LXGW WenKai", "LXGW WenKai Lite", "Kaiti SC", "Songti SC", Georgia, serif';
+    const sansFont = '-apple-system, "PingFang SC", "Microsoft YaHei", sans-serif';
+
+    /* 先用临时画布精确测量动态文本行数，确保零裁切、零压边 */
+    const mCanvas = document.createElement('canvas');
+    const mCtx = mCanvas.getContext('2d');
+    const w1 = report.weakestTwo[0];
+    const w2 = report.weakestTwo[1];
+    mCtx.font = `400 22px ${wenkaiFont}`;
+    const focusHeadline = `${w1.name}（${w1.score} 分） & ${w2.name}（${w2.score} 分）`;
+    const focusTitleLines = wrapLines(mCtx, focusHeadline, iw - 48, 2);
+    mCtx.font = `400 18px ${sansFont}`;
+    const tipLines = wrapLines(mCtx, `7 天最小一步：${w1.step7}`, iw - 48, 4);
+
+    const focusH = 52 + focusTitleLines.length * 32 + 12 + tipLines.length * 28 + 20;
+    const footH = 158;
+    const H = 1056 + focusH + footH;
+
+    const canvas = document.createElement('canvas');
+    canvas.width = W;
+    canvas.height = H;
+    const ctx = canvas.getContext('2d');
+
+    /* 1. 纸感外底 */
+    ctx.fillStyle = '#f2f1ed';
+    ctx.fillRect(0, 0, W, H);
+
+    /* 2. 内层奶白主卡片 */
+    const cardH = H - pad * 2;
+    roundRect(ctx, pad, pad, cardW, cardH, 20);
+    ctx.fillStyle = '#fcfaf7';
+    ctx.fill();
+    ctx.strokeStyle = '#d6dacb';
+    ctx.lineWidth = 2;
+    ctx.stroke();
+
+    /* 顶部苔绿装饰线 */
+    ctx.save();
+    roundRect(ctx, pad, pad, cardW, cardH, 20);
+    ctx.clip();
+    ctx.fillStyle = '#445742';
+    ctx.fillRect(pad, pad, cardW, 7);
+    ctx.restore();
+
+    let y = pad + 56;
+
+    /* 3. 几何半圆品牌印记 + 抬头 */
+    ctx.beginPath();
+    ctx.arc(ix + 9, y - 5, 9, 0, Math.PI * 2);
+    ctx.strokeStyle = '#445742';
+    ctx.lineWidth = 2;
+    ctx.stroke();
+    ctx.beginPath();
+    ctx.arc(ix + 9, y - 5, 9, Math.PI / 2, Math.PI * 1.5);
+    ctx.fillStyle = '#445742';
+    ctx.fill();
+
+    ctx.fillStyle = '#445742';
+    ctx.font = `500 20px ${sansFont}`;
+    ctx.fillText('清禾商业实验室 · 一人公司商业体检报告', ix + 28, y + 2);
+
+    ctx.fillStyle = '#737c70';
+    ctx.textAlign = 'right';
+    ctx.font = `400 18px ${sansFont}`;
+    ctx.fillText(formatDateCN(report.timestamp), ix + iw, y + 2);
+    ctx.textAlign = 'left';
+
+    /* 4. 专属标题 */
+    y += 58;
+    ctx.fillStyle = '#253629';
+    ctx.font = `400 40px ${wenkaiFont}`;
+    const reportTitle = report.profile.nickname
+      ? `${report.profile.nickname}的 AI 商业底盘体检表`
+      : '你的 AI 商业底盘体检表';
+    ctx.fillText(reportTitle, ix, y);
+
+    /* 5. 底盘画像摘要行 */
+    y += 38;
+    const metaParts = [];
+    if (report.profile.city) metaParts.push(report.profile.city);
+    if (report.profile.role) metaParts.push(report.profile.role.split(' / ')[0]);
+    if (report.profile.revenue) metaParts.push(`营收 ${report.profile.revenue}`);
+    if (report.profile.toolTag) metaParts.push(`AI 工具：${report.profile.toolTag}`);
+    ctx.fillStyle = '#737c70';
+    ctx.font = `400 19px ${sansFont}`;
+    ctx.fillText(metaParts.join('  ·  '), ix, y);
+
+    /* 6. 总分与阶段徽章 */
+    y += 88;
+    ctx.fillStyle = '#253629';
+    ctx.font = `400 84px ${wenkaiFont}`;
+    const scoreStr = String(report.totalScore);
+    ctx.fillText(scoreStr, ix, y);
+    const sw = ctx.measureText(scoreStr).width;
+    ctx.fillStyle = '#737c70';
+    ctx.font = `400 28px Georgia, serif`;
+    ctx.fillText('/ 500', ix + sw + 12, y - 4);
+
+    /* 阶段紫藤胶囊 */
+    const stageText = report.stage.title;
+    ctx.font = `600 21px ${sansFont}`;
+    const stW = ctx.measureText(stageText).width + 44;
+    roundRect(ctx, ix + iw - stW, y - 44, stW, 44, 22);
+    ctx.fillStyle = '#f1eaf5';
+    ctx.fill();
+    ctx.strokeStyle = 'rgba(139,115,148,0.4)';
+    ctx.lineWidth = 1.5;
+    ctx.stroke();
+    ctx.fillStyle = '#443c4b';
+    ctx.textAlign = 'center';
+    ctx.fillText(stageText, ix + iw - stW / 2, y - 15);
+    ctx.textAlign = 'left';
+
+    y += 30;
+    ctx.strokeStyle = '#e5e8dc';
+    ctx.lineWidth = 1.5;
+    ctx.beginPath();
+    ctx.moveTo(ix, y);
+    ctx.lineTo(ix + iw, y);
+    ctx.stroke();
+
+    /* 7. 五维雷达图（上方留足呼吸空间，不贴分割线） */
+    const rcx = W / 2;
+    const rcy = y + 216;
+    const maxR = 128;
+    const n = report.dimScores.length;
+    function rpt(i, ratio) {
+      const a = -Math.PI / 2 + (i * 2 * Math.PI) / n;
+      return [rcx + maxR * ratio * Math.cos(a), rcy + maxR * ratio * Math.sin(a)];
+    }
+
+    [20, 40, 60, 80, 100].forEach(lv => {
+      ctx.beginPath();
+      report.dimScores.forEach((_, i) => {
+        const [px, py] = rpt(i, lv / 100);
+        if (i === 0) ctx.moveTo(px, py);
+        else ctx.lineTo(px, py);
+      });
+      ctx.closePath();
+      if (lv === 80) {
+        ctx.save();
+        ctx.setLineDash([6, 6]);
+        ctx.strokeStyle = '#8b7394';
+        ctx.lineWidth = 2;
+        ctx.stroke();
+        ctx.restore();
+      } else {
+        ctx.strokeStyle = '#d6dacb';
+        ctx.lineWidth = 1.4;
+        ctx.stroke();
+      }
+    });
+
+    report.dimScores.forEach((_, i) => {
+      const [px, py] = rpt(i, 1);
+      ctx.beginPath();
+      ctx.moveTo(rcx, rcy);
+      ctx.lineTo(px, py);
+      ctx.strokeStyle = '#dce0d1';
+      ctx.lineWidth = 1.2;
+      ctx.stroke();
+    });
+
+    ctx.beginPath();
+    report.dimScores.forEach((d, i) => {
+      const [px, py] = rpt(i, Math.max(0.06, d.score / 100));
+      if (i === 0) ctx.moveTo(px, py);
+      else ctx.lineTo(px, py);
+    });
+    ctx.closePath();
+    ctx.fillStyle = 'rgba(68, 87, 66, 0.17)';
+    ctx.fill();
+    ctx.strokeStyle = '#445742';
+    ctx.lineWidth = 3;
+    ctx.stroke();
+
+    const posterLabels = [
+      { x: rcx, y: rcy - maxR - 28, align: 'center' },
+      { x: rcx + maxR + 24, y: rcy - 36, align: 'left' },
+      { x: rcx + 88, y: rcy + maxR + 36, align: 'center' },
+      { x: rcx - 88, y: rcy + maxR + 36, align: 'center' },
+      { x: rcx - maxR - 24, y: rcy - 36, align: 'right' }
+    ];
+    report.dimScores.forEach((d, i) => {
+      const [px, py] = rpt(i, Math.max(0.06, d.score / 100));
+      ctx.beginPath();
+      ctx.arc(px, py, 6, 0, Math.PI * 2);
+      ctx.fillStyle = d.score < 60 ? '#8b7394' : '#445742';
+      ctx.fill();
+      ctx.strokeStyle = '#fcfaf7';
+      ctx.lineWidth = 2;
+      ctx.stroke();
+
+      const lp = posterLabels[i];
+      ctx.font = `600 20px ${sansFont}`;
+      ctx.textAlign = lp.align;
+      ctx.fillStyle = '#3f5143';
+      ctx.fillText(`${d.shortName} ${d.score}`, lp.x, lp.y);
+    });
+    ctx.textAlign = 'left';
+
+    /* 8. 五维横向柱状条 */
+    y = rcy + maxR + 82;
+    report.dimScores.forEach(d => {
+      ctx.fillStyle = '#253629';
+      ctx.font = `500 20px ${sansFont}`;
+      ctx.fillText(d.shortName, ix, y);
+
+      const barX = ix + 150;
+      const barW = iw - 285;
+      roundRect(ctx, barX, y - 14, barW, 13, 7);
+      ctx.fillStyle = '#e3e8d8';
+      ctx.fill();
+
+      roundRect(ctx, barX, y - 14, Math.max(10, (barW * d.score) / 100), 13, 7);
+      ctx.fillStyle = d.score < 60 ? '#8b7394' : '#445742';
+      ctx.fill();
+
+      /* 80分刻度线 */
+      ctx.fillStyle = 'rgba(139,115,148,0.5)';
+      ctx.fillRect(barX + barW * 0.8, y - 14, 2, 13);
+
+      ctx.textAlign = 'right';
+      ctx.fillStyle = '#253629';
+      ctx.font = `700 21px Georgia, sans-serif`;
+      ctx.fillText(String(d.score), ix + iw - 86, y);
+
+      ctx.fillStyle = d.score < 60 ? '#6b5276' : (d.score < 80 ? '#8a6b35' : '#324234');
+      ctx.font = `600 18px ${sansFont}`;
+      ctx.fillText(d.status.label, ix + iw, y);
+      ctx.textAlign = 'left';
+
+      y += 42;
+    });
+
+    /* 9. 重点攻克双角框（动态高度、完整换行、零截断） */
+    y += 14;
+    roundRect(ctx, ix, y, iw, focusH, 12);
+    ctx.fillStyle = '#e9ede0';
+    ctx.fill();
+    ctx.strokeStyle = '#d6dacb';
+    ctx.lineWidth = 1.5;
+    ctx.stroke();
+
+    ctx.fillStyle = '#445742';
+    ctx.font = `600 18px ${sansFont}`;
+    ctx.fillText('重点攻克 · 先补凹陷最深的两个角', ix + 24, y + 36);
+
+    ctx.fillStyle = '#253629';
+    ctx.font = `400 22px ${wenkaiFont}`;
+    let fy = y + 72;
+    focusTitleLines.forEach(line => {
+      ctx.fillText(line, ix + 24, fy);
+      fy += 32;
+    });
+
+    ctx.fillStyle = '#5c665a';
+    ctx.font = `400 18px ${sansFont}`;
+    fy += 6;
+    tipLines.forEach(line => {
+      ctx.fillText(line, ix + 24, fy);
+      fy += 28;
+    });
+
+    /* 10. 底部主理人二维码转化卡 */
+    y += focusH + 22;
+    roundRect(ctx, ix, y, iw, footH, 12);
+    ctx.fillStyle = '#f7f4f9';
+    ctx.fill();
+    ctx.strokeStyle = 'rgba(139,115,148,0.32)';
+    ctx.lineWidth = 1.5;
+    ctx.stroke();
+
+    const qrImgEl = document.getElementById('owner-qr-img');
+    if (qrImgEl && qrImgEl.complete) {
+      roundRect(ctx, ix + 20, y + 19, 120, 120, 10);
+      ctx.fillStyle = '#ffffff';
+      ctx.fill();
+      ctx.drawImage(qrImgEl, ix + 26, y + 25, 108, 108);
+    }
+
+    const tx = ix + 162;
+    ctx.fillStyle = '#6b5276';
+    ctx.font = `600 17px ${sansFont}`;
+    ctx.fillText('清禾商业实验室主理人 · 林清禾', tx, y + 46);
+
+    ctx.fillStyle = '#253629';
+    ctx.font = `700 24px ${sansFont}`;
+    ctx.fillText(`微信：${WECHAT_ID}`, tx, y + 80);
+
+    ctx.fillStyle = '#5c665a';
+    ctx.font = `400 17px ${sansFont}`;
+    ctx.fillText('把这张体检图发给主理人，帮你看一眼最该先补的 1 个卡点', tx, y + 112);
+    ctx.fillStyle = '#8b7394';
+    ctx.font = `400 15px ${sansFont}`;
+    ctx.fillText('专注服务一人公司与超级个体 · 陪伴式 AI 营销解决方案', tx, y + 139);
+
+    generatedPosterDataUrl = canvas.toDataURL('image/png');
+    document.getElementById('poster-preview-img').src = generatedPosterDataUrl;
+    document.getElementById('img-modal').classList.add('show');
+  }
+
+  /* ==================== 极轻量原生真二维码生成器（QR Version 1-6, Byte, EC-M） ==================== */
+  function renderEntryQr() {
+    const canvas = document.getElementById('entry-qr-canvas');
+    if (!canvas) return;
+    let targetUrl = '';
+    try {
+      const u = new URL(window.location.href);
+      u.searchParams.set('start', '1');
+      targetUrl = u.toString();
+    } catch (_) {
+      targetUrl = 'https://example.com/assessment/?start=1';
+    }
+    if (targetUrl.length > 106) {
+      targetUrl = `${window.location.origin || 'https://example.com'}${window.location.pathname || '/'}?start=1`;
+    }
+    drawQrCanvas(canvas, targetUrl);
+  }
+
+  /* Minimal self-contained QR encoder (ISO/IEC 18004, Byte mode, ECC Level L, versions 1..6 up to 134 bytes) */
+  function drawQrCanvas(canvas, text) {
+    const bytes = Array.from(new TextEncoder().encode(text));
+    const VERSIONS = [
+      { v: 1, size: 21, total: 26, data: 19, ec: 7, align: [] },
+      { v: 2, size: 25, total: 44, data: 34, ec: 10, align: [6, 18] },
+      { v: 3, size: 29, total: 70, data: 55, ec: 15, align: [6, 22] },
+      { v: 4, size: 33, total: 100, data: 80, ec: 20, align: [6, 26] },
+      { v: 5, size: 37, total: 134, data: 108, ec: 26, align: [6, 30] },
+      { v: 6, size: 41, total: 172, data: 136, ec: 18, blocks: 2, align: [6, 34] }
+    ];
+    const spec = VERSIONS.find(s => bytes.length + 2 <= s.data) || VERSIONS[VERSIONS.length - 1];
+    const dataBytes = bytes.slice(0, spec.data - 2);
+
+    const bits = [];
+    function pushBits(val, len) {
+      for (let i = len - 1; i >= 0; i--) bits.push((val >> i) & 1);
+    }
+    pushBits(0b0100, 4);
+    pushBits(dataBytes.length, 8);
+    dataBytes.forEach(b => pushBits(b, 8));
+    const maxBits = spec.data * 8;
+    for (let i = 0; i < 4 && bits.length < maxBits; i++) bits.push(0);
+    while (bits.length % 8 !== 0) bits.push(0);
+    const codewords = [];
+    for (let i = 0; i < bits.length; i += 8) {
+      let byte = 0;
+      for (let j = 0; j < 8; j++) byte = (byte << 1) | bits[i + j];
+      codewords.push(byte);
+    }
+    const pads = [0xec, 0x11];
+    let pIdx = 0;
+    while (codewords.length < spec.data) {
+      codewords.push(pads[pIdx % 2]);
+      pIdx++;
+    }
+
+    const gfExp = new Uint8Array(512);
+    const gfLog = new Uint8Array(256);
+    let x = 1;
+    for (let i = 0; i < 255; i++) {
+      gfExp[i] = x;
+      gfLog[x] = i;
+      x <<= 1;
+      if (x & 0x100) x ^= 0x11d;
+    }
+    for (let i = 255; i < 512; i++) gfExp[i] = gfExp[i - 255];
+    function gfMul(a, b) { return (a === 0 || b === 0) ? 0 : gfExp[gfLog[a] + gfLog[b]]; }
+    function rsGenPoly(deg) {
+      let poly = [1];
+      for (let i = 0; i < deg; i++) {
+        const next = new Array(poly.length + 1).fill(0);
+        for (let j = 0; j < poly.length; j++) {
+          next[j] ^= poly[j];
+          next[j + 1] ^= gfMul(poly[j], gfExp[i]);
+        }
+        poly = next;
+      }
+      return poly;
+    }
+    function rsEncode(data, ecLen) {
+      const gen = rsGenPoly(ecLen);
+      const res = new Array(ecLen).fill(0);
+      for (let i = 0; i < data.length; i++) {
+        const factor = data[i] ^ res[0];
+        res.shift();
+        res.push(0);
+        for (let j = 0; j < ecLen; j++) res[j] ^= gfMul(gen[j + 1], factor);
+      }
+      return res;
+    }
+
+    let finalBytes = [];
+    const blockCount = spec.blocks || 1;
+    const blockDataLen = Math.floor(spec.data / blockCount);
+    const dBlocks = [];
+    const eBlocks = [];
+    for (let b = 0; b < blockCount; b++) {
+      const slice = codewords.slice(b * blockDataLen, (b + 1) * blockDataLen);
+      dBlocks.push(slice);
+      eBlocks.push(rsEncode(slice, spec.ec));
+    }
+    for (let i = 0; i < blockDataLen; i++) for (let b = 0; b < blockCount; b++) finalBytes.push(dBlocks[b][i]);
+    for (let i = 0; i < spec.ec; i++) for (let b = 0; b < blockCount; b++) finalBytes.push(eBlocks[b][i]);
+
+    const N = spec.size;
+    const mat = Array.from({ length: N }, () => new Array(N).fill(null));
+    const fixed = Array.from({ length: N }, () => new Array(N).fill(false));
+    function setMod(r, c, v, isFixed) {
+      if (r < 0 || c < 0 || r >= N || c >= N) return;
+      mat[r][c] = v ? 1 : 0;
+      if (isFixed) fixed[r][c] = true;
+    }
+    function finder(r0, c0) {
+      for (let dr = -1; dr <= 7; dr++) {
+        for (let dc = -1; dc <= 7; dc++) {
+          const r = r0 + dr, c = c0 + dc;
+          if (r < 0 || c < 0 || r >= N || c >= N) continue;
+          const on = (dr >= 0 && dr <= 6 && dc >= 0 && dc <= 6) &&
+            (dr === 0 || dr === 6 || dc === 0 || dc === 6 || (dr >= 2 && dr <= 4 && dc >= 2 && dc <= 4));
+          setMod(r, c, on, true);
+        }
+      }
+    }
+    finder(0, 0);
+    finder(0, N - 7);
+    finder(N - 7, 0);
+
+    for (let i = 8; i < N - 8; i++) {
+      setMod(6, i, i % 2 === 0, true);
+      setMod(i, 6, i % 2 === 0, true);
+    }
+    if (spec.align.length) {
+      spec.align.forEach(r0 => spec.align.forEach(c0 => {
+        if (fixed[r0][c0]) return;
+        for (let dr = -2; dr <= 2; dr++) {
+          for (let dc = -2; dc <= 2; dc++) {
+            const on = Math.max(Math.abs(dr), Math.abs(dc)) !== 1;
+            setMod(r0 + dr, c0 + dc, on, true);
+          }
+        }
+      }));
+    }
+    setMod(N - 8, 8, 1, true);
+
+    /* Reserve format info areas */
+    for (let i = 0; i < 9; i++) {
+      if (i !== 6) { fixed[8][i] = true; fixed[i][8] = true; }
+    }
+    for (let i = 0; i < 8; i++) {
+      fixed[8][N - 1 - i] = true;
+      fixed[N - 1 - i][8] = true;
+    }
+
+    /* Place data bits with mask 0 ((r + c) % 2 === 0) */
+    const stream = [];
+    finalBytes.forEach(b => { for (let i = 7; i >= 0; i--) stream.push((b >> i) & 1); });
+    let bitIdx = 0;
+    let up = true;
+    for (let col = N - 1; col > 0; col -= 2) {
+      if (col === 6) col--;
+      for (let step = 0; step < N; step++) {
+        const row = up ? N - 1 - step : step;
+        for (let k = 0; k < 2; k++) {
+          const c = col - k;
+          if (!fixed[row][c]) {
+            const bit = bitIdx < stream.length ? stream[bitIdx++] : 0;
+            const masked = ((row + c) % 2 === 0) ? (bit ^ 1) : bit;
+            mat[row][c] = masked;
+          }
+        }
+      }
+      up = !up;
+    }
+
+    /* Format bits for ECC Level L (01) + Mask 0 (000) => 111011111000100 */
+    const fmt = '111011111000100';
+    const coordsA = [[8,0],[8,1],[8,2],[8,3],[8,4],[8,5],[8,7],[8,8],[7,8],[5,8],[4,8],[3,8],[2,8],[1,8],[0,8]];
+    const coordsB = [[N-1,8],[N-2,8],[N-3,8],[N-4,8],[N-5,8],[N-6,8],[N-7,8],[8,N-8],[8,N-7],[8,N-6],[8,N-5],[8,N-4],[8,N-3],[8,N-2],[8,N-1]];
+    for (let i = 0; i < 15; i++) {
+      const bit = fmt[i] === '1' ? 1 : 0;
+      mat[coordsA[i][0]][coordsA[i][1]] = bit;
+      mat[coordsB[i][0]][coordsB[i][1]] = bit;
+    }
+
+    const ctx = canvas.getContext('2d');
+    const quiet = 2;
+    const cell = Math.floor(canvas.width / (N + quiet * 2));
+    const offset = Math.floor((canvas.width - cell * N) / 2);
+    ctx.fillStyle = '#ffffff';
+    ctx.fillRect(0, 0, canvas.width, canvas.height);
+    ctx.fillStyle = '#253629';
+    for (let r = 0; r < N; r++) {
+      for (let c = 0; c < N; c++) {
+        if (mat[r][c]) ctx.fillRect(offset + c * cell, offset + r * cell, cell, cell);
+      }
+    }
+  }
+
+  /* ==================== 事件绑定 ==================== */
+  document.getElementById('btn-start').addEventListener('click', () => {
+    renderQuestion(0);
+    showView('quiz');
+  });
+
+  document.getElementById('btn-open-saved').addEventListener('click', () => {
+    const saved = loadSavedResult();
+    if (!saved) return;
+    renderResult(saved);
+    showView('result');
+  });
+
+  document.getElementById('btn-clear-record').addEventListener('click', () => {
+    try {
+      localStorage.removeItem(STORAGE_RESULT);
+      localStorage.removeItem(STORAGE_DRAFT);
+    } catch (_) {}
+    answers = {};
+    lastReportData = null;
+    refreshSavedCard();
+    showToast('已清空本机体检记录');
+  });
+
+  document.getElementById('btn-prev').addEventListener('click', () => {
+    if (currentIndex > 0) renderQuestion(currentIndex - 1);
+  });
+
+  document.getElementById('btn-next').addEventListener('click', handleNextClick);
+
+  document.getElementById('btn-home-from-quiz').addEventListener('click', () => {
+    refreshSavedCard();
+    showView('home');
+  });
+
+  document.getElementById('btn-home-from-result').addEventListener('click', () => {
+    refreshSavedCard();
+    showView('home');
+  });
+
+  document.getElementById('btn-retake').addEventListener('click', () => {
+    answers = {};
+    saveDraft();
+    renderQuestion(0);
+    showView('quiz');
+  });
+
+  document.getElementById('btn-copy-result').addEventListener('click', () => {
+    if (!lastReportData) return;
+    copyToClipboard(buildCopyText(lastReportData), '体检结果已复制，可直接发给主理人');
+  });
+
+  document.getElementById('btn-copy-wx').addEventListener('click', () => {
+    copyToClipboard(WECHAT_ID, `微信号 ${WECHAT_ID} 已复制`);
+  });
+
+  document.getElementById('btn-save-image').addEventListener('click', () => {
+    if (!lastReportData) return;
+    generateReportPoster(lastReportData);
+  });
+
+  document.getElementById('btn-download-img').addEventListener('click', () => {
+    if (!generatedPosterDataUrl) return;
+    const a = document.createElement('a');
+    const namePart = (lastReportData && lastReportData.profile.nickname) ? `_${lastReportData.profile.nickname}` : '';
+    a.download = `商业底盘体检报告${namePart}.png`;
+    a.href = generatedPosterDataUrl;
+    document.body.appendChild(a);
+    a.click();
+    document.body.removeChild(a);
+    showToast('体检报告长图已开始保存');
+  });
+
+  document.getElementById('btn-close-modal').addEventListener('click', () => {
+    document.getElementById('img-modal').classList.remove('show');
+  });
+  document.getElementById('img-modal').addEventListener('click', (e) => {
+    if (e.target.id === 'img-modal') {
+      document.getElementById('img-modal').classList.remove('show');
+    }
+  });
+
+  /* ==================== 初始化与 ?start=1 参数直达 ==================== */
+  renderHomeGifts();
+  refreshSavedCard();
+  renderEntryQr();
+
+  try {
+    const params = new URLSearchParams(window.location.search);
+    if (params.get('start') === '1') {
+      renderQuestion(0);
+      showView('quiz');
+    }
+  } catch (_) {}
+})();
+</script>
+</body>
+</html>
